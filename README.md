@@ -6,16 +6,12 @@ De handleiding bij de [knelpuntenkaart van de Fietsersbond](https://github.com/f
 
 ## Een tekst aanpassen
 
-Dat kan in de browser, zonder iets te installeren:
-
-1. Open het hoofdstuk in de map [`docs`](docs) en klik op het potlood.
-2. Pas de tekst aan.
-3. Klik op **Commit changes…**, kies **Create a new branch** en maak een pull request.
+Dat kan in het redactiescherm, zonder iets te installeren. Zie [Meeschrijven aan de handleiding](REDACTIE.md).
 
 Afspraken:
 
 - Elk hoofdstuk is één bestand in `docs`.
-- Gebruik alleen gewone Markdown, dus geen HTML of speciale VitePress-blokken. Dan kan er later een redactiescherm bovenop.
+- Gebruik alleen gewone Markdown, dus geen HTML of speciale VitePress-blokken. Anders kan het redactiescherm er niet mee overweg.
 - Beschrijf de kaart zoals die op `main` staat. Die versie draait bij alle afdelingen.
 - Een knop zet je als icoon in de zin: `![delen](/iconen/delen.svg)`. De iconen staan in `docs/public/iconen`.
 
@@ -27,15 +23,17 @@ Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd
 
 ## Redactiescherm
 
-Op `/admin` staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Hij is nog in proef en werkt alleen lokaal:
+Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Elk concept is een pull request; publiceren voegt die samen.
+
+Een redacteur toevoegen doe je als eigenaar van de repo, bij **Settings > Collaborators**. Stuur daarna de link naar [REDACTIE.md](REDACTIE.md).
+
+Lokaal uitproberen, zonder iets naar GitHub te sturen:
 
 1. Start `pnpm dev` en open http://localhost:5173/admin/index.html in Chrome of Edge.
 2. Klik op **Werken met een lokale repository** en kies de map van deze repo.
-3. Pas een hoofdstuk aan en klik op **Opslaan**. De wijziging staat dan in je bestanden; `git diff` laat zien wat er veranderde.
+3. Pas een hoofdstuk aan en klik op **Opslaan**. `git diff` laat zien wat er veranderde.
 
-Je kunt ook hoofdstukken toevoegen, verwijderen en met **Volgorde wijzigen** verplaatsen. Verwijder je een hoofdstuk waar andere hoofdstukken naar linken, haal die links dan ook weg; anders mislukt de build. Staat een nieuw hoofdstuk lokaal nog niet in het menu, start `pnpm dev` dan opnieuw.
-
-Selecteer eerst de tekst als je een link toevoegt. Zonder selectie maakt de editor de hele alinea tot link.
+Staat een nieuw hoofdstuk lokaal nog niet in het menu, start `pnpm dev` dan opnieuw.
 
 - `docs/public/admin/config.yml`: welke velden en knoppen de editor heeft.
 - `cms/`: bundelt de editor bij het bouwen, met een eigen knop voor iconen. De editor komt bewust niet van een externe server.
