@@ -22,7 +22,7 @@ Als je bent ingelogd, staan achter elk onderwerp extra knoppen:
 | --- | --- |
 | ![potlood](/iconen/potlood.svg) Potlood | Het onderwerp bewerken |
 | ![prullenbak](/iconen/prullenbak.svg) Prullenbak | Het onderwerp verwijderen |
-| ![i-tje](/iconen/informatie.svg) i-tje | Zien wie het onderwerp het laatst heeft aangepast, en wanneer |
+| ![i-tje](/iconen/informatie.svg) i-tje | Zien wanneer het onderwerp is aangemaakt, en wie het het laatst heeft aangepast |
 | ![tekstballon](/iconen/opmerkingen.svg) Tekstballon | Opmerkingen lezen of plaatsen; het cijfer is het aantal opmerkingen |
 | ![slotje](/iconen/slotje.svg) Slotje | Iemand anders is het onderwerp nu aan het bewerken |
 
