@@ -1,0 +1,24 @@
+{
+  "name": "issues-kaart-handleiding",
+  "version": "1.0.0",
+  "description": "Handleiding bij de knelpuntenkaart van de Fietsersbond",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "screenshots": "playwright test",
+    "deploy:site": "pnpm build && rsync -rtz --delete docs/.vitepress/dist/ \"${DEPLOYMENT_TARGET:?ontbreekt, zie README}\""
+  },
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "prettier": "^3.10.3",
+    "vitepress": "^1.6.4"
+  }
+}

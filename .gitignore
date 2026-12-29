@@ -1,0 +1,9 @@
+node_modules
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# Kloon van issues-kaart, voor de screenshots
+.kaart
+
+playwright-report
+test-results
