@@ -6,11 +6,11 @@ Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet
 
 ## Wie mag wat?
 
-| Rol        | Mag                                                                                                                               |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Gebruiker  | Onderwerpen en opmerkingen toevoegen, en onderwerpen wijzigen of verwijderen. Standaard ook categorieën, tags en teksten beheren. |
-| Beheerder  | Alles van een gebruiker. Daarnaast importeren en gebruikers beheren.                                                              |
-| Superadmin | Alles van een beheerder. Bepaalt ook, via ‘Toegang’, welke beheeronderdelen gebruikers mogen gebruiken.                           |
+| Rol | Mag |
+| --- | --- |
+| Gebruiker | Onderwerpen en opmerkingen toevoegen, en onderwerpen wijzigen of verwijderen. Standaard ook categorieën, tags en teksten beheren. |
+| Beheerder | Alles van een gebruiker. Daarnaast importeren en gebruikers beheren. |
+| Superadmin | Alles van een beheerder. Bepaalt ook, via ‘Toegang’, welke beheeronderdelen gebruikers mogen gebruiken. |
 
 ## Categorieën beheren
 
@@ -28,12 +28,12 @@ Ga naar Beheer > Tags. Je kunt een tag een naam, icoon en omschrijving geven. He
 
 De welkomsttekst pas je aan met het potlood onder die tekst. De andere teksten vind je onder Beheer > Teksten:
 
-| Sleutel                        | Wat is het?                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------- |
-| intro.content                  | De welkomsttekst naast de kaart                                                 |
-| navbar.header                  | De naam bovenin het scherm                                                      |
-| navbar.websiteUrl              | Link naar de website van je afdeling                                            |
-| navbar.contactUrl              | Link naar je contactpagina, of `mailto:` met een e-mailadres erachter           |
+| Sleutel | Wat is het? |
+| --- | --- |
+| intro.content | De welkomsttekst naast de kaart |
+| navbar.header | De naam bovenin het scherm |
+| navbar.websiteUrl | Link naar de website van je afdeling |
+| navbar.contactUrl | Link naar je contactpagina, of `mailto:` met een e-mailadres erachter |
 | issue.singular en issue.plural | Het woord voor één en meer onderwerpen, bijvoorbeeld ‘knelpunt’ en ‘knelpunten’ |
 
 Laat je een link leeg, dan verschijnt de knop niet. Bezoekers zien deze knoppen alleen als ze niet zijn ingelogd.

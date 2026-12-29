@@ -21,6 +21,19 @@ Afspraken:
 
 Een nieuw hoofdstuk zet je ook in het menu, in `docs/.vitepress/config.ts`, en op de beginpagina, `docs/index.md`.
 
+## Redactiescherm
+
+Op `/admin` staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Hij is nog in proef en werkt alleen lokaal:
+
+1. Start `pnpm dev` en open http://localhost:5173/admin/index.html in Chrome of Edge.
+2. Klik op **Werken met een lokale repository** en kies de map van deze repo.
+3. Pas een hoofdstuk aan en klik op **Opslaan**. De wijziging staat dan in je bestanden; `git diff` laat zien wat er veranderde.
+
+Selecteer eerst de tekst als je een link toevoegt. Zonder selectie maakt de editor de hele alinea tot link.
+
+- `docs/public/admin/config.yml`: welke hoofdstukken en knoppen er zijn.
+- `cms/`: bundelt de editor bij het bouwen, met een eigen knop voor iconen. De editor komt bewust niet van een externe server.
+
 ## De site lokaal bekijken
 
 Nodig: Node.js (versie in `.nvmrc`) en pnpm 10.

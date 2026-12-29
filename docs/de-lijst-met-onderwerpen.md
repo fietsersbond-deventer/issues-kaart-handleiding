@@ -14,13 +14,13 @@ Met de filterknop ![filter](/iconen/filter.svg) kies je categorieÃ«n en tags. â€
 
 Als je bent ingelogd, staan achter elk onderwerp extra knoppen:
 
-| Knop                                                | Wat betekent het?                                                   |
-| --------------------------------------------------- | ------------------------------------------------------------------- |
-| ![potlood](/iconen/potlood.svg) Potlood             | Het onderwerp bewerken                                              |
-| ![prullenbak](/iconen/prullenbak.svg) Prullenbak    | Het onderwerp verwijderen                                           |
-| ![i-tje](/iconen/informatie.svg) i-tje              | Zien wie het onderwerp het laatst heeft aangepast, en wanneer       |
+| Knop | Wat betekent het? |
+| --- | --- |
+| ![potlood](/iconen/potlood.svg) Potlood | Het onderwerp bewerken |
+| ![prullenbak](/iconen/prullenbak.svg) Prullenbak | Het onderwerp verwijderen |
+| ![i-tje](/iconen/informatie.svg) i-tje | Zien wie het onderwerp het laatst heeft aangepast, en wanneer |
 | ![tekstballon](/iconen/opmerkingen.svg) Tekstballon | Opmerkingen lezen of plaatsen; het cijfer is het aantal opmerkingen |
-| ![slotje](/iconen/slotje.svg) Slotje                | Iemand anders is het onderwerp nu aan het bewerken                  |
+| ![slotje](/iconen/slotje.svg) Slotje | Iemand anders is het onderwerp nu aan het bewerken |
 
 ## Onderwerpen selecteren
 
@@ -49,16 +49,16 @@ Handig voor een overleg met de gemeente of een schouw op de fiets.
 
 Je kunt kiezen uit deze kolommen:
 
-| Kolom             | Inhoud                                                                 |
-| ----------------- | ---------------------------------------------------------------------- |
-| Nummer            | Het nummer van het onderwerp                                           |
-| Foto              | De eerste foto uit de beschrijving                                     |
-| Onderwerp         | Titel, datum van de laatste wijziging en het begin van de beschrijving |
-| Categorie en Tags | Los van elkaar te kiezen                                               |
-| Laatste opmerking | Alleen beschikbaar als er opmerkingen zijn                             |
-| Kaartje           | Een kaartje van de plek                                                |
-| QR-code           | Scan de code om het onderwerp op de kaart te openen                    |
-| Notities          | Een lege kolom om in te schrijven                                      |
+| Kolom | Inhoud |
+| --- | --- |
+| Nummer | Het nummer van het onderwerp |
+| Foto | De eerste foto uit de beschrijving |
+| Onderwerp | Titel, datum van de laatste wijziging en het begin van de beschrijving |
+| Categorie en Tags | Los van elkaar te kiezen |
+| Laatste opmerking | Alleen beschikbaar als er opmerkingen zijn |
+| Kaartje | Een kaartje van de plek |
+| QR-code | Scan de code om het onderwerp op de kaart te openen |
+| Notities | Een lege kolom om in te schrijven |
 
 ![Het afdrukvoorbeeld met bovenaan de keuze voor kolommen en papierrichting](/afbeeldingen/afdrukken.png)
 
