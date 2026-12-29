@@ -1,0 +1,54 @@
+# Tekst en beeld
+
+De beschrijving maak je in een eenvoudige teksteditor. Vind je het venster te klein, klik dan op ![volledig scherm](/iconen/volledig-scherm.svg) boven het formulier.
+
+![Een onderwerp bewerken op volledig scherm, met de knoppen voor opmaak boven de tekst](/afbeeldingen/teksteditor.png)
+
+## Een goede beschrijving
+
+- Houd het kort. Vermijd ambtelijke taal, vaktermen en afkortingen.
+- Begin met het probleem: wat is er mis, en voor wie?
+- Schrijf daarna wat de afdeling wil en wat de stand van zaken is.
+- Verdeel de tekst in korte alinea’s.
+
+## Opmaak
+
+Je kunt tekst **vet** of _cursief_ maken, tussenkoppen toevoegen, en lijsten met nummers, opsommingstekens of vinkjes maken. Selecteer de tekst en klik op de knop. Voor vet en cursief kun je ook Ctrl+B en Ctrl+I gebruiken.
+
+Voor tussenkoppen kies je Heading 2, 3 of 4. Begin met Heading 2 en gebruik Heading 3 alleen onder een Heading 2.
+
+## Links
+
+Zet de cursor op de plek waar de link moet komen, of selecteer de tekst die de link moet worden. Klik daarna op de linkknop ![link](/iconen/link.svg) of druk op Ctrl+K. Er opent een venster.
+
+- **Naar een ander onderwerp op je kaart:** typ een woord uit de titel en klik het onderwerp aan. Had je geen tekst geselecteerd, dan komt de titel als link in je tekst. De link blijft werken, ook als iemand later de titel of het webadres van dat onderwerp aanpast.
+- **Naar een andere website of een e-mailadres:** plak of typ het adres en klik op ‘Link toevoegen’.
+
+## Afbeeldingen
+
+1. Zet de cursor op de plek waar de afbeelding moet komen.
+2. Klik op de afbeeldingsknop ![afbeelding](/iconen/afbeelding.svg) en kies een bestand.
+
+- De eerste afbeelding in de tekst zie je ook op de kaart en in de lijst.
+- Afbeeldingen worden automatisch verkleind. Lezers kunnen erop klikken om ze te vergroten.
+- Er is geen aparte map met afbeeldingen. Haal je een afbeelding uit de tekst, dan is die weg. Bewaar het origineel dus zelf.
+
+## Goede foto’s
+
+Een goede foto maakt in één keer duidelijk wat er aan de hand is. Maak de foto het liefst zelf. Een beeld uit Google Street View is soms verouderd en laat de plek zien vanaf de auto.
+
+- Laat het probleem zien. Kies een standpunt waarop je de situatie meteen begrijpt, bijvoorbeeld vanaf de plek waar je fietst.
+- Laat de omgeving zien. Neem genoeg van de weg of het kruispunt mee, zodat de plek herkenbaar is.
+- Zet een fietser op de foto als dat kan. Een lege straat zegt minder.
+- Breng mensen niet herkenbaar in beeld. Fotografeer ze van achteren of van een afstand. Let ook op kentekens.
+
+## Street View
+
+Je kunt een Street View-beeld toevoegen. Bezoekers zien eerst een afbeelding. Google Street View laadt pas als ze daarop klikken. Zo houden we rekening met de privacyregels (AVG).
+
+1. Open de plek in Street View in Google Maps en kopieer de link via de deelknop. Een link naar een gewone kaartlocatie werkt niet.
+2. Klik onder de editor op ‘Street View toevoegen’ en plak de link.
+3. Klik op ‘Ophalen’ en controleer het voorbeeld.
+4. Klik op ‘Invoegen’.
+
+Wil je het beeld later wijzigen? Verwijder dan de afbeelding en voeg een nieuwe link toe.

@@ -15,7 +15,15 @@ export default defineConfig({
     // Eén regel per hoofdstuk, in leesvolgorde.
     sidebar: [
       { text: "Welkom", link: "/" },
+      { text: "Inleiding", link: "/inleiding" },
+      { text: "Inloggen", link: "/inloggen" },
       { text: "De kaart bekijken", link: "/de-kaart-bekijken" },
+      { text: "Een onderwerp toevoegen", link: "/een-onderwerp-toevoegen" },
+      { text: "Tekst en beeld", link: "/tekst-en-beeld" },
+      { text: "De lijst met onderwerpen", link: "/de-lijst-met-onderwerpen" },
+      { text: "Samenwerken", link: "/samenwerken" },
+      { text: "Beheer", link: "/beheer" },
+      { text: "Hulp en contact", link: "/hulp-en-contact" },
     ],
     outline: { label: "Op deze pagina" },
     docFooter: { prev: "Vorige", next: "Volgende" },
