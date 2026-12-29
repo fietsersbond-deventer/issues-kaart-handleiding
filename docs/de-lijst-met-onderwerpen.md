@@ -1,3 +1,7 @@
+---
+order: 6
+---
+
 # De lijst met onderwerpen
 
 Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Je ziet dezelfde onderwerpen als op de kaart, maar dan onder elkaar. Klik op een onderwerp om het op de kaart te openen. De onderwerpen die het laatst zijn bijgewerkt, staan bovenaan.

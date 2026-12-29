@@ -9,6 +9,7 @@
     "build": "pnpm build:cms && vitepress build docs",
     "build:cms": "vite build cms",
     "preview": "vitepress preview docs",
+    "test": "node --test tests/*.test.ts",
     "lint": "prettier --check .",
     "format": "prettier --write .",
     "screenshots": "playwright test",

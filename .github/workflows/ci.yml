@@ -36,6 +36,9 @@ jobs:
       - name: Opmaak controleren
         run: pnpm lint
 
+      - name: Tests draaien
+        run: pnpm test
+
       # Faalt ook bij een kapotte link of een ontbrekende afbeelding.
       - name: Build
         run: pnpm build

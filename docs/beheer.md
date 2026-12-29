@@ -1,3 +1,7 @@
+---
+order: 8
+---
+
 # Beheer
 
 Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet alleen de onderdelen waar je toegang toe hebt.

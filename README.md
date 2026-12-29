@@ -19,7 +19,11 @@ Afspraken:
 - Beschrijf de kaart zoals die op `main` staat. Die versie draait bij alle afdelingen.
 - Een knop zet je als icoon in de zin: `![delen](/iconen/delen.svg)`. De iconen staan in `docs/public/iconen`.
 
-Een nieuw hoofdstuk zet je ook in het menu, in `docs/.vitepress/config.ts`, en op de beginpagina, `docs/index.md`.
+Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd:
+
+- De titel is de eerste kop, `# Titel`. Zonder titel mislukt de build.
+- De volgorde staat bovenin als `order: 3`. Zonder `order` komt een hoofdstuk achteraan.
+- De bestandsnaam is het webadres. Verander die niet zomaar: links van buiten werken dan niet meer.
 
 ## Redactiescherm
 
@@ -29,9 +33,11 @@ Op `/admin` staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de
 2. Klik op **Werken met een lokale repository** en kies de map van deze repo.
 3. Pas een hoofdstuk aan en klik op **Opslaan**. De wijziging staat dan in je bestanden; `git diff` laat zien wat er veranderde.
 
+Je kunt ook hoofdstukken toevoegen, verwijderen en met **Volgorde wijzigen** verplaatsen. Verwijder je een hoofdstuk waar andere hoofdstukken naar linken, haal die links dan ook weg; anders mislukt de build. Staat een nieuw hoofdstuk lokaal nog niet in het menu, start `pnpm dev` dan opnieuw.
+
 Selecteer eerst de tekst als je een link toevoegt. Zonder selectie maakt de editor de hele alinea tot link.
 
-- `docs/public/admin/config.yml`: welke hoofdstukken en knoppen er zijn.
+- `docs/public/admin/config.yml`: welke velden en knoppen de editor heeft.
 - `cms/`: bundelt de editor bij het bouwen, met een eigen knop voor iconen. De editor komt bewust niet van een externe server.
 
 ## De site lokaal bekijken
@@ -65,7 +71,7 @@ Wil je screenshots van een versie die nog niet op `main` staat, wijs dan je eige
 
 ## Online zetten
 
-Dat gaat vanzelf. Bij elke pull request controleert GitHub de opmaak en bouwt de site; een kapotte link of ontbrekende afbeelding maakt de controle rood. Na een merge naar `main` staat de nieuwe versie een paar minuten later online. De stappen staan in [`ci.yml`](.github/workflows/ci.yml).
+Dat gaat vanzelf. Bij elke pull request controleert GitHub de opmaak van de code, draait de tests en bouwt de site; een kapotte link of ontbrekende afbeelding maakt de controle rood. Na een merge naar `main` staat de nieuwe versie een paar minuten later online. De stappen staan in [`ci.yml`](.github/workflows/ci.yml).
 
 Is de controle rood door de opmaak? `pnpm format` herstelt dat.
 

@@ -15,76 +15,40 @@ logo:
 media_folder: docs/public/afbeeldingen
 public_folder: /afbeeldingen
 
-# Alleen bestaande hoofdstukken: een nieuw hoofdstuk moet ook in het menu en op
-# de beginpagina.
+# Webadressen zonder accenten of vreemde tekens.
+slug:
+  encoding: ascii
+  clean_accents: true
+
 collections:
   - name: hoofdstukken
     label: Hoofdstukken
-    files:
-      - name: index
-        label: Welkom
-        file: docs/index.md
-        preview_path: /
-        fields: &tekst
-          - name: body
-            label: Tekst
-            widget: richtext
-            link_format: file
-            linked_images: false
-            captioned_images: false
-            buttons:
-              - bold
-              - italic
-              - link
-              - heading-one
-              - heading-two
-              - heading-three
-              - bulleted-list
-              - numbered-list
-            # icoon eerst, anders behandelt de editor iconen als afbeelding.
-            editor_components: [icoon, image, table]
-      - name: inleiding
-        label: Inleiding
-        file: docs/inleiding.md
-        preview_path: /inleiding
-        fields: *tekst
-      - name: inloggen
-        label: Inloggen
-        file: docs/inloggen.md
-        preview_path: /inloggen
-        fields: *tekst
-      - name: de-kaart-bekijken
-        label: De kaart bekijken
-        file: docs/de-kaart-bekijken.md
-        preview_path: /de-kaart-bekijken
-        fields: *tekst
-      - name: een-onderwerp-toevoegen
-        label: Een onderwerp toevoegen
-        file: docs/een-onderwerp-toevoegen.md
-        preview_path: /een-onderwerp-toevoegen
-        fields: *tekst
-      - name: tekst-en-beeld
-        label: Tekst en beeld
-        file: docs/tekst-en-beeld.md
-        preview_path: /tekst-en-beeld
-        fields: *tekst
-      - name: de-lijst-met-onderwerpen
-        label: De lijst met onderwerpen
-        file: docs/de-lijst-met-onderwerpen.md
-        preview_path: /de-lijst-met-onderwerpen
-        fields: *tekst
-      - name: samenwerken
-        label: Samenwerken
-        file: docs/samenwerken.md
-        preview_path: /samenwerken
-        fields: *tekst
-      - name: beheer
-        label: Beheer
-        file: docs/beheer.md
-        preview_path: /beheer
-        fields: *tekst
-      - name: hulp-en-contact
-        label: Hulp en contact
-        file: docs/hulp-en-contact.md
-        preview_path: /hulp-en-contact
-        fields: *tekst
+    label_singular: Hoofdstuk
+    folder: docs
+    # De naam komt uit de kop in de tekst. Met het standaardsjabloon {{title}} niet.
+    slug: "{{slug}}"
+    preview_path: "{{slug}}"
+    # Bewaart de volgorde als `order` in elk hoofdstuk; het menu gebruikt die.
+    reorder: true
+    fields:
+      - name: body
+        label: Tekst
+        widget: richtext
+        default: "# Titel van het hoofdstuk"
+        link_format: file
+        linked_images: false
+        captioned_images: false
+        buttons:
+          - bold
+          - italic
+          - link
+          - heading-one
+          - heading-two
+          - heading-three
+          - bulleted-list
+          - numbered-list
+        # icoon eerst, anders behandelt de editor iconen als afbeelding.
+        editor_components: [icoon, image, table]
+    index_file:
+      name: index
+      label: Welkom
