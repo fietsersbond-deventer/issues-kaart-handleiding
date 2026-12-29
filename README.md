@@ -27,6 +27,8 @@ Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia C
 
 Een redacteur toevoegen doe je als eigenaar van de repo, bij **Settings > Collaborators**. Stuur daarna de link naar [REDACTIE.md](REDACTIE.md).
 
+Het inloggen loopt via een GitHub App, "Handleiding knelpuntenkaart", van de eigenaar van de repo. Die is alleen op deze repo geïnstalleerd. Een kleine Cloudflare Worker, `handleiding-login`, wisselt de inlogcode om; dat is de [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth), versie `9b51c2d6`. Daar staan de Client ID, de client secret en het toegestane domein. Doet de Worker het niet, dan kun je inloggen met een toegangstoken.
+
 Lokaal uitproberen, zonder iets naar GitHub te sturen:
 
 1. Start `pnpm dev` en open http://localhost:5173/admin/index.html in Chrome of Edge.

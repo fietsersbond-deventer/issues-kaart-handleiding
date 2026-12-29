@@ -8,11 +8,10 @@ Je kunt de teksten van [de handleiding](https://handleiding.kaart.fietsersbond.n
 
 1. Maak een account op [GitHub](https://github.com/signup), als je dat nog niet hebt. Geef je gebruikersnaam door aan de beheerder van de handleiding.
 2. Je krijgt een uitnodiging per mail. Accepteer die.
-3. [Maak een toegangscode](https://github.com/settings/tokens/new?scopes=repo&description=Handleiding). Kies bij **Expiration** hoelang de code geldig is, bijvoorbeeld 90 dagen, en klik onderaan op **Generate token**.
-4. Kopieer de code meteen en sla hem op in je wachtwoordmanager. GitHub laat hem maar één keer zien, en je hebt hem weer nodig op een andere computer of in een andere browser. Deel hem met niemand.
-5. Open het [redactiescherm](https://handleiding.kaart.fietsersbond.nl/admin/), klik op **Inloggen met een toegangstoken** en plak de code. De knop **Inloggen met GitHub** werkt bij ons niet.
+3. Open het [redactiescherm](https://handleiding.kaart.fietsersbond.nl/admin/) en klik op **Inloggen met GitHub**.
+4. De eerste keer vraagt GitHub of de app "Handleiding knelpuntenkaart" namens jou mag werken. Klik op **Authorize**. De app kan alleen bij de handleiding.
 
-Je browser onthoudt de code. Is hij verlopen, herhaal dan stap 3 tot en met 5.
+Je blijft ingelogd in deze browser. Verschijnt er na het klikken geen venster, sta dan pop-ups toe voor deze site.
 
 ## Een tekst aanpassen
 
