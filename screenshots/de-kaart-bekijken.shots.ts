@@ -21,3 +21,11 @@ test("kaart-gefilterd", async ({ page }) => {
   await page.mouse.move(640, 5);
   await capture(page, "kaart-gefilterd");
 });
+
+test("kaart-lagen", async ({ page }) => {
+  await page.goto("/kaart");
+  await zoomToCity(page);
+  await page.getByRole("button", { name: "Kaartlaag Fietsongeval" }).click();
+  await page.mouse.move(640, 5);
+  await capture(page, "kaart-lagen");
+});

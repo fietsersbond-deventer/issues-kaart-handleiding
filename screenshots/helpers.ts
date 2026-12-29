@@ -3,7 +3,10 @@ import { password, users } from "./seed.ts";
 
 /** Slaat het scherm op zodra alle kaarttegels binnen zijn. */
 export async function capture(page: Page, name: string) {
+  // "networkidle" geldt alleen voor het laden van de pagina, niet voor tegels
+  // die de kaart na een klik of zoomstap ophaalt.
   await page.waitForLoadState("networkidle");
+  await page.waitForTimeout(3000);
   await page.screenshot({
     path: `docs/public/afbeeldingen/${name}.png`,
     animations: "disabled",

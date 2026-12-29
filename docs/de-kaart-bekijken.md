@@ -24,11 +24,24 @@ Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat 
 
 Onderaan de legenda kun je wisselen tussen drie ondergronden:
 
-- **Licht:** een rustige grijze kaart.
-- **Fiets:** een kaart met fietsinfrastructuur, van CyclOSM.
-- **Foto:** een luchtfoto met straatnamen, van het Kadaster.
+- **Licht:** een rustige grijze kaart, van het Kadaster.
+- **Fiets:** een kaart met onder meer fietspaden, fietsroutes en knooppunten, van CyclOSM.
+- **Foto:** een luchtfoto met straatnamen.
 
-Je afdeling kan andere ondergronden instellen. Dan zie je andere namen.
+## Extra lagen tonen
+
+Onder de ondergronden staan lagen die je over de kaart heen legt. Klik op een laag om die aan te zetten, en nog een keer om die uit te zetten. Je kunt meer lagen tegelijk aanzetten, bij elke ondergrond.
+
+- **Fietspaden:** fietspaden en andere fietsvoorzieningen, uit OpenStreetMap. Zie je niets? Zoom dan verder in.
+- **Fietsongeval:** geregistreerde ongevallen van 2022 tot en met 2024 met een fiets, e-bike, fatbike of speedpedelec, van Rijkswaterstaat.
+
+![De kaart met de laag Fietsongeval aan; die laag heeft een zwarte rand in de legenda](/afbeeldingen/kaart-lagen.png)
+
+Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor uitleg.
+
+**Let op:** niet elk ongeval wordt geregistreerd. Vooral ongevallen zonder andere weggebruiker ontbreken vaak. Een plek zonder ongevallen op de kaart is dus niet altijd veilig.
+
+De kaart onthoudt je keuze zolang het tabblad open is. Je afdeling kan andere ondergronden en lagen instellen. Dan zie je andere namen.
 
 ## Een onderwerp delen
 
