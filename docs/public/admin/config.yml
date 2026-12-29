@@ -3,6 +3,8 @@ backend:
   name: github
   repo: fietsersbond-deventer/issues-kaart-handleiding
   branch: main
+  # Regelt het inloggen met GitHub; zie README.
+  base_url: https://handleiding-login.arjen-haayman-fietsersbond.workers.dev
 
 # Elk concept wordt een pull request; niets gaat rechtstreeks naar main.
 publish_mode: editorial_workflow
