@@ -1,0 +1,53 @@
+# Een onderwerp toevoegen
+
+## In zes stappen
+
+Log in en klik rechtsboven op het plusje ![toevoegen](/iconen/toevoegen.svg).
+
+1. Zoek de plek op de kaart. Kies boven het formulier een punt ![punt](/iconen/punt.svg), lijn ![lijn](/iconen/lijn.svg) of vlak ![vlak](/iconen/vlak.svg) en teken het op de kaart.
+2. Vul een titel in.
+3. Geef een beschrijving en voeg een foto toe. Zie [Tekst en beeld](./tekst-en-beeld.md).
+4. Kies een categorie.
+5. Kies eventueel tags.
+6. Klik op ‘Opslaan’.
+
+Lukt opslaan niet? Controleer of je een titel, een beschrijving en een plek op de kaart hebt ingevuld.
+
+![Links de kaart, rechts het formulier voor een nieuw onderwerp](/afbeeldingen/onderwerp-toevoegen.png)
+
+## Tekenen op de kaart
+
+Er zijn drie soorten vormen:
+
+- **Punt:** klik één keer op de juiste plek.
+- **Lijn:** klik op het beginpunt en op elke bocht. Dubbelklik om te stoppen.
+- **Vlak:** klik op elke hoek. Dubbelklik om te stoppen.
+
+Een onderwerp heeft één vorm. Teken je een nieuwe, dan vervangt die de oude. Bij een bestaand onderwerp vraagt de kaart eerst of je dat wilt.
+
+## Een vorm aanpassen
+
+Open het onderwerp, klik op het potlood ![potlood](/iconen/potlood.svg) en ga op de kaart naar de vorm. Er verschijnt een blauw bolletje.
+
+- **Punt verplaatsen:** sleep het blauwe bolletje.
+- **Punt toevoegen:** sleep aan de lijn tussen twee punten.
+
+## Tags kiezen
+
+Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. Zo houd je de lijst kort en werkt filteren goed.
+
+Staat je tag er niet bij, dan kun je een nieuwe typen. Dat kan alleen als je toegang hebt tot het beheer van tags.
+
+## Het webadres aanpassen
+
+Onder de titel staat het webadres van het onderwerp. De kaart maakt dat zelf op basis van de titel. Je kunt het laatste deel aanpassen, bijvoorbeeld om het korter te maken.
+
+Pas je later de titel aan, dan blijft het webadres hetzelfde. Klik op ![opnieuw maken](/iconen/herstellen.svg) om het ook bij te werken.
+
+Hebben onderwerpen dezelfde titel, dan krijgt het webadres automatisch een volgnummer.
+
+## Een onderwerp wijzigen of verwijderen
+
+Open het onderwerp en klik op het potlood ![potlood](/iconen/potlood.svg). Pas het aan en klik op ‘Opslaan’, of kies ‘Verwijderen’.
+
+**Let op:** verwijderen kun je niet ongedaan maken.

@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import type { DatabaseSync } from "node:sqlite";
 
 // Verzonnen gegevens. De repo is openbaar: zet hier nooit echte onderwerpen in.
@@ -123,6 +124,33 @@ const issues: Issue[] = [
   ],
 ];
 
+// Eigen foto's van vrijwilligers, overgenomen van de testkaart.
+const photos: Record<string, string> = {
+  "Voorbeeld: krappe rotonde": "rotonde",
+  "Voorbeeld: hobbelig fietspad": "fietspad",
+};
+
+export const password = "alleen-voor-screenshots";
+export const users = {
+  admin: { id: 1, username: "anna@example.test", name: "Anna Voorbeeld" },
+  user: { id: 2, username: "bram@example.test", name: "Bram Voorbeeld" },
+};
+
+const comments = [
+  [
+    "Voorbeeld: krappe rotonde",
+    users.user.id,
+    "Besproken met de gemeente. Zij kijken naar de voorrang.",
+    "2026-01-20 10:30:00",
+  ],
+  [
+    "Voorbeeld: krappe rotonde",
+    users.admin.id,
+    "Mooi. Ik zet het op de agenda voor het volgende overleg.",
+    "2026-01-21 19:15:00",
+  ],
+] as const;
+
 const introduction = `<h1>Welkom bij de Fietsersbond</h1>
 <p>Deze kaart toont alle onderwerpen waar we ons mee bezighouden.</p>
 <p><strong>Om te beginnen:</strong></p>
@@ -138,14 +166,35 @@ function markerImage(iconBody: string, color: string) {
   return `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
 }
 
-/** @param icons de MDI-iconen: SVG-inhoud per naam, zonder "mdi-" ervoor */
+function photoHtml(title: string) {
+  const photo = photos[title];
+  if (!photo) return "";
+  const data = readFileSync(
+    new URL(`./fotos/${photo}.jpg`, import.meta.url),
+    "base64",
+  );
+  return `<p><img src="data:image/jpeg;base64,${data}"></p>`;
+}
+
+/**
+ * @param icons de MDI-iconen: SVG-inhoud per naam, zonder "mdi-" ervoor
+ * @param passwordHash de bcrypt-hash van `password`, voor alle gebruikers
+ */
 export function seed(
   database: DatabaseSync,
   icons: Record<string, { body: string }>,
+  passwordHash: string,
 ) {
   database.exec(
-    "DELETE FROM issue_tags; DELETE FROM issues; DELETE FROM tags; DELETE FROM legend;",
+    "DELETE FROM users; DELETE FROM issue_tags; DELETE FROM issues; DELETE FROM tags; DELETE FROM legend;",
   );
+
+  const insertUser = database.prepare(
+    "INSERT INTO users (id, username, name, role, password_hash) VALUES (?, ?, ?, ?, ?)",
+  );
+  for (const [role, { id, username, name }] of Object.entries(users)) {
+    insertUser.run(id, username, name, role, passwordHash);
+  }
 
   const insertCategory = database.prepare(
     "INSERT INTO legend (name, color, icon, description, icon_data_url) VALUES (?, ?, ?, ?, ?)",
@@ -167,8 +216,8 @@ export function seed(
   for (const tag of tags) insertTag.run(...tag);
 
   const insertIssue = database.prepare(
-    `INSERT INTO issues (title, slug, description, plain_text, legend_id, geometry, created_at)
-     VALUES (?, ?, ?, ?, (SELECT id FROM legend WHERE name = ?), ?, '2026-01-15 12:00:00')`,
+    `INSERT INTO issues (title, slug, description, plain_text, image_version, legend_id, geometry, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, (SELECT id FROM legend WHERE name = ?), ?, '2026-01-15 12:00:00', ?)`,
   );
   const insertIssueTag = database.prepare(
     "INSERT INTO issue_tags (issue_id, tag_id) SELECT ?, id FROM tags WHERE tag = ?",
@@ -185,12 +234,24 @@ export function seed(
     const { lastInsertRowid } = insertIssue.run(
       title,
       `voorbeeld-${index + 1}`,
-      `<p>${text}</p>`,
+      `<p>${text}</p>${photoHtml(title)}`,
       text,
+      // Zonder versie toont de kaart geen foto in de lijst.
+      photos[title] ?? null,
       category,
       JSON.stringify(geometry),
+      // Onderwerpen met een foto staan zo bovenaan in de lijst.
+      photos[title] ? "2026-01-16 12:00:00" : "2026-01-15 12:00:00",
     );
     for (const tag of issueTags) insertIssueTag.run(lastInsertRowid, tag);
+  }
+
+  const insertComment = database.prepare(
+    `INSERT INTO comments (issue_id, author_id, body, plain_text, created_at)
+     VALUES ((SELECT id FROM issues WHERE title = ?), ?, ?, ?, ?)`,
+  );
+  for (const [title, authorId, text, createdAt] of comments) {
+    insertComment.run(title, authorId, `<p>${text}</p>`, text, createdAt);
   }
 
   const setText = database.prepare(

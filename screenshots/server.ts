@@ -4,10 +4,11 @@
  */
 import { execFileSync, spawn } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
-import { seed } from "./seed.ts";
+import { password, seed } from "./seed.ts";
 
 const REPOSITORY = "https://github.com/fietsersbond-deventer/issues-kaart.git";
 const app = resolve(process.env.KAART_DIR ?? ".kaart");
@@ -52,7 +53,8 @@ const database = new DatabaseSync(databasePath);
 const mdi = JSON.parse(
   readFileSync(join(app, "node_modules/@iconify-json/mdi/icons.json"), "utf8"),
 );
-seed(database, mdi.icons);
+const bcrypt = createRequire(join(app, "package.json"))("bcryptjs");
+seed(database, mdi.icons, bcrypt.hashSync(password, 4));
 database.close();
 run("pnpm", ["exec", "nuxt", "build", "--dotenv", "/dev/null"]);
 

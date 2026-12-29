@@ -45,7 +45,8 @@ Heb je Google Chrome al, dan kan het zonder die eerste stap: `BROWSER_CHANNEL=ch
 Het commando haalt de laatste versie van de kaart op in `.kaart`, bouwt die en start hem met een tijdelijke database vol verzonnen gegevens. Er is internet nodig, ook voor de achtergrondkaart. Poort 3200 moet vrij zijn.
 
 - `screenshots/*.shots.ts`: welke screenshots er zijn, één bestand per hoofdstuk.
-- `screenshots/seed.ts`: de verzonnen onderwerpen, categorieën en tags.
+- `screenshots/seed.ts`: de verzonnen gebruikers, onderwerpen, categorieën en tags.
+- `screenshots/fotos`: eigen foto's van vrijwilligers, zonder herkenbare mensen of kentekens. Gebruik geen beelden uit Google Street View.
 
 Wil je screenshots van een versie die nog niet op `main` staat, wijs dan je eigen kopie van de kaart aan: `KAART_DIR=../fietsersbond-kaart pnpm screenshots`. Stop daar eerst de devserver, want de build gebruikt dezelfde bestanden.
 
