@@ -47,6 +47,10 @@ Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor ui
 
 De kaart onthoudt je keuze zolang het tabblad open is. Je afdeling kan andere ondergronden en lagen instellen. Dan zie je andere namen.
 
+### Andere kaartlagen mogelijk
+
+Als je voor jullie afdeling andere lagen zou willen zien, dan is dat in principe mogelijk. Stuur een berichtje naar [website@kaart.fietsersbond.nl](mailto:website@kaart.fietsersbond.nl) om het voor te stellen
+
 ## Een onderwerp delen
 
 Open een onderwerp en klik op de deelknop ![delen](/iconen/delen.svg) naast de titel. Op een telefoon, en op sommige computers, kies je daarna een app, zoals Signal of e-mail. Zie je ‘URL gekopieerd!’, dan staat de link op je klembord en kun je hem ergens plakken.
