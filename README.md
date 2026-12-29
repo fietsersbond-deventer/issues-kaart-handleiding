@@ -52,13 +52,44 @@ Wil je screenshots van een versie die nog niet op `main` staat, wijs dan je eige
 
 ## Online zetten
 
-De site bestaat alleen uit losse bestanden; op de server draait er niets voor. Bouwen en kopiëren gaat in één keer:
+Dat gaat vanzelf. Bij elke pull request controleert GitHub de opmaak en bouwt de site; een kapotte link of ontbrekende afbeelding maakt de controle rood. Na een merge naar `main` staat de nieuwe versie een paar minuten later online. De stappen staan in [`ci.yml`](.github/workflows/ci.yml).
+
+Is de controle rood door de opmaak? `pnpm format` herstelt dat.
+
+Zelf online zetten kan ook, als je toegang hebt tot de server:
 
 ```bash
 DEPLOYMENT_TARGET=gebruiker@server:/var/www/handleiding/ pnpm deploy:site
 ```
 
-Bestanden in die map die niet bij de site horen, worden verwijderd.
+De site bestaat alleen uit losse bestanden; op de server draait er niets voor. Bestanden in die map die niet bij de site horen, worden verwijderd.
+
+### Eenmalig instellen
+
+Maak als eigenaar van de repo op GitHub bij **Settings > Environments** de omgeving `production`. Kies bij **Deployment branches and tags** voor **Selected branches and tags** en voeg `main` toe.
+
+Maak daarna een sleutel die op de server alleen in de map van de handleiding mag schrijven. Vervang `gebruiker@server`:
+
+```bash
+repo=fietsersbond-deventer/issues-kaart-handleiding
+gh auth login   # als eigenaar van de repo
+
+ssh-keygen -t ed25519 -f deploy_handleiding -N "" -C "ci-deploy@handleiding"
+printf '\n%s %s\n' 'restrict,command="/usr/bin/rrsync -wo /var/www/handleiding"' "$(cat deploy_handleiding.pub)" |
+  ssh gebruiker@server 'cat >> ~/.ssh/authorized_keys'
+
+# Vergelijk de vingerafdrukken met die op de server:
+# ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
+ssh-keyscan -t ed25519 server | grep -v '^#' > known_hosts.deploy
+ssh-keygen -lf known_hosts.deploy
+
+gh secret set DEPLOY_SSH_KEY --env production -R $repo < deploy_handleiding
+gh secret set DEPLOY_KNOWN_HOSTS --env production -R $repo < known_hosts.deploy
+# Alleen een / als pad: de sleutel begint al in /var/www/handleiding.
+gh secret set DEPLOYMENT_TARGET --env production -R $repo --body "gebruiker@server:/"
+
+rm deploy_handleiding deploy_handleiding.pub known_hosts.deploy
+```
 
 De eerste keer moet nginx de site leren kennen. Zet [`nginx.conf`](nginx.conf) op de server als `/etc/nginx/sites-available/handleiding.conf` en voer daar uit:
 

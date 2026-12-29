@@ -8,6 +8,8 @@
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
+    "lint": "prettier --check . --ignore-path .gitignore",
+    "format": "prettier --write . --ignore-path .gitignore",
     "screenshots": "playwright test",
     "deploy:site": "pnpm build && rsync -rtz --delete docs/.vitepress/dist/ \"${DEPLOYMENT_TARGET:?ontbreekt, zie README}\""
   },
