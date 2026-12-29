@@ -1,0 +1,3 @@
+# Het redactiescherm maakt Markdown op zijn eigen manier op.
+docs/*.md
+pnpm-lock.yaml

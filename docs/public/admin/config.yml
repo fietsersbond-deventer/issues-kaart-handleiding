@@ -1,0 +1,54 @@
+# Redactiescherm op /admin, zie https://sveltiacms.app/docs
+backend:
+  name: github
+  repo: fietsersbond-deventer/issues-kaart-handleiding
+  branch: main
+
+# Elk concept wordt een pull request; niets gaat rechtstreeks naar main.
+publish_mode: editorial_workflow
+
+locale: nl
+site_url: https://handleiding.kaart.fietsersbond.nl
+logo:
+  src: /fietsersbond-logo.svg
+
+media_folder: docs/public/afbeeldingen
+public_folder: /afbeeldingen
+
+# Webadressen zonder accenten of vreemde tekens.
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: hoofdstukken
+    label: Hoofdstukken
+    label_singular: Hoofdstuk
+    folder: docs
+    # De naam komt uit de kop in de tekst. Met het standaardsjabloon {{title}} niet.
+    slug: "{{slug}}"
+    preview_path: "{{slug}}"
+    # Bewaart de volgorde als `order` in elk hoofdstuk; het menu gebruikt die.
+    reorder: true
+    fields:
+      - name: body
+        label: Tekst
+        widget: richtext
+        default: "# Titel van het hoofdstuk"
+        link_format: file
+        linked_images: false
+        captioned_images: false
+        buttons:
+          - bold
+          - italic
+          - link
+          - heading-one
+          - heading-two
+          - heading-three
+          - bulleted-list
+          - numbered-list
+        # icoon eerst, anders behandelt de editor iconen als afbeelding.
+        editor_components: [icoon, image, table]
+    index_file:
+      name: index
+      label: Welkom

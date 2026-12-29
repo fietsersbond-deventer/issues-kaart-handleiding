@@ -1,3 +1,7 @@
+---
+order: 2
+---
+
 # Inloggen
 
 Je hoeft niet in te loggen om de kaart te bekijken. Dat is alleen nodig om onderwerpen toe te voegen of te wijzigen.

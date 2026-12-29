@@ -1,3 +1,7 @@
+---
+order: 5
+---
+
 # Tekst en beeld
 
 De beschrijving maak je in een eenvoudige teksteditor. Vind je het venster te klein, klik dan op ![volledig scherm](/iconen/volledig-scherm.svg) boven het formulier.

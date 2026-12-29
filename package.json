@@ -5,11 +5,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
+    "dev": "pnpm build:cms && vitepress dev docs",
+    "build": "pnpm build:cms && vitepress build docs",
+    "build:cms": "vite build cms",
     "preview": "vitepress preview docs",
-    "lint": "prettier --check . --ignore-path .gitignore",
-    "format": "prettier --write . --ignore-path .gitignore",
+    "test": "node --test tests/*.test.ts",
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
     "screenshots": "playwright test",
     "deploy:site": "pnpm build && rsync -rtz --delete docs/.vitepress/dist/ \"${DEPLOYMENT_TARGET:?ontbreekt, zie README}\""
   },
@@ -19,8 +21,10 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
+    "@sveltia/cms": "5.26.3",
     "@types/node": "^24.19.5",
     "prettier": "^3.10.3",
+    "vite": "^8.4.6",
     "vitepress": "^1.6.4"
   }
 }

@@ -7,3 +7,6 @@ docs/.vitepress/dist
 
 playwright-report
 test-results
+
+# Gebundeld redactiescherm, zie cms/
+docs/public/admin/cms

@@ -1,3 +1,7 @@
+---
+order: 3
+---
+
 # De kaart bekijken
 
 Klik op een onderwerp op de kaart om de beschrijving te lezen. Ga er met de muis overheen voor een preview met titel, foto en tags. Punten van dezelfde categorie die dicht bij elkaar liggen, worden samengevoegd. Zoom in om ze los te zien.
