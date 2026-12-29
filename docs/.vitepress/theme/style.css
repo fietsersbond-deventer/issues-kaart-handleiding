@@ -1,0 +1,74 @@
+/* Letter en kleuren van de kaart. */
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/inter-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 600;
+  font-display: swap;
+  src: url("./fonts/inter-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 700;
+  font-display: swap;
+  src: url("./fonts/inter-700.woff2") format("woff2");
+}
+
+:root {
+  --fietsersbond-yellow: #ffd503;
+
+  --vp-font-family-base: "Inter", Arial, sans-serif;
+  /* Geel op wit is onleesbaar: links zijn zwart met een gele streep. */
+  --vp-c-brand-1: #111;
+  --vp-c-brand-2: #333;
+  --vp-c-brand-3: #111;
+  --vp-c-brand-soft: rgb(255 213 3 / 30%);
+  --vp-c-text-1: #111;
+  --vp-nav-bg-color: var(--fietsersbond-yellow);
+  --vp-sidebar-bg-color: #faf8ef;
+}
+
+/* De gele balk loopt over de hele breedte door, ook boven het zijmenu. */
+.VPNavBar,
+.VPNavBar .content-body,
+.VPNavBar .title {
+  background-color: var(--fietsersbond-yellow) !important;
+}
+.VPNavBar .divider {
+  display: none;
+}
+/* Het logo is deels geel en heeft daarom een witte achtergrond nodig. */
+.VPNavBarTitle .logo {
+  height: 40px;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+.vp-doc a {
+  text-decoration: underline;
+  text-decoration-color: var(--fietsersbond-yellow);
+  text-decoration-thickness: 3px;
+}
+.VPSidebarItem.is-active > .item .link > .text {
+  font-weight: 700;
+}
+
+.vp-doc img[src*="/afbeeldingen/"] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+/* Knoppen staan als icoon in de zin. */
+.vp-doc img[src*="/iconen/"] {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  padding: 2px;
+  vertical-align: middle;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+}
