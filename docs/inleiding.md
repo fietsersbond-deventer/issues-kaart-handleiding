@@ -6,17 +6,17 @@ order: 1
 
 ## Waarom deze kaart?
 
-De knelpuntenkaart kan een Fietsersbond-afdeling helpen om:
+De aandachtspuntenkaart kan een Fietsersbond-afdeling helpen om:
 
-- knelpunten voor fietsers in de gemeente te signaleren en op te volgen;
+- aandachtspunten voor fietsers in de gemeente te signaleren en op te volgen;
 - de inzet van de afdeling te laten zien aan vrijwilligers, leden, andere fietsers en de gemeente;
 - bij te dragen aan het landelijke werk van de Fietsersbond: het landelijk bureau kan signalen uit het hele land bundelen en vertalen naar verbetervoorstellen.
 
-## Wat is een knelpunt?
+## Wat is een aandachtspunt?
 
-Een knelpunt is een locatie, route of verkeerssituatie waar de veiligheid of het comfort van fietsers tekortschiet. Het gaat om een structureel probleem in het ontwerp of de inrichting.
+Een aandachtspunt is een locatie, route of verkeerssituatie waar de veiligheid of het comfort van fietsers tekortschiet. Het gaat om een structureel probleem in het ontwerp of de inrichting.
 
-Op de kaart heet een knelpunt een ‘onderwerp’. Je afdeling kan daar [een ander woord voor kiezen](./beheer.md#teksten-aanpassen).
+Op de kaart heet een aandachtspunt een ‘onderwerp’. Je afdeling kan daar [een ander woord voor kiezen](./beheer.md#teksten-aanpassen).
 
 ## Categorieën
 
