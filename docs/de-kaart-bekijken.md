@@ -8,6 +8,10 @@ Klik op een onderwerp op de kaart om de beschrijving te lezen. Ga er met de muis
 
 ![De kaart met onderwerpen, links de legenda en rechts de welkomsttekst](/afbeeldingen/kaart-overzicht.png)
 
+## Op een telefoon
+
+Op een telefoon staat de tekst in een paneel onder de kaart. Tik op het grijze streepje bovenaan het paneel om het groter te maken, en nog een keer om het weer kleiner te maken. Je kunt het streepje ook omhoog of omlaag slepen.
+
 ## Filteren met de legenda
 
 Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal onderwerpen.
@@ -46,6 +50,10 @@ Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor ui
 **Let op:** niet elk ongeval wordt geregistreerd. Vooral ongevallen zonder andere weggebruiker ontbreken vaak. Een plek zonder ongevallen op de kaart is dus niet altijd veilig.
 
 De kaart onthoudt je keuze zolang het tabblad open is. Je afdeling kan andere ondergronden en lagen instellen. Dan zie je andere namen.
+
+### Andere kaartlagen mogelijk
+
+Als je voor jullie afdeling andere lagen zou willen zien, dan is dat in principe mogelijk. Stuur een berichtje naar [website@kaart.fietsersbond.nl](mailto:website@kaart.fietsersbond.nl) om het voor te stellen.
 
 ## Een onderwerp delen
 
