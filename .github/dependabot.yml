@@ -1,0 +1,11 @@
+# Houdt de GitHub Actions bij. Die staan vast op een commit-SHA; Dependabot
+# werkt de SHA en het versiecommentaar erachter bij.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
