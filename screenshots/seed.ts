@@ -186,7 +186,7 @@ export function seed(
   passwordHash: string,
 ) {
   database.exec(
-    "DELETE FROM users; DELETE FROM issue_tags; DELETE FROM issues; DELETE FROM tags; DELETE FROM legend;",
+    "DELETE FROM users; DELETE FROM issue_tags; DELETE FROM issues; DELETE FROM tags; DELETE FROM categories;",
   );
 
   const insertUser = database.prepare(
@@ -197,7 +197,7 @@ export function seed(
   }
 
   const insertCategory = database.prepare(
-    "INSERT INTO legend (name, color, icon, description, icon_data_url) VALUES (?, ?, ?, ?, ?)",
+    "INSERT INTO categories (name, color, icon, description, icon_data_url) VALUES (?, ?, ?, ?, ?)",
   );
   for (const [name, color, icon, description] of categories) {
     const { body } = icons[icon.replace("mdi-", "")]!;
@@ -216,8 +216,8 @@ export function seed(
   for (const tag of tags) insertTag.run(...tag);
 
   const insertIssue = database.prepare(
-    `INSERT INTO issues (title, slug, description, plain_text, image_version, legend_id, geometry, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, (SELECT id FROM legend WHERE name = ?), ?, '2026-01-15 12:00:00', ?)`,
+    `INSERT INTO issues (title, slug, description, plain_text, image_version, category_id, geometry, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, (SELECT id FROM categories WHERE name = ?), ?, '2026-01-15 12:00:00', ?)`,
   );
   const insertIssueTag = database.prepare(
     "INSERT INTO issue_tags (issue_id, tag_id) SELECT ?, id FROM tags WHERE tag = ?",
