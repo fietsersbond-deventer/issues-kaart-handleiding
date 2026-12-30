@@ -10,7 +10,7 @@ export default defineConfig({
   appearance: false,
   markdown: { config: video },
   themeConfig: {
-    logo: { src: "/fietsersbond-logo.svg", alt: "Fietsersbond" },
+    logo: { src: "/fietsersbond-beeldmerk.webp", alt: "Fietsersbond" },
     siteTitle: "Handleiding",
     nav: [
       { text: "Oefenen", link: "https://test.kaart.fietsersbond.nl/kaart" },
