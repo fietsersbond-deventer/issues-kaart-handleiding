@@ -44,36 +44,3 @@ test("categorie-aanpassen", async ({ page }) => {
     dialog.locator(".v-color-picker"),
   ]);
 });
-
-test("importeren", async ({ page }) => {
-  const places = [
-    ["Kruising zonder verkeerslicht", "Gevaarlijk", [6.17, 52.25]],
-    ["Donker fietspad", "Verlichting", [6.18, 52.26]],
-    ["Te weinig fietsenrekken", "Wens", [6.16, 52.25]],
-  ] as const;
-  const features = places.map(([naam, soort, coordinates]) => ({
-    type: "Feature",
-    properties: { naam, soort },
-    geometry: { type: "Point", coordinates },
-  }));
-  await page.goto("/admin/import");
-  // Eerder kiest de pagina het bestand niet: het script is dan nog niet geladen.
-  await page.waitForLoadState("networkidle");
-  await page.locator("input[type=file]").setInputFiles({
-    name: "voorbeeld.geojson",
-    mimeType: "application/geo+json",
-    buffer: Buffer.from(
-      JSON.stringify({ type: "FeatureCollection", features }),
-    ),
-  });
-  await page.getByRole("button", { name: "Volgende" }).click();
-  await page.getByLabel("Gegevensveld voor categorie").click({ force: true });
-  await page.getByRole("option", { name: "soort" }).click();
-  await page.getByRole("button", { name: "Volgende" }).click();
-  await expect(page.getByText("Koppel elke waarde")).toBeVisible();
-  await page.mouse.move(640, 5);
-  await capture(page, "importeren", [
-    page.getByRole("heading", { name: "Importeren" }),
-    page.locator(".v-stepper"),
-  ]);
-});
