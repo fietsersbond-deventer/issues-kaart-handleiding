@@ -17,9 +17,26 @@ De beschrijving maak je in een eenvoudige teksteditor. Vind je het venster te kl
 
 ## Opmaak
 
-Je kunt tekst **vet** of _cursief_ maken, tussenkoppen toevoegen, en lijsten met nummers, opsommingstekens of vinkjes maken. Selecteer de tekst en klik op de knop. Voor vet en cursief kun je ook Ctrl+B en Ctrl+I gebruiken.
+Selecteer de tekst en klik op een knop. Je kunt ook eerst op de knop klikken en dan typen. Klik nog een keer op de knop om vet, cursief of een lijst weer uit te zetten.
 
-Voor tussenkoppen kies je Heading 2, 3 of 4. Begin met Heading 2 en gebruik Heading 3 alleen onder een Heading 2.
+| Knop | Wat doet het? |
+| --- | --- |
+| Normal | Gewone tekst. Hier kies je ook een tussenkop: Heading 2, 3 of 4 |
+| ![vet](/iconen/vet.svg) | Maakt tekst **vet** (Ctrl+B) |
+| ![cursief](/iconen/cursief.svg) | Maakt tekst _cursief_ (Ctrl+I) |
+| ![link](/iconen/link.svg) | Voegt een [link](#links) toe (Ctrl+K) |
+| ![afbeelding](/iconen/afbeelding.svg) | Voegt een [afbeelding](#afbeeldingen) toe |
+| ![genummerde lijst](/iconen/genummerde-lijst.svg) | Maakt een lijst met nummers |
+| ![opsomming](/iconen/opsomming.svg) | Maakt een lijst met opsommingstekens |
+| ![vinklijst](/iconen/vinklijst.svg) | Maakt een lijst met vakjes. Klik op een vakje om het aan of uit te vinken |
+| ![minder inspringen](/iconen/minder-inspringen.svg) | Zet een regel een niveau terug |
+| ![meer inspringen](/iconen/meer-inspringen.svg) | Laat een regel inspringen. Zo maak je een lijst in een lijst |
+
+Zo ziet het resultaat eruit:
+
+![Een voorbeeldtekst met drie soorten tussenkoppen, vet, cursief en lijsten met ingesprongen punten](/afbeeldingen/opmaak.png)
+
+Begin met Heading 2 en gebruik Heading 3 alleen onder een Heading 2.
 
 ## Links
 

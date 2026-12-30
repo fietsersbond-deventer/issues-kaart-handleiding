@@ -19,6 +19,65 @@ test("teksteditor", async ({ page }) => {
   ]);
 });
 
+test("opmaak", async ({ page }) => {
+  await login(page, "admin");
+  // Smal: anders is de tekst op de site te klein.
+  await page.setViewportSize({ width: 640, height: 900 });
+  await page.goto("/kaart/voorbeeld-1");
+  await page.getByRole("button", { name: "Bewerken", exact: true }).click();
+  await page.getByRole("button", { name: "Volledig scherm bewerken" }).click();
+  const dialog = page.getByRole("dialog");
+  const editor = dialog.locator(".ql-editor");
+  const press = (button: string) =>
+    dialog.locator(`.ql-toolbar ${button}`).click();
+  const type = (text: string) => page.keyboard.type(text);
+  const line = (text: string) => type(`${text}\n`);
+  const heading = async (level: number) => {
+    await press(".ql-header .ql-picker-label");
+    await press(`.ql-header .ql-picker-item[data-value="${level}"]`);
+    await line(`Heading ${level}`);
+  };
+  /** Twee punten met daartussen een ingesprongen punt. */
+  const list = async (kind: string, name: string) => {
+    await press(`.ql-list[value="${kind}"]`);
+    await line(name);
+    await press('.ql-indent[value="+1"]');
+    await line("Ingesprongen punt");
+    await press('.ql-indent[value="-1"]');
+    await line("Volgende punt");
+  };
+
+  // Het onderwerp wordt niet opgeslagen.
+  await editor.click();
+  await page.keyboard.press("ControlOrMeta+A");
+  await page.keyboard.press("Delete");
+  for (const level of [2, 3, 4]) await heading(level);
+  await type("Gewone tekst (Normal), met ");
+  await press(".ql-bold");
+  await type("vet");
+  await press(".ql-bold");
+  await type(" en ");
+  await press(".ql-italic");
+  await type("cursief");
+  await press(".ql-italic");
+  await line(".");
+  await list("ordered", "Lijst met nummers");
+  await list("bullet", "Lijst met opsommingstekens");
+  await list("check", "Lijst met vakjes");
+  // Weg met het lege vakje onderaan.
+  await page.keyboard.press("Backspace");
+  // Het vakje staat links in de regel.
+  await editor
+    .getByText("Lijst met vakjes")
+    .click({ position: { x: 10, y: 9 } });
+  await expect(editor.locator('[data-list="checked"]')).toHaveCount(1);
+  await page.mouse.move(640, 5);
+  await capture(page, "opmaak", [
+    dialog.locator(".ql-toolbar"),
+    editor.getByText("Volgende punt").last(),
+  ]);
+});
+
 test("link-toevoegen en street-view", async ({ page }) => {
   await login(page, "admin");
   await page.goto("/kaart/voorbeeld-2");
