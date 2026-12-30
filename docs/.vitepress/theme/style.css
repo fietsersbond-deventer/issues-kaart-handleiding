@@ -58,6 +58,11 @@
   font-weight: 700;
 }
 
+.vp-doc video {
+  width: 100%;
+  aspect-ratio: 1280 / 800;
+}
+.vp-doc video,
 .vp-doc img[src*="/afbeeldingen/"] {
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;

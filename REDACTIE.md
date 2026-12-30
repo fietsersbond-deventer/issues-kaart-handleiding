@@ -22,10 +22,11 @@ Je blijft ingelogd in deze browser. Verschijnt er na het klikken geen venster, s
 
 Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
-## Links en iconen
+## Links, iconen en filmpjes
 
 - **Link:** selecteer eerst de woorden waar de link op moet komen. Anders wordt de hele alinea een link.
 - **Icoon van een knop:** kies **Invoegen** en dan **Icoon van een knop**.
+- **Filmpje:** staat in het redactiescherm als een afbeelding zonder voorbeeld. Laat de bron staan; de tekst eromheen kun je gewoon aanpassen.
 
 ## Hoofdstukken toevoegen, verplaatsen of verwijderen
 
