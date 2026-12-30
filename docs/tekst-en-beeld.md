@@ -35,7 +35,16 @@ Zet de cursor op de plek waar de link moet komen, of selecteer de tekst die de l
 
 - De eerste afbeelding in de tekst zie je ook op de kaart en in de lijst.
 - Afbeeldingen worden automatisch verkleind. Lezers kunnen erop klikken om ze te vergroten.
-- Er is geen aparte map met afbeeldingen. Haal je een afbeelding uit de tekst, dan is die weg. Bewaar het origineel dus zelf.
+- Er is geen aparte map met afbeeldingen. Bewaar het origineel dus zelf.
+
+### Een verwijderde foto terugzetten
+
+Haal je een foto uit de tekst en sla je op, dan blijft die nog 90 dagen bewaard. Open het onderwerp om te bewerken. Onder de tekst zie je dan ‘Verwijderde foto’s’.
+
+- **Terugzetten:** de foto komt onderaan de tekst. Klik daarna op ‘Opslaan’.
+- **Definitief verwijderen:** de foto verdwijnt meteen uit de lijst. Dit kun je niet ongedaan maken.
+
+Een Street View-beeld komt terug als gewone foto. Wil je dat bezoekers Street View weer kunnen openen, voeg de link dan opnieuw toe.
 
 ## Goede foto’s
 
