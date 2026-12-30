@@ -71,21 +71,4 @@ Verwijder dan het account met de prullenbak ![prullenbak](/iconen/prullenbak.svg
 
 ## Gegevens importeren
 
-Heeft je afdeling al een kaart, bijvoorbeeld in Google My Maps? Dan kun je die onderwerpen in één keer overzetten. Standaard kunnen alleen beheerders dit. Probeer het eerst op de [testkaart](https://test.kaart.fietsersbond.nl/kaart).
-
-Geschikt zijn KML-, KMZ- en GeoJSON-bestanden van maximaal 25 MB. In Google My Maps kies je in het menu ‘Exporteren naar KML/KMZ’. Kies de hele kaart en laat ‘Exporteren als KML’ uit.
-
-1. Ga naar Beheer > Importeren en kies je bestand.
-2. Geef aan welke velden de titel, categorie, tags en beschrijving vormen.
-3. Koppel de gegevens aan bestaande categorieën, of maak nieuwe aan.
-4. Controleer het aantal onderwerpen en klik op ‘Importeren’.
-
-![Stap 3 van het importeren: elke waarde uit het bestand krijgt een categorie](/afbeeldingen/importeren.png)
-
-Goed om te weten:
-
-- Alle geïmporteerde onderwerpen krijgen dezelfde tag. Daarmee vind je ze terug, en kun je ze zo nodig in de lijst selecteren en verwijderen.
-- Importeer je hetzelfde bestand nog eens, dan staan de onderwerpen er dubbel in.
-- Verwijder je oude Google-kaart pas als je het resultaat hebt gecontroleerd. De foto’s worden tijdens de import nog bij Google opgehaald.
-
-Meer uitleg staat in de [uitgebreide importhandleiding](https://github.com/fietsersbond-deventer/issues-kaart/blob/main/docs/geojson-import.md).
+Heeft je afdeling al een kaart, bijvoorbeeld in Google My Maps? Dan kun je die onderwerpen in één keer overzetten. Zie [Gegevens importeren](./gegevens-importeren.md).
