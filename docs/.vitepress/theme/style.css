@@ -48,12 +48,9 @@
   .VPNavBar::before {
     content: "";
     position: absolute;
-    top: 0;
-    left: 36%;
+    inset: 0;
     z-index: -1;
-    width: 66%;
-    height: 100%;
-    background: url("/ellipse.svg") no-repeat center -30px / 100% auto;
+    background: url("/ellipse.svg") no-repeat 36vw -30px / 66vw auto;
     animation: arc-drop 1.2s cubic-bezier(0.68, -0.55, 0.27, 1.55) 0.4s
       backwards;
   }
@@ -79,6 +76,12 @@
 }
 .VPNavBarTitle .logo {
   height: 41px;
+}
+/* Op twee regels: anders valt de menuknop op een telefoon buiten beeld. */
+.VPNavBarTitle .title span {
+  width: min-content;
+  white-space: normal;
+  line-height: 1;
 }
 @media (max-width: 959px) {
   .VPNavBar .wrapper {
