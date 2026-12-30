@@ -139,6 +139,8 @@
 .vp-doc video,
 .vp-doc img[src*="/afbeeldingen/"] {
   border: 1px solid var(--vp-c-divider);
+  /* Een staand beeld, zoals van een telefoon, vult anders het hele scherm. */
+  max-height: 600px;
 }
 /* Knoppen staan als icoon in de zin. */
 .vp-doc img[src*="/iconen/"] {

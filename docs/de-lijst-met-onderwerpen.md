@@ -6,13 +6,15 @@ order: 6
 
 Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Je ziet dezelfde onderwerpen als op de kaart, maar dan onder elkaar. Klik op een onderwerp om het op de kaart te openen. De onderwerpen die het laatst zijn bijgewerkt, staan bovenaan.
 
-![De lijst met onderwerpen, met per onderwerp een foto, categorie, tags en knoppen](/afbeeldingen/lijst.png)
+![Een deel van de lijst, met per onderwerp de titel, categorie, tags en knoppen](/afbeeldingen/lijst.png)
 
 ## Zoeken en filteren
 
 Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën. Ben je ingelogd, dan zoek je ook in de opmerkingen. Zet woorden tussen aanhalingstekens om op een vaste combinatie te zoeken, zoals “veilige oversteek”.
 
 Met de filterknop ![filter](/iconen/filter.svg) kies je categorieën en tags. ‘Toon alles’ wist het filter. Het filter blijft staan als je wisselt tussen lijst en kaart.
+
+![Het venster Filter met een vinkje bij de categorie Gevaarlijk en daaronder de tags](/afbeeldingen/lijst-filteren.png)
 
 ## Knoppen per onderwerp
 
@@ -37,7 +39,7 @@ Je kunt meer onderwerpen tegelijk selecteren om ze af te drukken of te verwijder
 
 Je kunt tussendoor opnieuw zoeken en meer onderwerpen aanvinken; je selectie blijft staan. ‘Selectie wissen’ haalt alle vinkjes weg. Met ‘Annuleren’ stop je met selecteren.
 
-![De lijst met drie aangevinkte onderwerpen en bovenaan de knoppen Verwijderen en Afdrukken](/afbeeldingen/lijst-selecteren.png)
+![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.png)
 
 **Let op:** verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
 
@@ -64,7 +66,7 @@ Je kunt kiezen uit deze kolommen:
 | QR-code | Scan de code om het onderwerp op de kaart te openen |
 | Notities | Een lege kolom om in te schrijven |
 
-![Het afdrukvoorbeeld met bovenaan de keuze voor kolommen en papierrichting](/afbeeldingen/afdrukken.png)
+![Het afdrukvoorbeeld met bovenaan de keuze voor kolommen](/afbeeldingen/afdrukken.png)
 
 In de PDF kun je op een onderwerp klikken om het op de kaart te openen. De kaart onthoudt je keuze voor kolommen en papierrichting op je eigen computer.
 

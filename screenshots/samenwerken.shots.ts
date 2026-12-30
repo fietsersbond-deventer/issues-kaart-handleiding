@@ -13,17 +13,24 @@ test("slotje", async ({ page, browser, baseURL }) => {
   await login(page, "admin");
   await page.goto("/lijst");
   await page.getByRole("button", { name: /bewerkt door Bram/ }).hover();
-  await expect(page.getByText("wordt momenteel bewerkt door")).toBeVisible();
-  await capture(page, "slotje");
+  const tooltip = page.getByText("wordt momenteel bewerkt door");
+  await expect(tooltip).toBeVisible();
+  const row = page.getByRole("row", { name: /krappe rotonde/ });
+  await capture(page, "slotje", [
+    row.locator(".v-chip").first(),
+    row.getByRole("button").last(),
+    tooltip,
+  ]);
   await context.close();
 });
 
 test("opmerkingen", async ({ page }) => {
+  // Hoog genoeg voor alle opmerkingen onder het onderwerp.
+  await page.setViewportSize({ width: 1280, height: 1600 });
   await login(page, "admin");
   await page.goto("/kaart/voorbeeld-2");
-  await page
-    .getByRole("heading", { name: "Plaats een opmerking" })
-    .scrollIntoViewIfNeeded();
   await page.mouse.move(640, 5);
-  await capture(page, "opmerkingen");
+  await capture(page, "opmerkingen", [
+    page.getByRole("region", { name: "Opmerkingen" }),
+  ]);
 });

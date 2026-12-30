@@ -19,7 +19,12 @@ test("kaart-gefilterd", async ({ page }) => {
   ).toBeVisible();
   // De muis weg van de legenda, anders blijft de rij gemarkeerd.
   await page.mouse.move(640, 5);
-  await capture(page, "kaart-gefilterd");
+  await capture(
+    page,
+    "kaart-gefilterd",
+    [page.locator(".map-main .ol-viewport").first()],
+    0,
+  );
 });
 
 test("kaart-lagen", async ({ page }) => {
@@ -27,5 +32,16 @@ test("kaart-lagen", async ({ page }) => {
   await zoomToCity(page);
   await page.getByRole("button", { name: "Kaartlaag Fietsongeval" }).click();
   await page.mouse.move(640, 5);
-  await capture(page, "kaart-lagen");
+  await capture(
+    page,
+    "kaart-lagen",
+    [page.locator(".map-main .ol-viewport").first()],
+    0,
+  );
+});
+
+test("kaart-telefoon", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  await page.goto("/kaart");
+  await capture(page, "kaart-telefoon");
 });
