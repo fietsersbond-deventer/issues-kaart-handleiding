@@ -11,7 +11,7 @@ export default defineConfig({
   markdown: { config: video },
   themeConfig: {
     logo: { src: "/fietsersbond-beeldmerk.webp", alt: "Fietsersbond" },
-    siteTitle: "Handleiding",
+    siteTitle: "Fietsersbond Handleiding",
     nav: [
       { text: "Oefenen", link: "https://test.kaart.fietsersbond.nl/kaart" },
     ],
