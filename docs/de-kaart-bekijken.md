@@ -12,6 +12,8 @@ Klik op een onderwerp op de kaart om de beschrijving te lezen. Ga er met de muis
 
 Op een telefoon staat de tekst in een paneel onder de kaart. Tik op het grijze streepje bovenaan het paneel om het groter te maken, en nog een keer om het weer kleiner te maken. Je kunt het streepje ook omhoog of omlaag slepen.
 
+![De kaart op een telefoon, met onder de kaart het grijze streepje en de welkomsttekst](/afbeeldingen/kaart-telefoon.png)
+
 ## Filteren met de legenda
 
 Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal onderwerpen.

@@ -6,7 +6,7 @@ order: 8
 
 Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet alleen de onderdelen waar je toegang toe hebt.
 
-![Het beheerscherm met links het menu en rechts de lijst met tags](/afbeeldingen/beheer-tags.png)
+![Het menu van het beheerscherm, met daarnaast een deel van de lijst met tags](/afbeeldingen/beheer-tags.png)
 
 ## Wie mag wat?
 
@@ -21,6 +21,8 @@ Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet
 Ga naar Beheer > Categorieën. Je kunt een categorie toevoegen of aanpassen: naam, omschrijving, kleur en icoon. De omschrijving verschijnt als toelichting in de legenda. Verwijderen kan alleen als geen enkel onderwerp de categorie gebruikt.
 
 Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen). Dan betekenen ze bij elke afdeling hetzelfde.
+
+![Het venster Categorie aanpassen met naam, omschrijving, kleur en icoon](/afbeeldingen/categorie-aanpassen.png)
 
 ## Tags beheren
 
@@ -77,6 +79,8 @@ Geschikt zijn KML-, KMZ- en GeoJSON-bestanden van maximaal 25 MB. In Google My M
 2. Geef aan welke velden de titel, categorie, tags en beschrijving vormen.
 3. Koppel de gegevens aan bestaande categorieën, of maak nieuwe aan.
 4. Controleer het aantal onderwerpen en klik op ‘Importeren’.
+
+![Stap 3 van het importeren: elke waarde uit het bestand krijgt een categorie](/afbeeldingen/importeren.png)
 
 Goed om te weten:
 

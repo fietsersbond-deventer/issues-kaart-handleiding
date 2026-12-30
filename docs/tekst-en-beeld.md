@@ -6,7 +6,7 @@ order: 5
 
 De beschrijving maak je in een eenvoudige teksteditor. Vind je het venster te klein, klik dan op ![volledig scherm](/iconen/volledig-scherm.svg) boven het formulier.
 
-![Een onderwerp bewerken op volledig scherm, met de knoppen voor opmaak boven de tekst](/afbeeldingen/teksteditor.png)
+![De teksteditor, met de knoppen voor opmaak boven de tekst en een foto](/afbeeldingen/teksteditor.png)
 
 ## Een goede beschrijving
 
@@ -28,14 +28,16 @@ Zet de cursor op de plek waar de link moet komen, of selecteer de tekst die de l
 - **Naar een ander onderwerp op je kaart:** typ een woord uit de titel en klik het onderwerp aan. Had je geen tekst geselecteerd, dan komt de titel als link in je tekst. De link blijft werken, ook als iemand later de titel of het webadres van dat onderwerp aanpast.
 - **Naar een andere website of een e-mailadres:** plak of typ het adres en klik op ‘Link toevoegen’.
 
+![Het venster Link toevoegen: zoeken op ‘oversteek’ geeft twee onderwerpen](/afbeeldingen/link-toevoegen.png)
+
 ## Afbeeldingen
 
 1. Zet de cursor op de plek waar de afbeelding moet komen.
 2. Klik op de afbeeldingsknop ![afbeelding](/iconen/afbeelding.svg) en kies een bestand.
 
 - De eerste afbeelding in de tekst zie je ook op de kaart en in de lijst.
-- Afbeeldingen worden automatisch verkleind. Lezers kunnen erop klikken om ze te vergroten.
-- Er is geen aparte map met afbeeldingen. Bewaar het origineel dus zelf.
+- Lezers kunnen op een afbeelding klikken om die te vergroten.
+- Afbeeldingen worden automatisch verkleind. Alleen die kleinere versie wordt bewaard. Wil je het origineel houden, bewaar het dan zelf.
 
 ### Een verwijderde foto terugzetten
 
@@ -43,6 +45,8 @@ Haal je een foto uit de tekst en sla je op, dan blijft die nog 90 dagen bewaard.
 
 - **Terugzetten:** de foto komt onderaan de tekst. Klik daarna op ‘Opslaan’.
 - **Definitief verwijderen:** de foto verdwijnt meteen uit de lijst. Dit kun je niet ongedaan maken.
+
+![Onder ‘Verwijderde foto’s’ staat een foto met de knoppen Terugzetten en Definitief verwijderen](/afbeeldingen/verwijderde-foto.png)
 
 Een Street View-beeld komt terug als gewone foto. Wil je dat bezoekers Street View weer kunnen openen, voeg de link dan opnieuw toe.
 
@@ -63,5 +67,7 @@ Je kunt een Street View-beeld toevoegen. Bezoekers zien eerst een afbeelding. Go
 2. Klik onder de editor op ‘Street View toevoegen’ en plak de link.
 3. Klik op ‘Ophalen’ en controleer het voorbeeld.
 4. Klik op ‘Invoegen’.
+
+![Het venster Street View toevoegen met een geplakte link en de knop Ophalen](/afbeeldingen/street-view.png)
 
 Wil je het beeld later wijzigen? Verwijder dan de afbeelding en voeg een nieuwe link toe.

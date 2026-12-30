@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import type { DatabaseSync } from "node:sqlite";
 
@@ -166,14 +167,16 @@ function markerImage(iconBody: string, color: string) {
   return `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
 }
 
-function photoHtml(title: string) {
+/** Slaat de foto van een onderwerp op; geeft de hash terug, het adres van de foto. */
+function storePhoto(database: DatabaseSync, title: string) {
   const photo = photos[title];
-  if (!photo) return "";
-  const data = readFileSync(
-    new URL(`./fotos/${photo}.jpg`, import.meta.url),
-    "base64",
-  );
-  return `<p><img src="data:image/jpeg;base64,${data}"></p>`;
+  if (!photo) return null;
+  const data = readFileSync(new URL(`./fotos/${photo}.jpg`, import.meta.url));
+  const hash = createHash("sha256").update(data).digest("hex");
+  database
+    .prepare("INSERT INTO images (hash, mime_type, data) VALUES (?, ?, ?)")
+    .run(hash, "image/jpeg", data);
+  return hash;
 }
 
 /**
@@ -219,6 +222,9 @@ export function seed(
     `INSERT INTO issues (title, slug, description, plain_text, image_version, category_id, geometry, created_at, updated_at)
      VALUES (?, ?, ?, ?, ?, (SELECT id FROM categories WHERE name = ?), ?, '2026-01-15 12:00:00', ?)`,
   );
+  const linkPhoto = database.prepare(
+    "INSERT INTO issue_images (issue_id, image_hash) VALUES (?, ?)",
+  );
   const insertIssueTag = database.prepare(
     "INSERT INTO issue_tags (issue_id, tag_id) SELECT ?, id FROM tags WHERE tag = ?",
   );
@@ -231,18 +237,20 @@ export function seed(
       positions.length === 1
         ? { type: "Point", coordinates: positions[0] }
         : { type: "LineString", coordinates: positions };
+    const photo = storePhoto(database, title);
     const { lastInsertRowid } = insertIssue.run(
       title,
       `voorbeeld-${index + 1}`,
-      `<p>${text}</p>${photoHtml(title)}`,
+      `<p>${text}</p>${photo ? `<p><img src="/api/images/${photo}"></p>` : ""}`,
       text,
       // Zonder versie toont de kaart geen foto in de lijst.
-      photos[title] ?? null,
+      photo,
       category,
       JSON.stringify(geometry),
       // Onderwerpen met een foto staan zo bovenaan in de lijst.
-      photos[title] ? "2026-01-16 12:00:00" : "2026-01-15 12:00:00",
+      photo ? "2026-01-16 12:00:00" : "2026-01-15 12:00:00",
     );
+    if (photo) linkPhoto.run(lastInsertRowid, photo);
     for (const tag of issueTags) insertIssueTag.run(lastInsertRowid, tag);
   }
 

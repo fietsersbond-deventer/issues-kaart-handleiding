@@ -75,3 +75,33 @@ test("lijn-aanpassen", async ({ page }) => {
     await page.request.delete(`/api/issues/${id}`);
   }
 });
+
+test("webadres", async ({ page }) => {
+  await login(page, "admin");
+  await page.getByRole("link", { name: "Nieuw onderwerp toevoegen" }).click();
+  const title = page.locator(".v-input", {
+    has: page.getByLabel("Titel", { exact: true }),
+  });
+  await title.getByRole("textbox").fill("Smalle fietsbrug");
+  await expect(page.getByLabel("URL-deel")).toHaveValue("smalle-fietsbrug");
+  await expect(page.getByText("Slug controleren")).toBeHidden();
+  // Lezers zien het adres van hun eigen kaart, niet dat van deze testserver.
+  await page.locator(".slug-input-prefix").evaluate((prefix) => {
+    prefix.textContent = "https://plaatsnaam.kaart.fietsersbond.nl/kaart/";
+  });
+  await page.mouse.move(640, 5);
+  await capture(page, "webadres", [title, page.locator(".slug-input")]);
+});
+
+test("tags-kiezen", async ({ page }) => {
+  await login(page, "admin");
+  await page.goto("/kaart/voorbeeld-1");
+  await page.getByRole("button", { name: "Bewerken", exact: true }).click();
+  const tags = page.locator(".v-input", {
+    has: page.getByLabel("Tags", { exact: true }),
+  });
+  await tags.click();
+  const options = page.getByRole("listbox");
+  await expect(options).toBeVisible();
+  await capture(page, "tags-kiezen", [tags, options]);
+});

@@ -1,8 +1,16 @@
 import { expect, type Locator, type Page } from "@playwright/test";
 import { password, users } from "./seed.ts";
 
-/** Slaat het scherm op zodra alle kaarttegels binnen zijn. */
-export async function capture(page: Page, name: string) {
+/**
+ * Slaat het scherm op zodra alle kaarttegels binnen zijn. Met `around` alleen
+ * het deel rond die elementen, zodat kleine tekst leesbaar blijft.
+ */
+export async function capture(
+  page: Page,
+  name: string,
+  around?: Locator[],
+  margin = 8,
+) {
   // "networkidle" geldt alleen voor het laden van de pagina, niet voor tegels
   // die de kaart na een klik of zoomstap ophaalt.
   await page.waitForLoadState("networkidle");
@@ -10,7 +18,20 @@ export async function capture(page: Page, name: string) {
   await page.screenshot({
     path: `docs/public/afbeeldingen/${name}.png`,
     animations: "disabled",
+    clip: around && (await areaAround(around, margin)),
   });
+}
+
+/** De rechthoek om alle elementen heen, met een marge. */
+async function areaAround(elements: Locator[], margin: number) {
+  const boxes = await Promise.all(
+    elements.map(async (element) => (await element.boundingBox())!),
+  );
+  const x = Math.max(0, Math.min(...boxes.map((box) => box.x)) - margin);
+  const y = Math.min(...boxes.map((box) => box.y)) - margin;
+  const right = Math.max(...boxes.map((box) => box.x + box.width)) + margin;
+  const bottom = Math.max(...boxes.map((box) => box.y + box.height)) + margin;
+  return { x, y, width: right - x, height: bottom - y };
 }
 
 /** Neemt een filmpje op van `actions`. */
