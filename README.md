@@ -14,6 +14,7 @@ Afspraken:
 - Gebruik alleen gewone Markdown, dus geen HTML of speciale VitePress-blokken. Anders kan het redactiescherm er niet mee overweg.
 - Beschrijf de kaart zoals die op `main` staat. Die versie draait bij alle afdelingen.
 - Een knop zet je als icoon in de zin: `![delen](/iconen/delen.svg)`. De iconen staan in `docs/public/iconen`.
+- Een filmpje zet je erin als een afbeelding: `![uitleg](/filmpjes/naam.webm)`. Beschrijf de stappen ook in de tekst, voor wie het filmpje niet kan zien.
 
 Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd:
 
@@ -50,9 +51,9 @@ pnpm dev       # http://localhost:5173, ververst bij elke wijziging
 pnpm build     # bouwt de site in docs/.vitepress/dist
 ```
 
-## Screenshots maken
+## Screenshots en filmpjes maken
 
-Maak screenshots niet met de hand. Dit commando maakt ze allemaal opnieuw:
+Maak screenshots en filmpjes niet met de hand. Dit commando maakt ze allemaal opnieuw:
 
 ```bash
 pnpm exec playwright install chromium   # eenmalig
@@ -63,9 +64,11 @@ Heb je Google Chrome al, dan kan het zonder die eerste stap: `BROWSER_CHANNEL=ch
 
 Het commando haalt de laatste versie van de kaart op in `.kaart`, bouwt die en start hem met een tijdelijke database vol verzonnen gegevens. Er is internet nodig, ook voor de achtergrondkaart. Poort 3200 moet vrij zijn.
 
-- `screenshots/*.shots.ts`: welke screenshots er zijn, één bestand per hoofdstuk.
+- `screenshots/*.shots.ts`: welke screenshots en filmpjes er zijn, één bestand per hoofdstuk. Eén filmpje opnieuw opnemen: `pnpm screenshots -g lijn-aanpassen`.
 - `screenshots/seed.ts`: de verzonnen gebruikers, onderwerpen, categorieën en tags.
 - `screenshots/fotos`: eigen foto's van vrijwilligers, zonder herkenbare mensen of kentekens. Gebruik geen beelden uit Google Street View.
+
+Een filmpje is zo’n 3 MB en elke nieuwe opname blijft in de geschiedenis van de repo staan. Gebruik ze voor handelingen die in tekst lastig uit te leggen zijn, zoals slepen op de kaart, en zet een opname alleen in een commit als er iets veranderd is.
 
 Wil je screenshots van een versie die nog niet op `main` staat, wijs dan je eigen kopie van de kaart aan: `KAART_DIR=../fietsersbond-kaart pnpm screenshots`. Stop daar eerst de devserver, want de build gebruikt dezelfde bestanden.
 

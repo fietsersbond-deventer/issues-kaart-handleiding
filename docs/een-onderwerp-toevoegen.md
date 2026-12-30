@@ -36,6 +36,10 @@ Open het onderwerp, klik op het potlood ![potlood](/iconen/potlood.svg) en ga op
 - **Punt verplaatsen:** sleep het blauwe bolletje.
 - **Punt toevoegen:** sleep aan de lijn tussen twee punten.
 
+Zoom in met het scrollwiel om preciezer te werken, bijvoorbeeld om een lijn een bocht in de weg te laten volgen. Klik daarna op ‘Opslaan’.
+
+![Filmpje zonder geluid: een lijn naar de weg slepen, inzoomen, de bocht bijstellen, uitzoomen en opslaan](/filmpjes/lijn-aanpassen.webm)
+
 ## Tags kiezen
 
 Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. Zo houd je de lijst kort en werkt filteren goed.

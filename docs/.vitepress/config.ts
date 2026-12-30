@@ -1,5 +1,6 @@
 import { defineConfig } from "vitepress";
 import { chapters } from "./chapters";
+import { video } from "./video";
 
 export default defineConfig({
   lang: "nl-NL",
@@ -7,6 +8,7 @@ export default defineConfig({
   description: "Voor vrijwilligers van Fietsersbond-afdelingen",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   appearance: false,
+  markdown: { config: video },
   themeConfig: {
     logo: { src: "/fietsersbond-logo.svg", alt: "Fietsersbond" },
     siteTitle: "Handleiding",
