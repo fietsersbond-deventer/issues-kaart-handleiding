@@ -1,4 +1,4 @@
-/* Letter en kleuren van de kaart. */
+/* Letter en kleuren van de kaart, opmaak van tekst zoals op vrijwilligers.fietsersbond.nl. */
 @font-face {
   font-family: "Inter";
   font-weight: 400;
@@ -19,40 +19,114 @@
 }
 
 :root {
+  /* Volgens de huisstijl alleen in deze tint: niet lichter of doorzichtig. */
   --fietsersbond-yellow: #ffd503;
 
   --vp-font-family-base: "Inter", Arial, sans-serif;
-  /* Geel op wit is onleesbaar: links zijn zwart met een gele streep. */
   --vp-c-brand-1: #111;
   --vp-c-brand-2: #333;
   --vp-c-brand-3: #111;
-  --vp-c-brand-soft: rgb(255 213 3 / 30%);
-  --vp-c-text-1: #111;
+  --vp-c-brand-soft: var(--fietsersbond-yellow);
+  --vp-c-text-1: #000;
   --vp-nav-bg-color: var(--fietsersbond-yellow);
-  --vp-sidebar-bg-color: #faf8ef;
 }
 
-/* De gele balk loopt over de hele breedte door, ook boven het zijmenu. */
-.VPNavBar,
-.VPNavBar .content-body,
-.VPNavBar .title {
+.VPNavBar {
   background-color: var(--fietsersbond-yellow) !important;
 }
 .VPNavBar .divider {
   display: none;
 }
-/* Het logo is deels geel en heeft daarom een witte achtergrond nodig. */
+/* De boog die bij het laden naar beneden veert, net als op de kaart. */
+.VPNavBar {
+  isolation: isolate;
+}
+.VPNavBar .content-body {
+  background-color: transparent !important;
+}
+@media (min-width: 768px) {
+  .VPNavBar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 36%;
+    z-index: -1;
+    width: 66%;
+    height: 100%;
+    background: url("/ellipse.svg") no-repeat center -30px / 100% auto;
+    animation: arc-drop 1.2s cubic-bezier(0.68, -0.55, 0.27, 1.55) 0.4s
+      backwards;
+  }
+}
+@keyframes arc-drop {
+  from {
+    background-position-y: -130px;
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .VPNavBar::before {
+    animation: none;
+  }
+}
+
+/* Logo en titel staan net als op de kaart in een wit vlak tot de rand. */
+.VPNavBar .container > .title {
+  background-color: #fff !important;
+}
+.VPNavBarTitle .title {
+  border-bottom: 0 !important;
+}
 .VPNavBarTitle .logo {
-  height: 40px;
-  padding: 6px 10px;
-  background: #fff;
-  border-radius: 4px;
+  height: 41px;
+}
+@media (max-width: 959px) {
+  .VPNavBar .wrapper {
+    padding-left: 0 !important;
+  }
+  .VPNavBar .container > .title {
+    padding: 0 24px;
+  }
+}
+
+.VPNavBarMenuLink {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+.vp-doc :is(p, li, td, th) {
+  font-size: 18px;
+  line-height: 24px;
+}
+.vp-doc :is(h1, h2, h3) {
+  font-weight: 700;
+  letter-spacing: normal;
+}
+.vp-doc h1 {
+  margin-bottom: 40px;
+  /* Op een telefoon past 58px niet. */
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1.24;
+}
+.vp-doc h2 {
+  padding-top: 0;
+  border-top: 0;
+  font-size: 30px;
+  line-height: 42px;
+}
+.vp-doc h3 {
+  font-size: 24px;
+  line-height: 30px;
 }
 
 .vp-doc a {
-  text-decoration: underline;
-  text-decoration-color: var(--fietsersbond-yellow);
-  text-decoration-thickness: 3px;
+  font-weight: 400;
+  text-underline-offset: auto;
+  transition: text-decoration-color 0.2s;
+}
+.vp-doc a:is(:hover, :focus-visible) {
+  color: var(--vp-c-brand-1);
+  text-decoration-color: transparent;
 }
 .VPSidebarItem.is-active > .item .link > .text {
   font-weight: 700;
@@ -65,7 +139,6 @@
 .vp-doc video,
 .vp-doc img[src*="/afbeeldingen/"] {
   border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
 }
 /* Knoppen staan als icoon in de zin. */
 .vp-doc img[src*="/iconen/"] {
