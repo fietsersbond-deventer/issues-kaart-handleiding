@@ -91,7 +91,7 @@ Na het importeren zie je een verslag. Klik op ‘Bekijk op de kaart’ om alleen
 
 ![Het verslag na het importeren, met de tag van deze import](/afbeeldingen/importeren-verslag.png)
 
-Alle onderwerpen uit één import krijgen dezelfde tag, bijvoorbeeld `import-20270115-1430`. Daarmee vind je ze later terug op de kaart en in de lijst. Ging er iets mis, dan kun je ze [in de lijst selecteren en verwijderen](./de-lijst-met-onderwerpen.md).
+Alle onderwerpen uit één import krijgen dezelfde tag, bijvoorbeeld `import-20270115-1430`. Daarmee vind je ze later terug op de kaart en in de lijst. Het is een [interne tag](./tags.md#interne-tags): bezoekers zien hem niet. Ging er iets mis, dan kun je ze [in de lijst selecteren en verwijderen](./de-lijst-met-onderwerpen.md).
 
 ## Goed om te weten
 
