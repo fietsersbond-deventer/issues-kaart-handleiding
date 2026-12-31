@@ -34,7 +34,7 @@ Verloopt het token, dan vraagt het redactiescherm via het script een nieuw aan.
 
 Log in als eigenaar van de repo en open [GitHub Apps](https://github.com/settings/apps). De app heet "Handleiding knelpuntenkaart".
 
-1. Vul als callback in: `https://handleiding.kaart.fietsersbond.nl/callback`.
+1. Vul als callback in: `https://handleiding.kaart.fietsersbond.nl/callback`. Haal andere adressen weg.
 2. Zet **Contents** en **Pull requests** op **Read and write**. Een webhook is niet nodig.
 3. Noteer de **Client ID**, niet de App ID, en maak een **client secret**. GitHub toont die maar één keer.
 4. Installeer de app via **Install App**, alleen op `issues-kaart-handleiding`.
@@ -93,13 +93,13 @@ Een nieuwe versie van de Sveltia-code neem je met de hand over: vervang de code 
 
 ## Als het niet werkt
 
-| Melding                                 | Oorzaak                                                                        |
-| --------------------------------------- | ------------------------------------------------------------------------------ |
-| `redirect_uri is not associated`        | De callback in de GitHub App klopt niet.                                       |
-| `incorrect_client_credentials`          | De client secret in `.env` klopt niet. Maak een nieuwe.                        |
-| 404 op github.com                       | De app staat niet op **public**, of de Client ID klopt niet.                   |
-| 404 op onze site                        | Nginx stuurt `/auth` en `/callback` niet door.                                 |
-| 502 op onze site                        | Het script draait niet. Kijk met `pm2 logs handleiding-login`.                 |
-| Ingelogd, maar geen toegang tot de repo | De app is niet op de repo geïnstalleerd, of de redacteur is geen collaborator. |
+| Wat je ziet                             | Oorzaak                                                                                               |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Blijft hangen op "Bezig met inloggen…"  | De callback in de GitHub App klopt niet. Het redactiescherm negeert een antwoord van een ander adres. |
+| `incorrect_client_credentials`          | De client secret in `.env` klopt niet. Maak een nieuwe.                                               |
+| 404 op github.com                       | De app staat niet op **public**, of de Client ID klopt niet.                                          |
+| 404 op onze site                        | Nginx stuurt `/auth` en `/callback` niet door.                                                        |
+| 502 op onze site                        | Het script draait niet. Kijk met `pm2 logs handleiding-login`.                                        |
+| Ingelogd, maar geen toegang tot de repo | De app is niet op de repo geïnstalleerd, of de redacteur is geen collaborator.                        |
 
 Ligt het script eruit, dan kun je nog inloggen met een toegangstoken.
