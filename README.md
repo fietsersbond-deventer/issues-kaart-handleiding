@@ -1,6 +1,6 @@
 # Handleiding knelpuntenkaart
 
-De handleiding bij de [knelpuntenkaart van de Fietsersbond](https://github.com/fietsersbond-deventer/issues-kaart), voor vrijwilligers van de afdelingen. De site is gemaakt met [VitePress](https://vitepress.dev/).
+De handleiding bij de [knelpuntenkaart van de Fietsersbond](https://github.com/fietsersbond-deventer/issues-kaart), voor bezoekers van de kaart en vrijwilligers van de afdelingen. De site is gemaakt met [VitePress](https://vitepress.dev/).
 
 > **Deze repo is openbaar.** Zet er geen uitnodigingslinks, interne opmerkingen, namen van vrijwilligers of echte onderwerpen in, ook niet in screenshots.
 

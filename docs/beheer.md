@@ -1,6 +1,6 @@
 ---
 group: Beheer
-order: 9
+order: 10
 ---
 
 # Beheer
@@ -21,7 +21,7 @@ Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet
 
 Ga naar Beheer > Categorieën. Je kunt een categorie toevoegen of aanpassen: naam, omschrijving, kleur en icoon. De omschrijving verschijnt als toelichting in de legenda. Verwijderen kan alleen als geen enkel onderwerp de categorie gebruikt.
 
-Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen). Dan betekenen ze bij elke afdeling hetzelfde.
+Gebruik als uitgangspunt de zes [aanbevolen categorieën](./een-onderwerp-toevoegen.md#een-categorie-kiezen). Dan betekenen ze bij elke afdeling hetzelfde. Wijk je ervan af, leg dan in de omschrijving uit wat een categorie betekent.
 
 ![Het venster Categorie aanpassen met naam, omschrijving, kleur en icoon](/afbeeldingen/categorie-aanpassen.png)
 
@@ -42,6 +42,10 @@ De welkomsttekst pas je aan met het potlood onder die tekst. De andere teksten v
 | issue.singular en issue.plural | Het woord voor één en meer onderwerpen, bijvoorbeeld ‘knelpunt’ en ‘knelpunten’ |
 
 Laat je een link leeg, dan verschijnt de knop niet. Bezoekers zien deze knoppen alleen als ze niet zijn ingelogd.
+
+## Andere kaartlagen
+
+Zou je voor jullie afdeling andere [ondergronden of lagen](./de-kaart-bekijken.md#ondergrond-kiezen) willen zien? Dat is in principe mogelijk. Stuur een berichtje naar [website@kaart.fietsersbond.nl](mailto:website@kaart.fietsersbond.nl) om het voor te stellen.
 
 ## Gebruikers beheren
 
