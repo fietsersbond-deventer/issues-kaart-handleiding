@@ -19,7 +19,8 @@ Afspraken:
 Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd:
 
 - De titel is de eerste kop, `# Titel`. Zonder titel mislukt de build.
-- De volgorde staat bovenin als `order: 3`. Zonder `order` komt een hoofdstuk achteraan.
+- De groep in het menu staat bovenin als `group: Beheer`. Zonder `group` komt een hoofdstuk onderaan. De groepen zelf staan in `docs/.vitepress/chapters.ts` en in `docs/public/admin/config.yml`.
+- De volgorde binnen een groep staat daar ook, als `order: 3`. Zonder `order` komt een hoofdstuk achteraan.
 - De bestandsnaam is het webadres. Verander die niet zomaar: links van buiten werken dan niet meer.
 
 ## Redactiescherm

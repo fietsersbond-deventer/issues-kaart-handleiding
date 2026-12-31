@@ -30,6 +30,6 @@ Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
 ## Hoofdstukken toevoegen, verplaatsen of verwijderen
 
-- **Toevoegen:** klik op **Nieuw** en vervang de voorbeeldtitel. Het webadres wordt uit de titel gemaakt.
-- **Verplaatsen:** klik in de lijst met hoofdstukken op **Volgorde wijzigen**.
+- **Toevoegen:** klik op **Nieuw** en vervang de voorbeeldtitel. Het webadres wordt uit de titel gemaakt. Kies ook een **Groep in het menu**.
+- **Verplaatsen:** klik in de lijst met hoofdstukken op **Volgorde wijzigen**. Dat kan binnen een groep. Naar een andere groep: open het hoofdstuk en kies die bij **Groep in het menu**.
 - **Verwijderen:** haal eerst de links weg die in andere hoofdstukken naar dit hoofdstuk wijzen. Anders komt de site niet meer online.

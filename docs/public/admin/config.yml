@@ -22,6 +22,10 @@ slug:
   encoding: ascii
   clean_accents: true
 
+# Zonder groep komt er geen `group` in het hoofdstuk, in plaats van een lege.
+output:
+  omit_empty_optional_fields: true
+
 collections:
   - name: hoofdstukken
     label: Hoofdstukken
@@ -31,8 +35,26 @@ collections:
     slug: "{{slug}}"
     preview_path: "{{slug}}"
     # Bewaart de volgorde als `order` in elk hoofdstuk; het menu gebruikt die.
-    reorder: true
+    # Verslepen kan binnen een groep.
+    reorder:
+      group: menu
+    view_groups:
+      default: menu
+      groups:
+        - name: menu
+          label: Groep in het menu
+          field: group
     fields:
+      - name: group
+        label: Groep in het menu
+        widget: select
+        # Dezelfde namen als in docs/.vitepress/chapters.ts.
+        options:
+          - De kaart gebruiken
+          - Meewerken aan de kaart
+          - Beheer
+        required: false
+        hint: Zonder groep staat het hoofdstuk onderaan in het menu.
       - name: body
         label: Tekst
         widget: richtext
