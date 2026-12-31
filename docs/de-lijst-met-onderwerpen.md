@@ -1,25 +1,17 @@
 ---
 group: Meewerken aan de kaart
-order: 6
+order: 7
 ---
 
-# De lijst met onderwerpen
+# Werken met de lijst
 
-Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Je ziet dezelfde onderwerpen als op de kaart, maar dan onder elkaar. Klik op een onderwerp om het op de kaart te openen. De onderwerpen die het laatst zijn bijgewerkt, staan bovenaan.
+Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Hoe je daar onderwerpen vindt, staat bij [Zoeken en filteren](./zoeken-en-filteren.md#zoeken-en-filteren-in-de-lijst). Ben je ingelogd, dan zoek je ook in de opmerkingen en kun je onderwerpen bewerken, selecteren en afdrukken.
 
 ![Een deel van de lijst, met per onderwerp de titel, categorie, tags en knoppen](/afbeeldingen/lijst.png)
 
-## Zoeken en filteren
-
-Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën. Ben je ingelogd, dan zoek je ook in de opmerkingen. Zet woorden tussen aanhalingstekens om op een vaste combinatie te zoeken, zoals “veilige oversteek”.
-
-Met de filterknop ![filter](/iconen/filter.svg) kies je categorieën en tags. ‘Toon alles’ wist het filter. Het filter blijft staan als je wisselt tussen lijst en kaart.
-
-![Het venster Filter met een vinkje bij de categorie Gevaarlijk en daaronder de tags](/afbeeldingen/lijst-filteren.png)
-
 ## Knoppen per onderwerp
 
-Als je bent ingelogd, staan achter elk onderwerp extra knoppen:
+Achter elk onderwerp staan deze knoppen:
 
 | Knop | Wat betekent het? |
 | --- | --- |

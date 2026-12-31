@@ -11,22 +11,6 @@ test("kaart-overzicht", async ({ page }) => {
   await capture(page, "kaart-overzicht");
 });
 
-test("kaart-gefilterd", async ({ page }) => {
-  await page.goto("/kaart");
-  await page.getByRole("checkbox", { name: /Gevaarlijk/ }).click();
-  await expect(
-    page.getByRole("button", { name: /3 plekken op de kaart/ }),
-  ).toBeVisible();
-  // De muis weg van de legenda, anders blijft de rij gemarkeerd.
-  await page.mouse.move(640, 5);
-  await capture(
-    page,
-    "kaart-gefilterd",
-    [page.locator(".map-main .ol-viewport").first()],
-    0,
-  );
-});
-
 test("kaart-lagen", async ({ page }) => {
   await page.goto("/kaart");
   await zoomToCity(page);

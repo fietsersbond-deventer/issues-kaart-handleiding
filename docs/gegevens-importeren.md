@@ -1,6 +1,6 @@
 ---
 group: Beheer
-order: 10
+order: 11
 ---
 
 # Gegevens importeren
@@ -70,7 +70,7 @@ Je ziet elke waarde uit het veld dat je voor de categorie hebt gekozen. Kies per
 
 ![Stap 3: elke laag krijgt een categorie; voor Schoolroutes komt er een nieuwe](/afbeeldingen/importeren-categorieen.png)
 
-Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen). Een nieuwe categorie krijgt een kleur die lijkt op de kleur in je bestand. Die kun je aanpassen.
+Kies zo veel mogelijk een categorie die jullie al gebruiken. Een nieuwe categorie krijgt een kleur die lijkt op de kleur in je bestand. Die kun je aanpassen.
 
 Heb je een veld voor tags gekozen, dan kies of typ je daaronder per waarde maximaal negen tags. Laat het leeg als je geen tags wilt.
 

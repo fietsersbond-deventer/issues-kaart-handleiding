@@ -1,6 +1,6 @@
 ---
 group: Meewerken aan de kaart
-order: 2
+order: 4
 ---
 
 # Inloggen

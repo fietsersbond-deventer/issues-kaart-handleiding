@@ -1,6 +1,6 @@
 ---
 group: Meewerken aan de kaart
-order: 5
+order: 6
 ---
 
 # Tekst en beeld
