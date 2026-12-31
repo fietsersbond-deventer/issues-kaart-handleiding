@@ -1,5 +1,5 @@
 ---
-order: 8
+order: 9
 ---
 
 # Beheer
@@ -26,9 +26,7 @@ Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen).
 
 ## Tags beheren
 
-Ga naar Beheer > Tags. Je kunt een tag een naam, icoon en omschrijving geven. Het icoon staat voor de tag. De omschrijving verschijnt als toelichting.
-
-**Let op:** verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
+Ga naar Beheer > Tags. Je kunt een tag toevoegen, aanpassen of verwijderen. Zie [Tags](./tags.md#tags-beheren).
 
 ## Teksten aanpassen
 

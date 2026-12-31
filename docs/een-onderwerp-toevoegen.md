@@ -52,9 +52,7 @@ Hebben onderwerpen dezelfde titel, dan krijgt het webadres automatisch een volgn
 
 ## Tags kiezen
 
-Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. Zo houd je de lijst kort en werkt filteren goed.
-
-Staat je tag er niet bij, dan kun je een nieuwe typen. Dat kan alleen als je toegang hebt tot het beheer van tags.
+Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. In het hoofdstuk [Tags](./tags.md) lees je waarvoor je ze gebruikt en hoe je een nieuwe maakt.
 
 ![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.png)
 
