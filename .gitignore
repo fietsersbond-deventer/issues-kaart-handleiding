@@ -10,3 +10,6 @@ test-results
 
 # Gebundeld redactiescherm, zie cms/
 docs/public/admin/cms
+
+# Geheime sleutel voor het inloggen, zie REDACTIE-INLOGGEN.md
+login/.env

@@ -1,3 +1,6 @@
 # Het redactiescherm maakt Markdown op zijn eigen manier op.
 docs/*.md
 pnpm-lock.yaml
+
+# Ongewijzigde kopie van de code van Sveltia.
+login/sveltia-cms-auth.mjs
