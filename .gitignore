@@ -13,3 +13,6 @@ docs/public/admin/cms
 
 # Geheime sleutel voor het inloggen, zie REDACTIE-INLOGGEN.md
 login/.env
+
+# login voor voorbeeld site
+.env
