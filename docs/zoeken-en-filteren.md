@@ -7,8 +7,6 @@ group: De kaart gebruiken
 
 Je kunt onderwerpen zoeken en filteren op de kaart en in de lijst.
 
-Je kunt het uitproberen op de [voorbeeldkaart](https://voorbeeld.kaart.fietsersbond.nl/kaart). Klik daar bijvoorbeeld in de legenda op de tag ‘schoolroute’.
-
 ## Zoeken op de kaart
 
 Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt. Klik op een locatie of onderwerp om de kaart naar dat punt te verplaatsen.
