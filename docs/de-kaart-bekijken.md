@@ -34,14 +34,10 @@ Onderaan de legenda kun je wisselen tussen drie ondergronden:
 Onder de ondergronden staan lagen die je over de kaart heen legt. Klik op een laag om die aan te zetten, en nog een keer om die uit te zetten. Je kunt meer lagen tegelijk aanzetten, bij elke ondergrond.
 
 - **Fietspaden:** fietspaden en andere fietsvoorzieningen, uit OpenStreetMap. Zie je niets? Zoom dan verder in.
-- **Fietsongeval:** geregistreerde ongevallen van 2022 tot en met 2024 met een fiets, e-bike, fatbike of speedpedelec, van Rijkswaterstaat.
 
-![De kaart met de laag Fietsongeval aan; die laag heeft een zwarte rand in de legenda](/afbeeldingen/kaart-lagen.png)
+![De kaart met de laag Fietspaden aan; die laag heeft een zwarte rand in de legenda](/afbeeldingen/kaart-lagen.png)
 
 Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor uitleg.
-
-> [!WARNING] Let op
-> Niet elk ongeval wordt geregistreerd. Vooral ongevallen zonder andere weggebruiker ontbreken vaak. Een plek zonder ongevallen op de kaart is dus niet altijd veilig.
 
 De kaart onthoudt je keuze zolang het tabblad open is. Een afdeling kan andere ondergronden en lagen hebben. Dan zie je andere namen.
 

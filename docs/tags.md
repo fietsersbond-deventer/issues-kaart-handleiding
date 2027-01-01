@@ -45,7 +45,7 @@ Staat je tag er niet bij? Typ dan een nieuwe en druk op Enter. Dat kan alleen al
 
 Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potlood om een tag aan te passen.
 
-![Het venster voor een nieuwe tag ‘Schoolroute’, met slug, icoon en omschrijving](/afbeeldingen/tag-bewerken.png)
+![Het venster voor een nieuwe tag ‘Bushalte’, met slug, icoon en omschrijving](/afbeeldingen/tag-bewerken.png)
 
 | Veld | Wat vul je in? |
 | --- | --- |
