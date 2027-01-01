@@ -61,6 +61,7 @@ Je kunt kiezen uit deze kolommen:
 | Foto | De eerste foto uit de beschrijving |
 | Onderwerp | Titel, datum van de laatste wijziging en het begin van de beschrijving |
 | Categorie en Tags | Los van elkaar te kiezen |
+| Interne tags | Alleen beschikbaar als een onderwerp een [interne tag](./tags.md#interne-tags) heeft |
 | Laatste opmerking | Alleen beschikbaar als er opmerkingen zijn |
 | Kaartje | Een kaartje van de plek |
 | QR-code | Scan de code om het onderwerp op de kaart te openen |
@@ -70,4 +71,4 @@ Je kunt kiezen uit deze kolommen:
 
 In de PDF kun je op een onderwerp klikken om het op de kaart te openen. De kaart onthoudt je keuze voor kolommen en papierrichting op je eigen computer.
 
-**Let op:** opmerkingen zijn bedoeld voor intern gebruik. Laat de kolom ‘Laatste opmerking’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.
+**Let op:** opmerkingen zijn bedoeld voor intern gebruik. Dat geldt ook voor interne tags. Laat de kolommen ‘Laatste opmerking’ en ‘Interne tags’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.

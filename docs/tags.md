@@ -101,6 +101,7 @@ Zo werk je ermee:
 - Maak je de tag door hem bij een onderwerp te typen, dan kan iedereen hem zien. Zet de schakelaar daarna zelf aan.
 - Iedereen met een account ziet interne tags. Wil je iets toelichten of overleggen, gebruik dan [opmerkingen](./samenwerken.md#opmerkingen).
 - Deel je een link met een filter op een interne tag, dan werkt dat filter niet voor bezoekers. Zij krijgen daar een melding van.
+- Bij het [afdrukken](./de-lijst-met-onderwerpen.md#afdrukken-of-opslaan-als-pdf) staan interne tags standaard niet op de lijst. Je kunt ze zelf aanzetten.
 
 ## Tags bij een import
 
