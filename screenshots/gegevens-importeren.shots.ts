@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { capture, login } from "./helpers.ts";
+import { capture, login, open } from "./helpers.ts";
 
 type Placemark = [
   title: string,
@@ -28,15 +28,15 @@ function layer(name: string, color: string, placemarks: Placemark[]) {
 const kml = `<?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2"><Document>
 ${layer("Knelpunten", "FF5252", [
-  ["Kruising zonder verkeerslicht", "Oversteek", 6.17, 52.25],
-  ["Drukke oversteek", "Oversteek", 6.19, 52.25],
-  ["Te weinig fietsenrekken", "Stalling", 6.16, 52.25],
+  ["Kruising zonder verkeerslicht", "Oversteek", 5.39, 52.15],
+  ["Drukke oversteek", "Oversteek", 5.41, 52.15],
+  ["Te weinig fietsenrekken", "Stalling", 5.38, 52.15],
 ])}
 ${layer("Wensen", "FFEA00", [
-  ["Overdekte stalling", "Stalling", 6.15, 52.26],
-  ["Zebrapad", "Oversteek", 6.18, 52.26],
+  ["Overdekte stalling", "Stalling", 5.37, 52.16],
+  ["Zebrapad", "Oversteek", 5.4, 52.16],
 ])}
-${layer("Schoolroutes", "0288D1", [["Route naar school", "Oversteek", 6.2, 52.26]])}
+${layer("Schoolroutes", "0288D1", [["Route naar school", "Oversteek", 5.42, 52.16]])}
 </Document></kml>`;
 
 async function captureImport(page: Page, name: string) {
@@ -77,10 +77,8 @@ test("importeren", async ({ page }) => {
   );
   const next = page.getByRole("button", { name: "Volgende" });
 
-  await login(page, "admin");
-  await page.goto("/admin/import");
-  // Eerder kiest de pagina het bestand niet: het script is dan nog niet geladen.
-  await page.waitForLoadState("networkidle");
+  await login(page, "ADMIN");
+  await open(page, "/admin/import");
   await page.locator("input[type=file]").setInputFiles({
     name: "Fietskaart.kml",
     mimeType: "application/vnd.google-earth.kml+xml",

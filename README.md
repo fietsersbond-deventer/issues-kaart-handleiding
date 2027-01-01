@@ -69,15 +69,15 @@ pnpm screenshots
 
 Heb je Google Chrome al, dan kan het zonder die eerste stap: `BROWSER_CHANNEL=chrome pnpm screenshots`.
 
-Het commando haalt de laatste versie van de kaart op in `.kaart`, bouwt die en start hem met een tijdelijke database vol verzonnen gegevens. Er is internet nodig, ook voor de achtergrondkaart. Poort 3200 moet vrij zijn.
+De beelden komen van de [voorbeeldsite](https://voorbeeld.kaart.fietsersbond.nl/kaart), een kaart met alleen verzonnen gegevens. Kopieer `.env.example` naar `.env` en vul daar de twee voorbeeldaccounts in: een beheerder en een gewone gebruiker. Voor een andere kaart pas je `VOORBEELD_SITE` aan.
 
-- `screenshots/*.shots.ts`: welke screenshots en filmpjes er zijn, één bestand per hoofdstuk. Eén filmpje opnieuw opnemen: `pnpm screenshots -g lijn-aanpassen`.
-- `screenshots/seed.ts`: de verzonnen gebruikers, onderwerpen, categorieën en tags.
-- `screenshots/fotos`: eigen foto's van vrijwilligers, zonder herkenbare mensen of kentekens. Gebruik geen beelden uit Google Street View.
+- Zorg dat er niemand anders is ingelogd op de voorbeeldsite: initialen van gebruikers staan in beeld.
+- Draai de scripts niet tegelijk. De site staat maar 10 inlogpogingen per 5 minuten toe.
+- Twee scripts zetten even een onderwerp ‘Voorbeeld: smal fietspad’ op de site. Breek je zo’n script af, verwijder het dan zelf.
+
+In `screenshots/*.shots.ts` staat welke screenshots en filmpjes er zijn, één bestand per hoofdstuk. Eén filmpje opnieuw opnemen: `pnpm screenshots -g lijn-aanpassen`.
 
 Een filmpje is zo’n 3 MB en elke nieuwe opname blijft in de geschiedenis van de repo staan. Gebruik ze voor handelingen die in tekst lastig uit te leggen zijn, zoals slepen op de kaart, en zet een opname alleen in een commit als er iets veranderd is.
-
-Wil je screenshots van een versie die nog niet op `main` staat, wijs dan je eigen kopie van de kaart aan: `KAART_DIR=../fietsersbond-kaart pnpm screenshots`. Stop daar eerst de devserver, want de build gebruikt dezelfde bestanden.
 
 ## Online zetten
 
