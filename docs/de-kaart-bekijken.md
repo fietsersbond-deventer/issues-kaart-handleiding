@@ -7,7 +7,7 @@ order: 2
 
 Klik op een onderwerp op de kaart om de beschrijving te lezen. Ga er met de muis overheen voor een preview met titel, foto en tags. Punten van dezelfde categorie die dicht bij elkaar liggen, worden samengevoegd. Zoom in om ze los te zien.
 
-Ben je ingezoomd of ergens anders op de kaart? Klik linksboven op ![toon alles](/iconen/toon-alles.svg) om weer het hele gebied te zien. Heb je [gefilterd](./zoeken-en-filteren.md), dan zie je alle onderwerpen van je selectie.
+Klik linksboven op ![toon alles](/iconen/toon-alles.svg) om alle onderwerpen te zien. Heb je [gefilterd](./zoeken-en-filteren.md), dan zie je alleen de onderwerpen van je selectie.
 
 ![De kaart met onderwerpen, links de legenda en rechts de welkomsttekst](/afbeeldingen/kaart-overzicht.png)
 
