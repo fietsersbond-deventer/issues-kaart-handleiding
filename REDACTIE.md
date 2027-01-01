@@ -18,7 +18,9 @@ Je blijft ingelogd in deze browser. Verschijnt er na het klikken geen venster, s
 1. Klik op een hoofdstuk en pas de tekst aan.
 2. Klik op **Opslaan**. Je wijziging is nu een concept en staat nog niet op de site.
 3. Zet de status op **In review** en vraag een andere redacteur om mee te lezen.
-4. Is het akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Een paar minuten later staat het online.
+4. Is het akkoord? Zet de status op **Klaar** en klik op **Publiceren**.
+
+Anders dan bij WordPress zie je je wijziging niet meteen op de site. De hele site wordt eerst opnieuw gemaakt. Dat duurt ongeveer een minuut; ververs daarna de pagina.
 
 Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
@@ -39,12 +41,13 @@ Alle sets en concepten staan bij **Redactionele workflow**, de derde knop linksb
 1. Open de set bij **Redactionele workflow**.
 2. Klik onder **Items** op een hoofdstuk om de tekst te lezen of aan te passen.
 3. Wil je zien wat er veranderd is? Klik rechts op het klokje (**Geschiedenis**) en kies een versie. Je ziet dan het verschil met de versie ervoor.
-4. Is alles akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Alle hoofdstukken in de set komen dan samen online.
+4. Is alles akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Alle hoofdstukken in de set komen dan samen online, na ongeveer een minuut.
 
 ### Goed om te weten
 
 - Zolang je in een set werkt, komt alles wat je opslaat in die set. Ben je klaar, klik dan op **Verlaten**. Je opgeslagen wijzigingen blijven bewaard.
 - Buiten de set zie je de tekst die nu online staat, niet de nieuwe.
+- **Controleren op voorbeeld** kun je negeren: er is geen proefsite voor concepten. Het voorbeeld naast de tekst werkt wel.
 - **Verwerpen** gooit de hele set weg, ook het werk van anderen.
 - Je kunt niet één hoofdstuk uit een set halen of los publiceren.
 - Een hoofdstuk dat al een eigen concept heeft, kan niet in een set. Publiceer dat concept eerst.
@@ -77,5 +80,5 @@ In het redactiescherm staan de groepen op alfabet, dus **Beheer** staat bovenaan
 
 - **Toevoegen:** klik op **Nieuw** en vervang de voorbeeldtitel. Het webadres wordt uit de titel gemaakt. Kies ook een **Groep in het menu**.
 - **Verplaatsen:** klik in de lijst met hoofdstukken op **Volgorde wijzigen**. Dat kan binnen een groep. Naar een andere groep: open het hoofdstuk en kies die bij **Groep in het menu**.
-  **Let op:** een nieuwe volgorde is geen concept, maar komt meteen op de site.
+  **Let op:** een nieuwe volgorde is geen concept, maar wordt meteen gepubliceerd.
 - **Verwijderen:** haal eerst de links weg die in andere hoofdstukken naar dit hoofdstuk wijzen. Anders komt de site niet meer online.
