@@ -1,0 +1,10 @@
+/* De stijl van de site, voor het voorbeeld in het redactiescherm. */
+@import "vitepress/dist/client/theme-default/styles/vars.css";
+@import "vitepress/dist/client/theme-default/styles/base.css";
+@import "vitepress/dist/client/theme-default/styles/components/custom-block.css";
+@import "vitepress/dist/client/theme-default/styles/components/vp-doc.css";
+@import "../docs/.vitepress/theme/style.css";
+
+body {
+  padding: 0 24px;
+}

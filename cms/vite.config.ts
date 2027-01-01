@@ -9,6 +9,8 @@ export default defineConfig({
   build: {
     outDir: "../docs/public/admin/cms",
     emptyOutDir: true,
+    // Lettertypen in de stylesheet zelf: het voorbeeld kan geen losse bestanden laden.
+    assetsInlineLimit: 50_000,
     chunkSizeWarningLimit: 4000,
     rolldownOptions: {
       input: "main.js",
