@@ -77,10 +77,13 @@ collections:
         buttons:
           - bold
           - italic
+          - code
           - link
           - heading-one
           - heading-two
           - heading-three
+          - heading-four
+          - quote
           - bulleted-list
           - numbered-list
         # icoon eerst, anders behandelt de editor iconen als afbeelding.
