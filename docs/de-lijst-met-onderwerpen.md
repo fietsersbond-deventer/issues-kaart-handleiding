@@ -23,16 +23,18 @@ Achter elk onderwerp staan deze knoppen:
 
 ## Onderwerpen selecteren
 
-Je kunt meer onderwerpen tegelijk selecteren om ze af te drukken of te verwijderen. Hiervoor moet je zijn ingelogd.
+Je kunt meer onderwerpen tegelijk selecteren om ze te verwijderen, te wijzigen of af te drukken. Hiervoor moet je zijn ingelogd.
 
 1. Zoek of filter eventueel eerst.
 2. Klik op de knop met de vinkjes ![selecteren](/iconen/selecteren.svg), naast de filterknop.
 3. Vink de onderwerpen aan. Of klik op ‘Alle … resultaten selecteren’. Dan selecteer je het hele zoekresultaat, ook op de volgende pagina’s.
-4. Klik op ‘Afdrukken’ of ‘Verwijderen’.
+4. Klik op ‘Verwijderen’, ‘Wijzigen’ of ‘Afdrukken’.
 
 Je kunt tussendoor opnieuw zoeken en meer onderwerpen aanvinken; je selectie blijft staan. ‘Selectie wissen’ haalt alle vinkjes weg. Met ‘Annuleren’ stop je met selecteren.
 
 ![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.png)
+
+Met ‘Wijzigen’ geef je alle geselecteerde onderwerpen in één keer een andere categorie of andere tags. Zie [Categorie en tags in één keer wijzigen](./gegevens-importeren.md#categorie-en-tags-in-een-keer-wijzigen).
 
 > [!WARNING] Let op
 > Verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.

@@ -95,6 +95,38 @@ Na het importeren zie je een verslag. Klik op ‘Bekijk op de kaart’ om alleen
 
 Alle onderwerpen uit één import krijgen dezelfde tag, bijvoorbeeld `import-20270115-1430`. Daarmee vind je ze later terug op de kaart en in de lijst. Ging er iets mis, dan kun je ze [in de lijst selecteren en verwijderen](./de-lijst-met-onderwerpen.md).
 
+## Categorie en tags in één keer wijzigen
+
+Na een import staan onderwerpen soms nog in een algemene categorie, zoals ‘Geïmporteerd’. Je hoeft ze niet één voor één te openen: in de lijst geef je een hele groep tegelijk de juiste categorie en tags.
+
+1. Ga naar de lijst en filter op de tag van de import.
+2. [Selecteer de onderwerpen](./de-lijst-met-onderwerpen.md#onderwerpen-selecteren) die bij elkaar horen, bijvoorbeeld alle oversteken. Klik op ‘Wijzigen’.
+
+![De lijst met alleen de onderwerpen uit de import; drie oversteken zijn geselecteerd](/afbeeldingen/selectie-import.png)
+
+3. Kies de nieuwe categorie en de tags die je wilt toevoegen. Wat je leeg laat, blijft ongewijzigd.
+4. Zijn deze onderwerpen daarmee klaar? Kies dan bij ‘Tags verwijderen’ de tag van de import. Zo houd je in de gefilterde lijst alleen over wat je nog moet doen.
+5. Klik op ‘Volgende’.
+
+![Het venster: categorie ‘Gevaarlijk’, de tag ‘oversteek’ erbij en de tag van de import eraf](/afbeeldingen/selectie-wijzigen.png)
+
+6. Controleer bij hoeveel onderwerpen er iets verandert. Klopt het, klik dan op de rode knop. Met ‘Terug’ pas je je keuze aan.
+
+![Het overzicht: per categorie en per tag staat hoeveel onderwerpen er veranderen](/afbeeldingen/selectie-wijzigen-controleren.png)
+
+De drie oversteken zijn nu klaar. De andere twee hebben de tag van de import nog:
+
+![De lijst na het wijzigen: drie onderwerpen hebben de nieuwe categorie en tag, twee nog niet](/afbeeldingen/selectie-gewijzigd.png)
+
+Verwijder je de tag van de import, dan kun je die onderwerpen niet meer als groep terugvinden. Doe dat dus pas als je de import niet meer in één keer wilt verwijderen.
+
+Wijzigen werkt ook voor onderwerpen die niet uit een import komen.
+
+> [!WARNING] Let op
+> Wijzigen kun je niet ongedaan maken. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
+
+Een onderwerp kan maximaal tien tags hebben. Komt een onderwerp daarboven, dan kun je niet verder. Kies dan minder tags, of verwijder er ook een paar.
+
 ## Goed om te weten
 
 - Importeer je hetzelfde bestand nog eens, dan staan de onderwerpen er dubbel in. Bestaande onderwerpen worden niet bijgewerkt.
