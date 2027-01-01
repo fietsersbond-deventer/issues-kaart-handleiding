@@ -19,5 +19,6 @@ export const warning = {
   }),
   toBlock: ({ text = "" }) =>
     `> [!WARNING] Let op\n${text.trim().replaceAll(/^/gm, "> ").replaceAll(/^> $/gm, ">")}`,
-  toPreview: ({ text = "" }) => `**Let op**\n\n${text}`,
+  toPreview: ({ text = "" }) =>
+    `<div class="warning custom-block"><p class="custom-block-title">Let op</p>\n\n${text}\n\n</div>`,
 };
