@@ -1,5 +1,6 @@
 ---
-order: 9
+group: Beheer
+order: 10
 ---
 
 # Beheer
@@ -20,7 +21,7 @@ Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet
 
 Ga naar Beheer > Categorieën. Je kunt een categorie toevoegen of aanpassen: naam, omschrijving, kleur en icoon. De omschrijving verschijnt als toelichting in de legenda. Verwijderen kan alleen als geen enkel onderwerp de categorie gebruikt.
 
-Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen). Dan betekenen ze bij elke afdeling hetzelfde.
+Gebruik als uitgangspunt de zes [aanbevolen categorieën](./een-onderwerp-toevoegen.md#een-categorie-kiezen). Dan betekenen ze bij elke afdeling hetzelfde. Wijk je ervan af, leg dan in de omschrijving uit wat een categorie betekent.
 
 ![Het venster Categorie aanpassen met naam, omschrijving, kleur en icoon](/afbeeldingen/categorie-aanpassen.png)
 
@@ -42,6 +43,10 @@ De welkomsttekst pas je aan met het potlood onder die tekst. De andere teksten v
 
 Laat je een link leeg, dan verschijnt de knop niet. Bezoekers zien deze knoppen alleen als ze niet zijn ingelogd.
 
+## Andere kaartlagen
+
+Zou je voor jullie afdeling andere [ondergronden of lagen](./de-kaart-bekijken.md#ondergrond-kiezen) willen zien? Dat is in principe mogelijk. Stuur een berichtje naar [website@kaart.fietsersbond.nl](mailto:website@kaart.fietsersbond.nl) om het voor te stellen.
+
 ## Gebruikers beheren
 
 Alleen beheerders kunnen dit. Ga naar Beheer > Gebruikers.
@@ -61,7 +66,8 @@ Je vult geen wachtwoord in. De gebruiker krijgt een e-mail met een link om dat z
 
 Klik achter de gebruiker op de link ![reset-link](/iconen/link.svg) (Nieuwe reset-link maken). De nieuwe link wordt gemaild en je ziet hem ook zelf op het scherm. Klik op ‘Kopieer link’ en stuur hem op een andere manier, bijvoorbeeld via Signal. De link is 7 dagen geldig.
 
-**Let op:** je ziet de link maar één keer. Stuur hem alleen naar de gebruiker zelf, want wie de link heeft, kan het wachtwoord instellen.
+> [!WARNING] Let op
+> Je ziet de link maar één keer. Stuur hem alleen naar de gebruiker zelf, want wie de link heeft, kan het wachtwoord instellen.
 
 ### Iemand stopt als vrijwilliger
 

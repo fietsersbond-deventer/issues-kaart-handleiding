@@ -1,5 +1,6 @@
 ---
-order: 7
+group: Meewerken aan de kaart
+order: 8
 ---
 
 # Tags
@@ -14,9 +15,11 @@ Een tag is een kenmerk dat je aan een onderwerp meegeeft, zoals ‘30 km’ of �
 | --- | --- |
 | Elk onderwerp heeft er één | Een onderwerp heeft er geen, één of meer, tot maximaal tien |
 | Bepaalt de kleur en het icoon op de kaart | Verandert niets aan de kaart zelf |
-| Zegt hoe het ervoor staat, zoals ‘Gevaarlijk’ of ‘Gerealiseerd’ | Zegt waar het over gaat, zoals ‘verkeerslicht’ |
+| Zegt meestal hoe het ervoor staat, zoals ‘Gevaarlijk’ of ‘Gerealiseerd’ | Zegt waar het over gaat, zoals ‘verkeerslicht’ |
 
 ## Waarvoor gebruik je tags?
+
+Met een tag maak je een selectie, bijvoorbeeld alle schoolroutes. Die kun je [filteren op de kaart of in de lijst](./zoeken-en-filteren.md#filteren-met-de-legenda) en [delen](./zoeken-en-filteren.md#een-selectie-delen), bijvoorbeeld met de gemeente.
 
 Je afdeling bepaalt zelf welke tags er zijn. Een paar ideeën:
 
@@ -38,24 +41,6 @@ Open een onderwerp en klik op het potlood ![potlood](/iconen/potlood.svg). Klik 
 
 Staat je tag er niet bij? Typ dan een nieuwe en druk op Enter. Dat kan alleen als je toegang hebt tot het beheer van tags.
 
-## Filteren op tags
-
-Je kunt op drie manieren op een tag filteren:
-
-- Klik op de tag in de [legenda van de kaart](./de-kaart-bekijken.md#filteren-met-de-legenda).
-- Klik op de tag bij een onderwerp, op de kaart of in de lijst.
-- Klik in de lijst op de filterknop ![filter](/iconen/filter.svg) en kies de tag.
-
-Klik nog een keer op de tag om het filter weer uit te zetten.
-
-![De kaart gefilterd op de tag ‘oversteek’; de tag is zwart in de legenda](/afbeeldingen/tags-filteren.png)
-
-Kies je meer tags, dan zie je alleen onderwerpen die ze allemaal hebben. Tags die dan niets meer opleveren, zijn grijs. Je kunt een tag ook combineren met een categorie, bijvoorbeeld alle gevaarlijke oversteken.
-
-## Een selectie delen
-
-Het filter staat in het adres van de pagina. Filter de kaart of de lijst, kopieer het adres uit de adresbalk en stuur dat door, bijvoorbeeld naar de gemeente. Wie de link opent, ziet dezelfde selectie. Komt er later een onderwerp met die tag bij, dan staat dat er ook tussen.
-
 ## Tags beheren
 
 Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potlood om een tag aan te passen.
@@ -70,10 +55,9 @@ Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potloo
 | Omschrijving | Een toelichting. Die verschijnt als je de tag aanwijst, en bij het i-tje ![i-tje](/iconen/toelichting.svg) in de legenda |
 | Icoon | Een plaatje voor de naam. Zoek met een Engels woord, zoals ‘school’ of ‘walk’ |
 
-**Let op:**
-
-- Pas je de korte naam achter `?tag=` aan, dan werken eerder gedeelde links met die tag niet meer. Het label kun je wel veilig aanpassen.
-- Verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
+> [!WARNING] Let op
+> - Pas je de korte naam achter `?tag=` aan, dan werken eerder gedeelde links met die tag niet meer. Het label kun je wel veilig aanpassen.
+> - Verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
 
 ## Interne tags
 
@@ -96,12 +80,11 @@ Zo werk je ermee:
 
 ![Een tag met de schakelaar ‘Alleen zichtbaar na inloggen’ aan](/afbeeldingen/tag-intern.png)
 
-**Let op:**
-
-- Maak je de tag door hem bij een onderwerp te typen, dan kan iedereen hem zien. Zet de schakelaar daarna zelf aan.
-- Iedereen met een account ziet interne tags. Wil je iets toelichten of overleggen, gebruik dan [opmerkingen](./samenwerken.md#opmerkingen).
-- Deel je een link met een filter op een interne tag, dan werkt dat filter niet voor bezoekers. Zij krijgen daar een melding van.
-- Bij het [afdrukken](./de-lijst-met-onderwerpen.md#afdrukken-of-opslaan-als-pdf) staan interne tags standaard niet op de lijst. Je kunt ze zelf aanzetten.
+> [!WARNING] Let op
+> - Maak je de tag door hem bij een onderwerp te typen, dan kan iedereen hem zien. Zet de schakelaar daarna zelf aan.
+> - Iedereen met een account ziet interne tags. Wil je iets toelichten of overleggen, gebruik dan [opmerkingen](./samenwerken.md#opmerkingen).
+> - Deel je een link met een filter op een interne tag, dan werkt dat filter niet voor bezoekers. Zij krijgen daar een melding van.
+> - Bij het [afdrukken](./de-lijst-met-onderwerpen.md#afdrukken-of-opslaan-als-pdf) staan interne tags standaard niet op de lijst. Je kunt ze zelf aanzetten.
 
 ## Tags bij een import
 

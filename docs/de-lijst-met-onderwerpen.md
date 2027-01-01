@@ -1,24 +1,17 @@
 ---
-order: 6
+group: Meewerken aan de kaart
+order: 7
 ---
 
-# De lijst met onderwerpen
+# Werken met de lijst
 
-Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Je ziet dezelfde onderwerpen als op de kaart, maar dan onder elkaar. Klik op een onderwerp om het op de kaart te openen. De onderwerpen die het laatst zijn bijgewerkt, staan bovenaan.
+Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Hoe je daar onderwerpen vindt, staat bij [Zoeken en filteren](./zoeken-en-filteren.md#zoeken-en-filteren-in-de-lijst). Ben je ingelogd, dan zoek je ook in de opmerkingen en kun je onderwerpen bewerken, selecteren en afdrukken.
 
 ![Een deel van de lijst, met per onderwerp de titel, categorie, tags en knoppen](/afbeeldingen/lijst.png)
 
-## Zoeken en filteren
-
-Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën. Ben je ingelogd, dan zoek je ook in de opmerkingen. Zet woorden tussen aanhalingstekens om op een vaste combinatie te zoeken, zoals “veilige oversteek”.
-
-Met de filterknop ![filter](/iconen/filter.svg) kies je categorieën en tags. ‘Toon alles’ wist het filter. Het filter blijft staan als je wisselt tussen lijst en kaart.
-
-![Het venster Filter met een vinkje bij de categorie Gevaarlijk en daaronder de tags](/afbeeldingen/lijst-filteren.png)
-
 ## Knoppen per onderwerp
 
-Als je bent ingelogd, staan achter elk onderwerp extra knoppen:
+Achter elk onderwerp staan deze knoppen:
 
 | Knop | Wat betekent het? |
 | --- | --- |
@@ -41,7 +34,8 @@ Je kunt tussendoor opnieuw zoeken en meer onderwerpen aanvinken; je selectie bli
 
 ![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.png)
 
-**Let op:** verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
+> [!WARNING] Let op
+> Verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
 
 ## Afdrukken of opslaan als PDF
 
@@ -71,4 +65,5 @@ Je kunt kiezen uit deze kolommen:
 
 In de PDF kun je op een onderwerp klikken om het op de kaart te openen. De kaart onthoudt je keuze voor kolommen en papierrichting op je eigen computer.
 
-**Let op:** opmerkingen zijn bedoeld voor intern gebruik. Dat geldt ook voor interne tags. Laat de kolommen ‘Laatste opmerking’ en ‘Interne tags’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.
+> [!WARNING] Let op
+> Opmerkingen zijn bedoeld voor intern gebruik. Dat geldt ook voor interne tags. Laat de kolommen ‘Laatste opmerking’ en ‘Interne tags’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.

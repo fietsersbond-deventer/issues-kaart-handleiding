@@ -42,11 +42,3 @@ test("lijst-selecteren en afdrukken", async ({ page }) => {
     page.locator(".print-table"),
   ]);
 });
-
-test("lijst-filteren", async ({ page }) => {
-  await page.getByRole("button", { name: "Filter", exact: true }).click();
-  const dialog = page.getByRole("dialog");
-  await dialog.getByText("Gevaarlijk").click();
-  await page.mouse.move(640, 5);
-  await capture(page, "lijst-filteren", [dialog.locator(".v-card")]);
-});

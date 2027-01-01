@@ -1,6 +1,6 @@
 # Handleiding knelpuntenkaart
 
-De handleiding bij de [knelpuntenkaart van de Fietsersbond](https://github.com/fietsersbond-deventer/issues-kaart), voor vrijwilligers van de afdelingen. De site is gemaakt met [VitePress](https://vitepress.dev/).
+De handleiding bij de [knelpuntenkaart van de Fietsersbond](https://github.com/fietsersbond-deventer/issues-kaart), voor bezoekers van de kaart en vrijwilligers van de afdelingen. De site is gemaakt met [VitePress](https://vitepress.dev/).
 
 > **Deze repo is openbaar.** Zet er geen uitnodigingslinks, interne opmerkingen, namen van vrijwilligers of echte onderwerpen in, ook niet in screenshots.
 
@@ -19,12 +19,19 @@ Afspraken:
 Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd:
 
 - De titel is de eerste kop, `# Titel`. Zonder titel mislukt de build.
-- De volgorde staat bovenin als `order: 3`. Zonder `order` komt een hoofdstuk achteraan.
+- De groep in het menu staat bovenin als `group: Beheer`. Zonder `group` komt een hoofdstuk onderaan. De groepen zelf staan in `docs/.vitepress/chapters.ts` en in `docs/public/admin/config.yml`.
+- De volgorde binnen een groep staat daar ook, als `order: 3`. Zonder `order` komt een hoofdstuk achteraan.
 - De bestandsnaam is het webadres. Verander die niet zomaar: links van buiten werken dan niet meer.
 
 ## Redactiescherm
 
-Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Elk concept is een pull request; publiceren voegt die samen.
+Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Elk concept is een pull request; publiceren voegt die samen. Alleen een nieuwe volgorde gaat rechtstreeks naar `main`.
+
+Het redactiescherm toont geen pull requests die buiten het scherm zijn gemaakt. Ga je hoofdstukken verbouwen:
+
+1. Kijk welke concepten openstaan: `gh pr list --label sveltia-cms/draft`, en ook met `pending_review` en `pending_publish`. Laat die eerst publiceren.
+2. Vertel de redacteurs welke hoofdstukken je aanpast.
+3. Houd de pull request kort open.
 
 Een redacteur toevoegen doe je als eigenaar van de repo, bij **Settings > Collaborators**. Stuur daarna de link naar [REDACTIE.md](REDACTIE.md).
 
@@ -53,7 +60,7 @@ pnpm build     # bouwt de site in docs/.vitepress/dist
 
 ## Screenshots en filmpjes maken
 
-Maak screenshots en filmpjes niet met de hand. Dit commando maakt ze allemaal opnieuw:
+Dit commando maakt de automatische screenshots en filmpjes opnieuw. Redacteurs kunnen ook zelf screenshots toevoegen; die blijven staan, zolang ze een eigen naam hebben.
 
 ```bash
 pnpm exec playwright install chromium   # eenmalig

@@ -1,5 +1,6 @@
 ---
-order: 8
+group: Meewerken aan de kaart
+order: 9
 ---
 
 # Samenwerken

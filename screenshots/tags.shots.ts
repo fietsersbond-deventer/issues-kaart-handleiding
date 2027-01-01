@@ -16,21 +16,6 @@ test("tags-onderwerp", async ({ page }) => {
   ]);
 });
 
-test("tags-filteren", async ({ page }) => {
-  await page.goto("/kaart");
-  await page.getByRole("checkbox", { name: /oversteek/ }).click();
-  await expect(
-    page.getByRole("button", { name: /4 plekken op de kaart/ }),
-  ).toBeVisible();
-  await page.mouse.move(640, 5);
-  await capture(
-    page,
-    "tags-filteren",
-    [page.locator(".map-main .ol-viewport").first()],
-    0,
-  );
-});
-
 test("tag-bewerken", async ({ page }) => {
   await login(page, "admin");
   await page.goto("/admin/tags");
