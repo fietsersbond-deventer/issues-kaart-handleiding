@@ -19,9 +19,13 @@ Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal 
 
 ![De kaart gefilterd op de categorie Gevaarlijk; de andere categorieën zijn grijs in de legenda](/afbeeldingen/kaart-gefilterd.png)
 
-Je kunt ook op een tag klikken bij een onderwerp, op de kaart of in de lijst:
-
 ![De kaart gefilterd op de tag ‘oversteek’; de tag is zwart in de legenda](/afbeeldingen/tags-filteren.png)
+
+## Filteren met een label
+
+Bij een onderwerp staan de categorie en de tags als gekleurde en grijze labels, ook in de lijst. Klik op zo’n label om erop te filteren. Er komt een vinkje in te staan. Klik nog een keer om het filter weer uit te zetten.
+
+![Een onderwerp met de labels ‘Verbeteren’, ‘oversteek’ en ‘verkeerslicht’ onder de titel](/afbeeldingen/tags-onderwerp.png)
 
 ## Zoeken op de kaart
 
