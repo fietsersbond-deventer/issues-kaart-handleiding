@@ -1,12 +1,12 @@
 import { expect, test } from "@playwright/test";
-import { capture, login } from "./helpers.ts";
+import { capture, login, open } from "./helpers.ts";
 
 test.beforeEach(async ({ page }) => {
-  await login(page, "admin");
+  await login(page, "ADMIN");
 });
 
 test("beheer-tags", async ({ page }) => {
-  await page.goto("/admin/tags");
+  await open(page, "/admin/tags");
   await expect(page.getByRole("button", { name: "Nieuwe tag" })).toBeVisible();
   await page.mouse.move(640, 5);
   await capture(page, "beheer-tags", [
@@ -18,7 +18,7 @@ test("beheer-tags", async ({ page }) => {
 });
 
 test("gebruiker-toevoegen", async ({ page }) => {
-  await page.goto("/admin/users");
+  await open(page, "/admin/users");
   await page.getByRole("button", { name: "Nieuwe gebruiker" }).click();
   const dialog = page.getByRole("dialog");
   await dialog.getByLabel("Gebruikersnaam").fill("carla@example.test");
@@ -28,7 +28,7 @@ test("gebruiker-toevoegen", async ({ page }) => {
 });
 
 test("categorie-aanpassen", async ({ page }) => {
-  await page.goto("/admin/categories");
+  await open(page, "/admin/categories");
   await page
     .getByRole("row", { name: /Gevaarlijk/ })
     .getByRole("button")

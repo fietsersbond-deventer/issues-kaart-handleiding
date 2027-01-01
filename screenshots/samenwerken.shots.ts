@@ -1,17 +1,17 @@
 import { expect, test } from "@playwright/test";
-import { capture, login } from "./helpers.ts";
+import { capture, login, open } from "./helpers.ts";
 
 test("slotje", async ({ page, browser, baseURL }) => {
   const context = await browser.newContext({ baseURL });
   const colleague = await context.newPage();
-  await login(colleague, "user");
-  await colleague.goto("/kaart/voorbeeld-2");
+  await login(colleague, "USER");
+  await open(colleague, "/kaart/voorbeeld-krappe-rotonde");
   await colleague
     .getByRole("button", { name: "Bewerken", exact: true })
     .click();
 
-  await login(page, "admin");
-  await page.goto("/lijst");
+  await login(page, "ADMIN");
+  await open(page, "/lijst");
   await page.getByRole("button", { name: /bewerkt door Bram/ }).hover();
   const tooltip = page.getByText("wordt momenteel bewerkt door");
   await expect(tooltip).toBeVisible();
@@ -27,8 +27,8 @@ test("slotje", async ({ page, browser, baseURL }) => {
 test("opmerkingen", async ({ page }) => {
   // Hoog genoeg voor alle opmerkingen onder het onderwerp.
   await page.setViewportSize({ width: 1280, height: 1600 });
-  await login(page, "admin");
-  await page.goto("/kaart/voorbeeld-2");
+  await login(page, "ADMIN");
+  await open(page, "/kaart/voorbeeld-krappe-rotonde");
   await page.mouse.move(640, 5);
   await capture(page, "opmerkingen", [
     page.getByRole("region", { name: "Opmerkingen" }),

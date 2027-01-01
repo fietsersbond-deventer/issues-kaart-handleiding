@@ -1,5 +1,9 @@
-import { expect, type Locator, type Page } from "@playwright/test";
-import { password, users } from "./seed.ts";
+import {
+  expect,
+  type BrowserContext,
+  type Locator,
+  type Page,
+} from "@playwright/test";
 
 /**
  * Slaat het scherm op zodra alle kaarttegels binnen zijn. Met `around` alleen
@@ -15,11 +19,19 @@ export async function capture(
   // die de kaart na een klik of zoomstap ophaalt.
   await page.waitForLoadState("networkidle");
   await page.waitForTimeout(3000);
+  await hideAccidents(page);
   await page.screenshot({
     path: `docs/public/afbeeldingen/${name}.png`,
     animations: "disabled",
     clip: around && (await areaAround(around, margin)),
   });
+}
+
+/** De laag Fietsongeval verdwijnt waarschijnlijk van de kaart. */
+async function hideAccidents(page: Page) {
+  await page
+    .getByRole("button", { name: "Kaartlaag Fietsongeval" })
+    .evaluateAll((tiles) => tiles.forEach((tile) => tile.remove()));
 }
 
 /** De rechthoek om alle elementen heen, met een marge. */
@@ -42,6 +54,7 @@ export async function record(
 ) {
   await page.waitForLoadState("networkidle");
   await page.waitForTimeout(3000);
+  await hideAccidents(page);
   await showCursor(page);
   await page.screencast.start({
     path: `docs/public/filmpjes/${name}.webm`,
@@ -134,24 +147,58 @@ export async function glideAndZoom(
   await page.waitForTimeout(1500);
 }
 
-/** De kaart begint bij het hele gebied. Zoomt in op de stad, waar de onderwerpen staan. */
-export async function zoomToCity(page: Page) {
-  await page.waitForLoadState("networkidle");
-  await page.mouse.move(440, 476);
-  for (let step = 0; step < 3; step++) {
-    await page.mouse.wheel(0, -200);
-    await page.waitForTimeout(500);
-  }
+/** Opent een pagina en wacht tot die klaar is: eerder doen knoppen nog niets. */
+export async function open(page: Page, path: string) {
+  await page.goto(path, { waitUntil: "networkidle" });
 }
 
-export async function login(page: Page, user: keyof typeof users) {
-  await page.goto("/login");
-  await page
-    .getByLabel("E-mailadres of gebruikersnaam")
-    .fill(users[user].username);
-  await page.getByLabel("Wachtwoord", { exact: true }).fill(password);
-  await page.getByRole("button", { name: "Login", exact: true }).click();
+type User = "ADMIN" | "USER";
+type Cookies = Awaited<ReturnType<BrowserContext["cookies"]>>;
+
+const sessions = new Map<User, Cookies>();
+
+/** Logt één keer per gebruiker in: de site staat maar 10 pogingen per 5 minuten toe. */
+export async function login(page: Page, user: User) {
+  const session = sessions.get(user);
+  if (session) {
+    await page.context().addCookies(session);
+    await open(page, "/kaart");
+  } else {
+    await open(page, "/login");
+    await page
+      .getByLabel("E-mailadres of gebruikersnaam")
+      .fill(process.env[`${user}_USERNAME`]!);
+    await page
+      .getByLabel("Wachtwoord", { exact: true })
+      .fill(process.env[`${user}_PASSWORD`]!);
+    await page.getByRole("button", { name: "Login", exact: true }).click();
+  }
   await expect(
     page.getByRole("link", { name: "Nieuw onderwerp toevoegen" }),
   ).toBeVisible();
+  sessions.set(user, await page.context().cookies());
+}
+
+/** Zet een tijdelijk onderwerp op de site en haalt het na `actions` weer weg. */
+export async function withTemporaryIssue(
+  page: Page,
+  issue: { title: string; description: string; geometry: object },
+  actions: (issue: { id: number; slug: string }) => Promise<void>,
+) {
+  const categories: { id: number; name: string }[] = await (
+    await page.request.get("/api/categories")
+  ).json();
+  const category = categories.find(({ name }) => name === "Verbeteren")!;
+  const response = await page.request.post("/api/issues", {
+    data: { ...issue, category_id: category.id },
+  });
+  await expect(response).toBeOK();
+  const created = await response.json();
+  try {
+    await actions(created);
+  } finally {
+    await expect(
+      await page.request.delete(`/api/issues/${created.id}`),
+    ).toBeOK();
+  }
 }

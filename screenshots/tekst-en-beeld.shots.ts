@@ -1,12 +1,12 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
-import { capture, login } from "./helpers.ts";
+import { capture, login, open, withTemporaryIssue } from "./helpers.ts";
 
 test("teksteditor", async ({ page }) => {
-  // Hoog genoeg om de hele foto te tonen.
-  await page.setViewportSize({ width: 1280, height: 1100 });
-  await login(page, "admin");
-  await page.goto("/kaart/voorbeeld-2");
+  // Hoog genoeg voor de hele foto met de tekst eronder.
+  await page.setViewportSize({ width: 1280, height: 1400 });
+  await login(page, "ADMIN");
+  await open(page, "/kaart/voorbeeld-krappe-rotonde");
   await page.getByRole("button", { name: "Bewerken", exact: true }).click();
   await page.getByRole("button", { name: "Volledig scherm bewerken" }).click();
   await expect(page.getByRole("dialog").locator(".ql-toolbar")).toBeVisible();
@@ -16,14 +16,15 @@ test("teksteditor", async ({ page }) => {
     dialog.locator(".ql-toolbar .ql-formats").first(),
     dialog.locator(".ql-toolbar .ql-formats").last(),
     dialog.locator(".ql-editor img"),
+    dialog.getByText("Dit is een verzonnen onderwerp"),
   ]);
 });
 
 test("opmaak", async ({ page }) => {
-  await login(page, "admin");
+  await login(page, "ADMIN");
   // Smal: anders is de tekst op de site te klein.
   await page.setViewportSize({ width: 640, height: 900 });
-  await page.goto("/kaart/voorbeeld-1");
+  await open(page, "/kaart/voorbeeld-onoverzichtelijke-oversteek");
   await page.getByRole("button", { name: "Bewerken", exact: true }).click();
   await page.getByRole("button", { name: "Volledig scherm bewerken" }).click();
   const dialog = page.getByRole("dialog");
@@ -79,8 +80,8 @@ test("opmaak", async ({ page }) => {
 });
 
 test("link-toevoegen en street-view", async ({ page }) => {
-  await login(page, "admin");
-  await page.goto("/kaart/voorbeeld-2");
+  await login(page, "ADMIN");
+  await open(page, "/kaart/voorbeeld-krappe-rotonde");
   await page.getByRole("button", { name: "Bewerken", exact: true }).click();
   const dialog = page.getByRole("dialog");
 
@@ -101,36 +102,31 @@ test("link-toevoegen en street-view", async ({ page }) => {
 test("verwijderde-foto", async ({ page }) => {
   // Hoog genoeg voor het hele formulier.
   await page.setViewportSize({ width: 1280, height: 1400 });
-  await login(page, "admin");
+  await login(page, "ADMIN");
   const photo = readFileSync(
     new URL("./fotos/fietspad.jpg", import.meta.url),
     "base64",
   );
   const text = "<p>Dit is een verzonnen onderwerp voor de handleiding.</p>";
   // Een eigen onderwerp: anders verdwijnt de foto uit de andere screenshots.
-  const response = await page.request.post("/api/issues", {
-    data: {
+  await withTemporaryIssue(
+    page,
+    {
       title: "Voorbeeld: smal fietspad",
       description: `${text}<p><img src="data:image/jpeg;base64,${photo}"></p>`,
-      category_id: 5,
-      geometry: { type: "Point", coordinates: [6.18, 52.255] },
+      geometry: { type: "Point", coordinates: [5.39, 52.155] },
     },
-  });
-  await expect(response).toBeOK();
-  const { id, slug } = await response.json();
-
-  try {
-    await expect(
-      await page.request.patch(`/api/issues/${id}`, {
-        data: { description: text },
-      }),
-    ).toBeOK();
-    await page.goto(`/kaart/${slug}`);
-    await page.getByRole("button", { name: "Bewerken", exact: true }).click();
-    const removed = page.getByRole("region", { name: "Verwijderde foto's" });
-    await expect(removed.getByRole("img")).toBeVisible();
-    await capture(page, "verwijderde-foto", [removed]);
-  } finally {
-    await page.request.delete(`/api/issues/${id}`);
-  }
+    async ({ id, slug }) => {
+      await expect(
+        await page.request.patch(`/api/issues/${id}`, {
+          data: { description: text },
+        }),
+      ).toBeOK();
+      await open(page, `/kaart/${slug}`);
+      await page.getByRole("button", { name: "Bewerken", exact: true }).click();
+      const removed = page.getByRole("region", { name: "Verwijderde foto's" });
+      await expect(removed.getByRole("img")).toBeVisible();
+      await capture(page, "verwijderde-foto", [removed]);
+    },
+  );
 });

@@ -1,9 +1,9 @@
 import { expect, test } from "@playwright/test";
-import { capture, login } from "./helpers.ts";
+import { capture, login, open } from "./helpers.ts";
 
 test.beforeEach(async ({ page }) => {
-  await login(page, "admin");
-  await page.goto("/lijst");
+  await login(page, "ADMIN");
+  await open(page, "/lijst");
   await expect(
     page.getByRole("button", { name: "Selecteren", exact: true }),
   ).toBeVisible();
@@ -14,8 +14,8 @@ test("lijst", async ({ page }) => {
   // Van de titel tot en met de knoppen, voor de eerste onderwerpen.
   await capture(page, "lijst", [
     page.getByRole("button", { name: "Selecteren", exact: true }),
-    page.getByText("Voorbeeld: hobbelig fietspad"),
-    page.getByText("Voorbeeld: veilige oversteek aangelegd"),
+    page.getByText(/^Voorbeeld: /).first(),
+    page.getByText(/^Voorbeeld: /).nth(3),
   ]);
 });
 
@@ -29,7 +29,7 @@ test("lijst-selecteren en afdrukken", async ({ page }) => {
   await capture(page, "lijst-selecteren", [
     page.getByText("3 geselecteerd"),
     checkboxes.nth(4),
-    page.getByText("Voorbeeld: veilige oversteek aangelegd"),
+    page.getByText(/^Voorbeeld: /).nth(2),
     page.getByRole("button", { name: "Selectie wissen" }),
   ]);
 
