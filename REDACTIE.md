@@ -66,6 +66,7 @@ Veel bestaande screenshots worden automatisch gemaakt. Vervang je zo’n beeld, 
 - **Tekst die de lezer moet typen:** selecteer de woorden en klik op **Code**. Ze krijgen dan een typemachineletter.
 - **Voorbeeldtekst:** kies in het stijlmenu, waar ook de koppen staan, **Citaatblok**.
 - **Link:** selecteer eerst de woorden waar de link op moet komen. Anders wordt de hele alinea een link.
+- **Waarschuwing:** kies **Invoegen** en dan **Let op**. De tekst komt in een vak met een gele rand. Gebruik het alleen voor wat echt niet gemist mag worden.
 - **Icoon van een knop:** kies **Invoegen** en dan **Icoon van een knop**.
 - **Filmpje:** staat in het redactiescherm als een afbeelding zonder voorbeeld. Laat de bron staan; de tekst eromheen kun je gewoon aanpassen.
 

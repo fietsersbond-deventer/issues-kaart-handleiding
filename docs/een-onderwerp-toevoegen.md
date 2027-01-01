@@ -74,4 +74,5 @@ Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kie
 
 Open het onderwerp en klik op het potlood ![potlood](/iconen/potlood.svg). Pas het aan en klik op ‘Opslaan’, of kies ‘Verwijderen’.
 
-**Let op:** verwijderen kun je niet ongedaan maken.
+> [!WARNING] Let op
+> Verwijderen kun je niet ongedaan maken.

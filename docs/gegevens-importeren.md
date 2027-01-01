@@ -23,7 +23,8 @@ Het bestand mag maximaal 25 MB groot zijn. Je kunt kiezen uit:
 3. Importeer het bestand in de vier stappen hieronder.
 4. Controleer het resultaat op de kaart.
 
-**Let op:** verwijder je Google-kaart pas als je alles hebt gecontroleerd. De foto’s worden tijdens de import nog bij Google opgehaald.
+> [!WARNING] Let op
+> Verwijder je Google-kaart pas als je alles hebt gecontroleerd. De foto’s worden tijdens de import nog bij Google opgehaald.
 
 ## Stap 1: het bestand kiezen
 

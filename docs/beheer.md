@@ -66,7 +66,8 @@ Je vult geen wachtwoord in. De gebruiker krijgt een e-mail met een link om dat z
 
 Klik achter de gebruiker op de link ![reset-link](/iconen/link.svg) (Nieuwe reset-link maken). De nieuwe link wordt gemaild en je ziet hem ook zelf op het scherm. Klik op ‘Kopieer link’ en stuur hem op een andere manier, bijvoorbeeld via Signal. De link is 7 dagen geldig.
 
-**Let op:** je ziet de link maar één keer. Stuur hem alleen naar de gebruiker zelf, want wie de link heeft, kan het wachtwoord instellen.
+> [!WARNING] Let op
+> Je ziet de link maar één keer. Stuur hem alleen naar de gebruiker zelf, want wie de link heeft, kan het wachtwoord instellen.
 
 ### Iemand stopt als vrijwilliger
 
