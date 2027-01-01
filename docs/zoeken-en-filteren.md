@@ -11,7 +11,7 @@ Je kunt het uitproberen op de [voorbeeldkaart](https://voorbeeld.kaart.fietsersb
 
 ## Zoeken op de kaart
 
-Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt.
+Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt. Klik op een locatie of onderwerp om de kaart naar dat punt te verplaatsen.
 
 ![Zoeken op ‘park amersfoort’ geeft bovenaan onderwerpen en daaronder locaties; een kaartje toont waar het eerste resultaat ligt](/afbeeldingen/kaart-zoeken.png)
 
