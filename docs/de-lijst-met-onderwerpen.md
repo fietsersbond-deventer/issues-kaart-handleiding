@@ -34,7 +34,8 @@ Je kunt tussendoor opnieuw zoeken en meer onderwerpen aanvinken; je selectie bli
 
 ![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.png)
 
-**Let op:** verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
+> [!WARNING] Let op
+> Verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
 
 ## Afdrukken of opslaan als PDF
 
@@ -63,4 +64,5 @@ Je kunt kiezen uit deze kolommen:
 
 In de PDF kun je op een onderwerp klikken om het op de kaart te openen. De kaart onthoudt je keuze voor kolommen en papierrichting op je eigen computer.
 
-**Let op:** opmerkingen zijn bedoeld voor intern gebruik. Laat de kolom ‘Laatste opmerking’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.
+> [!WARNING] Let op
+> Opmerkingen zijn bedoeld voor intern gebruik. Laat de kolom ‘Laatste opmerking’ weg als de lijst naar de gemeente of anderen buiten de afdeling gaat.

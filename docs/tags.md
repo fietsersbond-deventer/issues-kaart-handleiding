@@ -54,10 +54,9 @@ Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potloo
 | Omschrijving | Een toelichting. Die verschijnt als je de tag aanwijst, en bij het i-tje ![i-tje](/iconen/toelichting.svg) in de legenda |
 | Icoon | Een plaatje voor de naam. Zoek met een Engels woord, zoals ‘school’ of ‘walk’ |
 
-**Let op:**
-
-- Pas je de korte naam achter `?tag=` aan, dan werken eerder gedeelde links met die tag niet meer. Het label kun je wel veilig aanpassen.
-- Verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
+> [!WARNING] Let op
+> - Pas je de korte naam achter `?tag=` aan, dan werken eerder gedeelde links met die tag niet meer. Het label kun je wel veilig aanpassen.
+> - Verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
 
 ## Tags bij een import
 

@@ -40,7 +40,8 @@ Onder de ondergronden staan lagen die je over de kaart heen legt. Klik op een la
 
 Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor uitleg.
 
-**Let op:** niet elk ongeval wordt geregistreerd. Vooral ongevallen zonder andere weggebruiker ontbreken vaak. Een plek zonder ongevallen op de kaart is dus niet altijd veilig.
+> [!WARNING] Let op
+> Niet elk ongeval wordt geregistreerd. Vooral ongevallen zonder andere weggebruiker ontbreken vaak. Een plek zonder ongevallen op de kaart is dus niet altijd veilig.
 
 De kaart onthoudt je keuze zolang het tabblad open is. Een afdeling kan andere ondergronden en lagen hebben. Dan zie je andere namen.
 
