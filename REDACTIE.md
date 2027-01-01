@@ -24,18 +24,34 @@ Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
 ## Meer hoofdstukken tegelijk aanpassen
 
-Wil je iets in meer hoofdstukken veranderen, bijvoorbeeld een stuk tekst verplaatsen? Maak dan eerst een wijzigingenset:
+Hoort een wijziging in meer hoofdstukken thuis, bijvoorbeeld omdat je een stuk tekst verplaatst? Gebruik dan een **wijzigingenset**. Daarin zitten meer hoofdstukken en afbeeldingen, die je samen laat nakijken en in één keer publiceert. Pas je maar één hoofdstuk aan, dan heb je geen set nodig.
 
-1. Kies **Nieuwe wijzigingenset** en geef een naam op.
-2. Pas de hoofdstukken aan en klik telkens op **Opslaan**. Alles komt in dezelfde set.
-3. Klik op **Reviewen** om alles samen te laten nakijken en te publiceren.
+Alle sets en concepten staan bij **Redactionele workflow**, de derde knop linksboven. Het getal op die knop telt alleen wat **In review** staat.
 
-Een hoofdstuk dat al een eigen concept heeft, kan niet in een set. Publiceer dat concept eerst.
+### Een set maken
+
+1. Klik bij **Redactionele workflow** op **Nieuwe wijzigingenset** en geef een naam op waaraan anderen zien waar het over gaat.
+2. Bovenaan staat nu dat je aan de set werkt. Pas de hoofdstukken aan en klik telkens op **Opslaan**.
+3. Klik op **Reviewen**, zet de status op **In review** en vraag een andere redacteur om mee te lezen.
+
+### Een set nakijken en publiceren
+
+1. Open de set bij **Redactionele workflow**.
+2. Klik onder **Items** op een hoofdstuk om de tekst te lezen of aan te passen.
+3. Is alles akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Alle hoofdstukken in de set komen dan samen online.
+
+### Goed om te weten
+
+- Zolang je in een set werkt, komt alles wat je opslaat in die set. Ben je klaar, klik dan op **Verlaten**. Je opgeslagen wijzigingen blijven bewaard.
+- Buiten de set zie je de tekst die nu online staat, niet de nieuwe.
+- **Verwerpen** gooit de hele set weg, ook het werk van anderen.
+- Je kunt niet één hoofdstuk uit een set halen of los publiceren.
+- Een hoofdstuk dat al een eigen concept heeft, kan niet in een set. Publiceer dat concept eerst.
 
 ## Screenshots toevoegen
 
 1. Maak de screenshot op de [voorbeeldsite](https://voorbeeld.kaart.fietsersbond.nl/kaart). Alle onderwerpen daar zijn verzonnen. Heb je een scherm nodig waarvoor je moet inloggen, vraag de beheerder van de handleiding dan om een account.
-2. Snijd de screenshot bij tot het deel waar het om gaat. Ben je ingelogd, laat dan de initialen rechtsboven weg: die zijn van echte gebruikers.
+2. Snijd de screenshot bij tot het deel waar het om gaat.
 3. Geef het bestand een duidelijke eigen naam, zoals `filter-kiezen`.
 4. Klik boven de tekst op de knop **Afbeelding** en dan op **Uploaden**. Beschrijf bij **Alt-tekst** wat er te zien is.
 
@@ -47,6 +63,8 @@ Veel bestaande screenshots worden automatisch gemaakt. Vervang je zo’n beeld, 
 
 ## Links, iconen en filmpjes
 
+- **Tekst die de lezer moet typen:** selecteer de woorden en klik op **Code**. Ze krijgen dan een typemachineletter.
+- **Voorbeeldtekst:** kies in het stijlmenu, waar ook de koppen staan, **Citaatblok**.
 - **Link:** selecteer eerst de woorden waar de link op moet komen. Anders wordt de hele alinea een link.
 - **Icoon van een knop:** kies **Invoegen** en dan **Icoon van een knop**.
 - **Filmpje:** staat in het redactiescherm als een afbeelding zonder voorbeeld. Laat de bron staan; de tekst eromheen kun je gewoon aanpassen.
