@@ -1,5 +1,6 @@
 ---
-order: 9
+group: Beheer
+order: 11
 ---
 
 # Gegevens importeren
@@ -22,7 +23,8 @@ Het bestand mag maximaal 25 MB groot zijn. Je kunt kiezen uit:
 3. Importeer het bestand in de vier stappen hieronder.
 4. Controleer het resultaat op de kaart.
 
-**Let op:** verwijder je Google-kaart pas als je alles hebt gecontroleerd. De foto’s worden tijdens de import nog bij Google opgehaald.
+> [!WARNING] Let op
+> Verwijder je Google-kaart pas als je alles hebt gecontroleerd. De foto’s worden tijdens de import nog bij Google opgehaald.
 
 ## Stap 1: het bestand kiezen
 
@@ -69,7 +71,7 @@ Je ziet elke waarde uit het veld dat je voor de categorie hebt gekozen. Kies per
 
 ![Stap 3: elke laag krijgt een categorie; voor Schoolroutes komt er een nieuwe](/afbeeldingen/importeren-categorieen.png)
 
-Gebruik bij voorkeur de zes [standaardcategorieën](./inleiding.md#categorieen). Een nieuwe categorie krijgt een kleur die lijkt op de kleur in je bestand. Die kun je aanpassen.
+Kies zo veel mogelijk een categorie die jullie al gebruiken. Een nieuwe categorie krijgt een kleur die lijkt op de kleur in je bestand. Die kun je aanpassen.
 
 Heb je een veld voor tags gekozen, dan kies of typ je daaronder per waarde maximaal negen tags. Laat het leeg als je geen tags wilt.
 
@@ -120,7 +122,8 @@ Verwijder je de tag van de import, dan kun je die onderwerpen niet meer als groe
 
 Wijzigen werkt ook voor onderwerpen die niet uit een import komen.
 
-**Let op:** wijzigen kun je niet ongedaan maken. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
+> [!WARNING] Let op
+> Wijzigen kun je niet ongedaan maken. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
 
 Een onderwerp kan maximaal tien tags hebben. Komt een onderwerp daarboven, dan kun je niet verder. Kies dan minder tags, of verwijder er ook een paar.
 

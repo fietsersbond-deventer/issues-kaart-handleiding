@@ -5,7 +5,8 @@ import { video } from "./video";
 export default defineConfig({
   lang: "nl-NL",
   title: "Handleiding knelpuntenkaart",
-  description: "Voor vrijwilligers van Fietsersbond-afdelingen",
+  description:
+    "Voor bezoekers van de kaart en vrijwilligers van Fietsersbond-afdelingen",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   appearance: false,
   markdown: { config: video },

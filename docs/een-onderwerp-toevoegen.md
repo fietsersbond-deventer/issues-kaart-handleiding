@@ -1,5 +1,6 @@
 ---
-order: 4
+group: Meewerken aan de kaart
+order: 5
 ---
 
 # Een onderwerp toevoegen
@@ -11,7 +12,7 @@ Log in en klik rechtsboven op het plusje ![toevoegen](/iconen/toevoegen.svg).
 1. Zoek de plek op de kaart. Kies boven het formulier een punt ![punt](/iconen/punt.svg), lijn ![lijn](/iconen/lijn.svg) of vlak ![vlak](/iconen/vlak.svg) en teken het op de kaart.
 2. Vul een titel in.
 3. Geef een beschrijving en voeg een foto toe. Zie [Tekst en beeld](./tekst-en-beeld.md).
-4. Kies een categorie.
+4. Kies een [categorie](#een-categorie-kiezen).
 5. Kies eventueel tags.
 6. Klik op ‘Opslaan’.
 
@@ -50,11 +51,22 @@ Pas je later de titel aan, dan blijft het webadres hetzelfde. Klik op ![opnieuw 
 
 Hebben onderwerpen dezelfde titel, dan krijgt het webadres automatisch een volgnummer.
 
+## Een categorie kiezen
+
+Dit zijn de categorieën die de Fietsersbond landelijk aanbeveelt:
+
+- **Gevaarlijk.** Een verkeersonveilige situatie, bijvoorbeeld een onoverzichtelijk kruispunt, een gevaarlijke oversteek of een plek waar vaak (bijna-)ongelukken gebeuren.
+- **Verbeteren.** Een punt dat echt verbeterd moet worden. Zit tussen ‘wens’ en ‘gevaarlijk’ in.
+- **Wens.** Een verbetering die we graag zouden zien, maar waarvoor nog geen concreet plan of tijdpad bestaat: een aandachtspunt voor de langere termijn.
+- **Sociaal onveilig.** Een plek waar fietsers zich onveilig voelen, los van verkeersveiligheid. Bijvoorbeeld door slechte verlichting, een afgelegen tunnel of onderdoorgang, of weinig sociale controle.
+- **Plan gemeente.** Een knelpunt waarvoor de gemeente al een plan of maatregel heeft aangekondigd. We volgen de voortgang en toetsen of de uitvoering ook echt fietsveiligheid oplevert.
+- **Gerealiseerd.** Het knelpunt is opgelost of de verbetering is uitgevoerd. Zo laat je zien wat er is bereikt.
+
+Heeft jouw afdeling andere categorieën? Ga dan uit van de toelichting in de [legenda](./de-kaart-bekijken.md#de-legenda).
+
 ## Tags kiezen
 
-Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. Zo houd je de lijst kort en werkt filteren goed.
-
-Staat je tag er niet bij, dan kun je een nieuwe typen. Dat kan alleen als je toegang hebt tot het beheer van tags.
+Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. In het hoofdstuk [Tags](./tags.md) lees je waarvoor je ze gebruikt en hoe je een nieuwe maakt.
 
 ![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.png)
 
@@ -62,4 +74,5 @@ Staat je tag er niet bij, dan kun je een nieuwe typen. Dat kan alleen als je toe
 
 Open het onderwerp en klik op het potlood ![potlood](/iconen/potlood.svg). Pas het aan en klik op ‘Opslaan’, of kies ‘Verwijderen’.
 
-**Let op:** verwijderen kun je niet ongedaan maken.
+> [!WARNING] Let op
+> Verwijderen kun je niet ongedaan maken.

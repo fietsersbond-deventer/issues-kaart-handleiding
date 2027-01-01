@@ -143,6 +143,17 @@
   font-weight: 700;
 }
 
+.vp-doc .custom-block.warning {
+  --vp-c-warning-1: var(--vp-c-text-1);
+  --vp-c-warning-2: var(--vp-c-text-1);
+  --vp-custom-block-warning-code-bg: var(--vp-c-default-soft);
+  padding: 16px 24px;
+  background-color: #fff;
+  border: 1px solid var(--vp-c-divider);
+  border-left: 8px solid var(--fietsersbond-yellow);
+  border-radius: 6px;
+}
+
 .vp-doc video {
   width: 100%;
   aspect-ratio: 1280 / 800;

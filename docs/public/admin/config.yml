@@ -6,8 +6,12 @@ backend:
   # Regelt het inloggen met GitHub; zie REDACTIE-INLOGGEN.md.
   base_url: https://handleiding.kaart.fietsersbond.nl
 
-# Elk concept wordt een pull request; niets gaat rechtstreeks naar main.
-publish_mode: editorial_workflow
+# Een concept is een pull request. Alleen een nieuwe volgorde gaat rechtstreeks
+# naar main; beveilig main dus niet zonder dat te testen.
+publish_mode:
+  type: editorial_workflow
+  # Meer hoofdstukken en afbeeldingen in één concept.
+  change_sets: true
 
 locale: nl
 site_url: https://handleiding.kaart.fietsersbond.nl
@@ -16,11 +20,23 @@ logo:
 
 media_folder: docs/public/afbeeldingen
 public_folder: /afbeeldingen
+media_libraries:
+  all:
+    slugify_filename: true
+    transformations:
+      # Ruim twee keer de breedte van de tekst, voor scherpe schermen.
+      raster_image:
+        format: webp
+        width: 1600
 
 # Webadressen zonder accenten of vreemde tekens.
 slug:
   encoding: ascii
   clean_accents: true
+
+# Zonder groep komt er geen `group` in het hoofdstuk, in plaats van een lege.
+output:
+  omit_empty_optional_fields: true
 
 collections:
   - name: hoofdstukken
@@ -31,8 +47,26 @@ collections:
     slug: "{{slug}}"
     preview_path: "{{slug}}"
     # Bewaart de volgorde als `order` in elk hoofdstuk; het menu gebruikt die.
-    reorder: true
+    # Verslepen kan binnen een groep.
+    reorder:
+      group: menu
+    view_groups:
+      default: menu
+      groups:
+        - name: menu
+          label: Groep in het menu
+          field: group
     fields:
+      - name: group
+        label: Groep in het menu
+        widget: select
+        # Dezelfde namen als in docs/.vitepress/chapters.ts.
+        options:
+          - De kaart gebruiken
+          - Meewerken aan de kaart
+          - Beheer
+        required: false
+        hint: Zonder groep staat het hoofdstuk onderaan in het menu.
       - name: body
         label: Tekst
         widget: richtext
@@ -43,14 +77,17 @@ collections:
         buttons:
           - bold
           - italic
+          - code
           - link
           - heading-one
           - heading-two
           - heading-three
+          - heading-four
+          - quote
           - bulleted-list
           - numbered-list
         # icoon eerst, anders behandelt de editor iconen als afbeelding.
-        editor_components: [icoon, image, table]
+        editor_components: [icoon, let-op, image, table]
     index_file:
       name: index
       label: Welkom
