@@ -7,12 +7,6 @@ group: De kaart gebruiken
 
 Je kunt onderwerpen zoeken en filteren op de kaart en in de lijst.
 
-## Zoeken op de kaart
-
-Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt. Klik op een locatie of onderwerp om de kaart naar dat punt te verplaatsen.
-
-![Zoeken op ‘park amersfoort’ geeft bovenaan onderwerpen en daaronder locaties; een kaartje toont waar het eerste resultaat ligt](/afbeeldingen/kaart-zoeken.png)
-
 ## Filteren met de legenda
 
 Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal onderwerpen. Elk onderwerp heeft één [categorie](./inleiding.md#categorieen) en kan meerdere tags hebben. Welke er zijn, verschilt per afdeling.
@@ -28,6 +22,12 @@ Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal 
 Je kunt ook op een tag klikken bij een onderwerp, op de kaart of in de lijst:
 
 ![De kaart gefilterd op de tag ‘oversteek’; de tag is zwart in de legenda](/afbeeldingen/tags-filteren.png)
+
+## Zoeken op de kaart
+
+Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt. Klik op een locatie of onderwerp om de kaart naar dat punt te verplaatsen.
+
+![Zoeken op ‘park amersfoort’ geeft bovenaan onderwerpen en daaronder locaties; een kaartje toont waar het eerste resultaat ligt](/afbeeldingen/kaart-zoeken.png)
 
 ## Zoeken en filteren in de lijst
 
