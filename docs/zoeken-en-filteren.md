@@ -33,7 +33,7 @@ Je kunt ook op een tag klikken bij een onderwerp, op de kaart of in de lijst:
 
 Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Je ziet dezelfde onderwerpen als op de kaart, maar dan onder elkaar. De onderwerpen die het laatst zijn bijgewerkt, staan bovenaan. Klik op een onderwerp om het op de kaart te openen.
 
-Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën. Als je twee woorden intypt, bijvoorbeeld _veilige oversteek_, dan vind je alle onderwerpen met 'veilige' óf 'oversteek'. Wil je dat niet zet dan de woorden tussen aanhalingstekens om op een vaste combinatie te zoeken, zoals “_veilige oversteek_”.
+Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën. Typ je twee woorden, bijvoorbeeld `veilige oversteek`, dan vind je alle onderwerpen met ‘veilige’ óf ‘oversteek’. Wil je dat niet, zet de woorden dan tussen aanhalingstekens: `"veilige oversteek"`.
 
 Met de filterknop ![filter](/iconen/filter.svg) kies je categorieën en tags. ‘Toon alles’ wist het filter. Het filter blijft staan als je wisselt tussen lijst en kaart.
 
