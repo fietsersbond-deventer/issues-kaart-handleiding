@@ -6,8 +6,12 @@ backend:
   # Regelt het inloggen met GitHub; zie REDACTIE-INLOGGEN.md.
   base_url: https://handleiding.kaart.fietsersbond.nl
 
-# Elk concept wordt een pull request; niets gaat rechtstreeks naar main.
-publish_mode: editorial_workflow
+# Een concept is een pull request. Alleen een nieuwe volgorde gaat rechtstreeks
+# naar main; beveilig main dus niet zonder dat te testen.
+publish_mode:
+  type: editorial_workflow
+  # Meer hoofdstukken en afbeeldingen in één concept.
+  change_sets: true
 
 locale: nl
 site_url: https://handleiding.kaart.fietsersbond.nl
@@ -16,6 +20,14 @@ logo:
 
 media_folder: docs/public/afbeeldingen
 public_folder: /afbeeldingen
+media_libraries:
+  all:
+    slugify_filename: true
+    transformations:
+      # Ruim twee keer de breedte van de tekst, voor scherpe schermen.
+      raster_image:
+        format: webp
+        width: 1600
 
 # Webadressen zonder accenten of vreemde tekens.
 slug:

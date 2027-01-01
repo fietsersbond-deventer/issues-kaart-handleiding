@@ -25,7 +25,13 @@ Het menu en de lijst op de beginpagina worden uit de hoofdstukken zelf opgebouwd
 
 ## Redactiescherm
 
-Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Elk concept is een pull request; publiceren voegt die samen.
+Op [`/admin`](https://handleiding.kaart.fietsersbond.nl/admin/) staat [Sveltia CMS](https://sveltiacms.app/docs), een editor voor de hoofdstukken. Elk concept is een pull request; publiceren voegt die samen. Alleen een nieuwe volgorde gaat rechtstreeks naar `main`.
+
+Het redactiescherm toont geen pull requests die buiten het scherm zijn gemaakt. Ga je hoofdstukken verbouwen:
+
+1. Kijk welke concepten openstaan: `gh pr list --label sveltia-cms/draft`, en ook met `pending_review` en `pending_publish`. Laat die eerst publiceren.
+2. Vertel de redacteurs welke hoofdstukken je aanpast.
+3. Houd de pull request kort open.
 
 Een redacteur toevoegen doe je als eigenaar van de repo, bij **Settings > Collaborators**. Stuur daarna de link naar [REDACTIE.md](REDACTIE.md).
 
@@ -54,7 +60,7 @@ pnpm build     # bouwt de site in docs/.vitepress/dist
 
 ## Screenshots en filmpjes maken
 
-Maak screenshots en filmpjes niet met de hand. Dit commando maakt ze allemaal opnieuw:
+Dit commando maakt de automatische screenshots en filmpjes opnieuw. Redacteurs kunnen ook zelf screenshots toevoegen; die blijven staan, zolang ze een eigen naam hebben.
 
 ```bash
 pnpm exec playwright install chromium   # eenmalig

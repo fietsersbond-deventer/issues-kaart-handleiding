@@ -22,6 +22,29 @@ Je blijft ingelogd in deze browser. Verschijnt er na het klikken geen venster, s
 
 Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
+## Meer hoofdstukken tegelijk aanpassen
+
+Wil je iets in meer hoofdstukken veranderen, bijvoorbeeld een stuk tekst verplaatsen? Maak dan eerst een wijzigingenset:
+
+1. Kies **Nieuwe wijzigingenset** en geef een naam op.
+2. Pas de hoofdstukken aan en klik telkens op **Opslaan**. Alles komt in dezelfde set.
+3. Klik op **Reviewen** om alles samen te laten nakijken en te publiceren.
+
+Een hoofdstuk dat al een eigen concept heeft, kan niet in een set. Publiceer dat concept eerst.
+
+## Screenshots toevoegen
+
+1. Maak de screenshot op de [voorbeeldsite](https://voorbeeld.kaart.fietsersbond.nl/kaart). Alle onderwerpen daar zijn verzonnen. Heb je een scherm nodig waarvoor je moet inloggen, vraag de beheerder van de handleiding dan om een account.
+2. Snijd de screenshot bij tot het deel waar het om gaat. Ben je ingelogd, laat dan de initialen rechtsboven weg: die zijn van echte gebruikers.
+3. Geef het bestand een duidelijke eigen naam, zoals `filter-kiezen`.
+4. Klik boven de tekst op de knop **Afbeelding** en dan op **Uploaden**. Beschrijf bij **Alt-tekst** wat er te zien is.
+
+Voeg je op de voorbeeldsite iets toe, verzin dat dan ook. Zo blijft alles daar geschikt voor de handleiding.
+
+Grote afbeeldingen worden vanzelf verkleind. Gebruik geen beelden uit Google Street View.
+
+Veel bestaande screenshots worden automatisch gemaakt. Vervang je zo’n beeld, voeg dan een nieuw bestand toe met een andere naam. Anders wordt het later weer overschreven.
+
 ## Links, iconen en filmpjes
 
 - **Link:** selecteer eerst de woorden waar de link op moet komen. Anders wordt de hele alinea een link.
@@ -30,6 +53,9 @@ Oude versies blijven bewaard, dus een fout is altijd terug te draaien.
 
 ## Hoofdstukken toevoegen, verplaatsen of verwijderen
 
+In het redactiescherm staan de groepen op alfabet, dus **Beheer** staat bovenaan. Op de site staan ze in de volgorde van het menu.
+
 - **Toevoegen:** klik op **Nieuw** en vervang de voorbeeldtitel. Het webadres wordt uit de titel gemaakt. Kies ook een **Groep in het menu**.
 - **Verplaatsen:** klik in de lijst met hoofdstukken op **Volgorde wijzigen**. Dat kan binnen een groep. Naar een andere groep: open het hoofdstuk en kies die bij **Groep in het menu**.
+  **Let op:** een nieuwe volgorde is geen concept, maar komt meteen op de site.
 - **Verwijderen:** haal eerst de links weg die in andere hoofdstukken naar dit hoofdstuk wijzen. Anders komt de site niet meer online.
