@@ -25,7 +25,7 @@ Je afdeling bepaalt zelf welke tags er zijn. Een paar ideeën:
 
 - **Soort plek of probleem:** ‘oversteek’, ‘verkeerslicht’ of ‘fietsenstalling’.
 - **Route of gebied:** ‘schoolroute’, of de naam van een wijk.
-- **Jullie eigen werk:** ‘prioriteit’, of een overleg waarin je de onderwerpen bespreekt.
+- **Jullie eigen werk:** ‘prioriteit’, of een overleg waarin je de onderwerpen bespreekt. Zo’n tag kun je [voor bezoekers verbergen](#interne-tags).
 
 Houd de lijst kort, dan werkt filteren het best:
 
@@ -51,6 +51,7 @@ Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potloo
 | --- | --- |
 | Label | De naam die iedereen ziet |
 | `?tag=` | De korte naam in het webadres. De kaart maakt die zelf op basis van het label |
+| Alleen zichtbaar na inloggen | Zet dit aan voor een [interne tag](#interne-tags) |
 | Omschrijving | Een toelichting. Die verschijnt als je de tag aanwijst, en bij het i-tje ![i-tje](/iconen/toelichting.svg) in de legenda |
 | Icoon | Een plaatje voor de naam. Zoek met een Engels woord, zoals ‘school’ of ‘walk’ |
 
@@ -58,6 +59,33 @@ Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potloo
 > - Pas je de korte naam achter `?tag=` aan, dan werken eerder gedeelde links met die tag niet meer. Het label kun je wel veilig aanpassen.
 > - Verwijder je een tag, dan verdwijnt die ook bij alle onderwerpen.
 
+## Interne tags
+
+Een interne tag zie je alleen als je bent ingelogd. Bezoekers zien het onderwerp wel, maar de tag niet: niet bij het onderwerp, niet in de legenda en niet bij het zoeken. Je herkent een interne tag aan het oranje slotje.
+
+![Een onderwerp met de tag ‘oversteek’ en de interne tag ‘Nog controleren’, met een oranje slotje](/afbeeldingen/tags-intern-onderwerp.png)
+
+Gebruik interne tags om samen het werk bij te houden, bijvoorbeeld:
+
+- **‘Nog controleren’:** iemand moet ter plaatse kijken of de beschrijving klopt.
+- **‘Volgend overleg’:** onderwerpen die je met de afdeling of de gemeente wilt bespreken.
+- **‘Foto nodig’:** er ontbreekt nog een goede foto.
+
+Zo werk je ermee:
+
+1. Maak de tag bij Beheer > Tags en zet ‘Alleen zichtbaar na inloggen’ aan.
+2. Geef de tag aan de onderwerpen waar het om gaat.
+3. Filter op de tag. Je ziet dan precies wat er nog moet gebeuren.
+4. Is een onderwerp klaar? Haal de tag er dan weer af.
+
+![Een tag met de schakelaar ‘Alleen zichtbaar na inloggen’ aan](/afbeeldingen/tag-intern.png)
+
+> [!WARNING] Let op
+> - Maak je de tag door hem bij een onderwerp te typen, dan kan iedereen hem zien. Zet de schakelaar daarna zelf aan.
+> - Iedereen met een account ziet interne tags. Wil je iets toelichten of overleggen, gebruik dan [opmerkingen](./samenwerken.md#opmerkingen).
+> - Deel je een link met een filter op een interne tag, dan werkt dat filter niet voor bezoekers. Zij krijgen daar een melding van.
+> - Bij het [afdrukken](./de-lijst-met-onderwerpen.md#afdrukken-of-opslaan-als-pdf) staan interne tags standaard niet op de lijst. Je kunt ze zelf aanzetten.
+
 ## Tags bij een import
 
-[Importeer je gegevens](./gegevens-importeren.md), dan kun je onderwerpen meteen tags geven. Daarnaast krijgen alle onderwerpen uit één import een eigen tag. Daarmee vind je ze later als groep terug.
+[Importeer je gegevens](./gegevens-importeren.md), dan kun je onderwerpen meteen tags geven. Daarnaast krijgen alle onderwerpen uit één import een eigen tag. Daarmee vind je ze later als groep terug. Dat is vanzelf een [interne tag](#interne-tags). Tags van oudere imports zien bezoekers nog wel; zet daar zelf ‘Alleen zichtbaar na inloggen’ aan.

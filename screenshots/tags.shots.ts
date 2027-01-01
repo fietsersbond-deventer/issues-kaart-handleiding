@@ -35,3 +35,59 @@ test("tag-bewerken", async ({ page }) => {
     dialog.locator(".description"),
   ]);
 });
+
+test("tag-intern en tags-intern-onderwerp", async ({ page }) => {
+  await login(page, "admin");
+  // Niet in seed.ts: dan staan de tag en het onderwerp ook op andere screenshots.
+  const created: string[] = [];
+  const create = async (path: string, data: object) => {
+    const response = await page.request.post(path, { data });
+    await expect(response).toBeOK();
+    const result = await response.json();
+    created.unshift(`${path}/${result.id}`);
+    return result;
+  };
+
+  try {
+    await create("/api/tags", {
+      tag: "nog-controleren",
+      label: "Nog controleren",
+      internal: true,
+    });
+    const { slug } = await create("/api/issues", {
+      title: "Voorbeeld: onduidelijke voorrang",
+      description: "<p>Dit is een verzonnen onderwerp voor de handleiding.</p>",
+      category_id: 2,
+      tags: ["oversteek", "nog-controleren"],
+      geometry: { type: "Point", coordinates: [6.18, 52.25] },
+    });
+
+    await page.goto(`/kaart/${slug}`);
+    const heading = page.getByRole("heading", {
+      name: /^Voorbeeld: onduidelijke voorrang/,
+    });
+    await expect(heading).toBeVisible();
+    await page.mouse.move(640, 5);
+    await capture(page, "tags-intern-onderwerp", [
+      heading,
+      page.getByText("Dit is een verzonnen onderwerp"),
+    ]);
+
+    await page.goto("/admin/tags");
+    await page
+      .getByRole("button", { name: "nog-controleren bewerken" })
+      .click();
+    const field = (label: string) =>
+      page.getByRole("dialog").locator(".v-input", {
+        has: page.getByLabel(label, { exact: true }),
+      });
+    await expect(page.getByLabel("Alleen zichtbaar na inloggen")).toBeChecked();
+    await page.mouse.move(640, 5);
+    await capture(page, "tag-intern", [
+      field("Label"),
+      field("Alleen zichtbaar na inloggen"),
+    ]);
+  } finally {
+    for (const path of created) await page.request.delete(path);
+  }
+});
