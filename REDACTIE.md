@@ -38,7 +38,8 @@ Alle sets en concepten staan bij **Redactionele workflow**, de derde knop linksb
 
 1. Open de set bij **Redactionele workflow**.
 2. Klik onder **Items** op een hoofdstuk om de tekst te lezen of aan te passen.
-3. Is alles akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Alle hoofdstukken in de set komen dan samen online.
+3. Wil je zien wat er veranderd is? Klik rechts op het klokje (**Geschiedenis**) en kies een versie. Je ziet dan het verschil met de versie ervoor.
+4. Is alles akkoord? Zet de status op **Klaar** en klik op **Publiceren**. Alle hoofdstukken in de set komen dan samen online.
 
 ### Goed om te weten
 
