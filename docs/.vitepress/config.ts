@@ -1,5 +1,6 @@
 import { defineConfig } from "vitepress";
 import { chapters } from "./chapters";
+import { image } from "./image";
 import { video } from "./video";
 
 export default defineConfig({
@@ -9,7 +10,12 @@ export default defineConfig({
     "Voor bezoekers van de kaart en vrijwilligers van Fietsersbond-afdelingen",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   appearance: false,
-  markdown: { config: video },
+  markdown: {
+    config: (md) => {
+      image(md);
+      video(md);
+    },
+  },
   themeConfig: {
     logo: { src: "/fietsersbond-beeldmerk.webp", alt: "Fietsersbond" },
     siteTitle: "Fietsersbond Handleiding",
