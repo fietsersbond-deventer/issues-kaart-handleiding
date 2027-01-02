@@ -57,6 +57,18 @@ Zet de cursor op de plek waar de link moet komen, of selecteer de tekst die de l
 - Lezers kunnen op een afbeelding klikken om die te vergroten.
 - Afbeeldingen worden automatisch verkleind. Alleen die kleinere versie wordt bewaard. Wil je het origineel houden, bewaar het dan zelf.
 
+### Een gezicht of kenteken vervagen
+
+Staat er iemand herkenbaar op je foto, of een kenteken? Maak dat onherkenbaar in de editor.
+
+1. Klik in de editor op de foto en kies ‘Gezicht of kenteken vervagen’.
+2. Veeg met ingedrukte muisknop over de plek. Ging het mis, klik dan op ‘Ongedaan maken’ of druk op Ctrl+Z.
+3. Klik op ‘Toepassen’ en sla het onderwerp op.
+
+![Filmpje zonder geluid: op een foto klikken, over het gezicht van een fietser vegen, toepassen en opslaan](/filmpjes/foto-vervagen.webm)
+
+Na het opslaan kun je de oorspronkelijke foto niet meer terughalen. Bij een Street View-beeld kan dit niet.
+
 ### Een verwijderde foto terugzetten
 
 Haal je een foto uit de tekst en sla je op, dan blijft die nog 90 dagen bewaard. Open het onderwerp om te bewerken. Onder de tekst zie je dan ‘Verwijderde foto’s’.
@@ -75,7 +87,7 @@ Een goede foto maakt in één keer duidelijk wat er aan de hand is. Maak de foto
 - Laat het probleem zien. Kies een standpunt waarop je de situatie meteen begrijpt, bijvoorbeeld vanaf de plek waar je fietst.
 - Laat de omgeving zien. Neem genoeg van de weg of het kruispunt mee, zodat de plek herkenbaar is.
 - Zet een fietser op de foto als dat kan. Een lege straat zegt minder.
-- Breng mensen niet herkenbaar in beeld. Fotografeer ze van achteren of van een afstand. Let ook op kentekens.
+- Breng mensen niet herkenbaar in beeld. Fotografeer ze van achteren of van een afstand. Let ook op kentekens. Lukt dat niet, [vervaag ze dan](#een-gezicht-of-kenteken-vervagen).
 
 ## Street View
 
