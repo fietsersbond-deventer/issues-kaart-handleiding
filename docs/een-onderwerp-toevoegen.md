@@ -18,7 +18,7 @@ Log in en klik rechtsboven op het plusje ![toevoegen](/iconen/toevoegen.svg).
 
 Lukt opslaan niet? Controleer of je een titel, een beschrijving en een plek op de kaart hebt ingevuld.
 
-![Links de kaart, rechts het formulier voor een nieuw onderwerp](/afbeeldingen/onderwerp-toevoegen.png)
+![Links de kaart, rechts het formulier voor een nieuw onderwerp](/afbeeldingen/onderwerp-toevoegen.webp)
 
 ## Tekenen op de kaart
 
@@ -45,7 +45,7 @@ Zoom in met het scrollwiel om preciezer te werken, bijvoorbeeld om een lijn een 
 
 Onder de titel staat het webadres van het onderwerp. De kaart maakt dat zelf op basis van de titel. Je kunt het laatste deel aanpassen, bijvoorbeeld om het korter te maken.
 
-![Het veld Titel met daaronder het webadres; alleen het laatste deel is een invulveld](/afbeeldingen/webadres.png)
+![Het veld Titel met daaronder het webadres; alleen het laatste deel is een invulveld](/afbeeldingen/webadres.webp)
 
 Pas je later de titel aan, dan blijft het webadres hetzelfde. Klik op ![opnieuw maken](/iconen/herstellen.svg) om het ook bij te werken.
 
@@ -68,7 +68,7 @@ Heeft jouw afdeling andere categorieën? Ga dan uit van de toelichting in de [le
 
 Met tags geef je extra kenmerken mee, zoals ‘30 km’ of ‘prioriteit’. Kies zo veel mogelijk bestaande tags. In het hoofdstuk [Tags](./tags.md) lees je waarvoor je ze gebruikt en hoe je een nieuwe maakt.
 
-![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.png)
+![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.webp)
 
 ## Een onderwerp wijzigen of verwijderen
 

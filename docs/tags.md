@@ -7,7 +7,7 @@ order: 8
 
 Een tag is een kenmerk dat je aan een onderwerp meegeeft, zoals ‘30 km’ of ‘oversteek’. Met tags vind je onderwerpen terug die iets gemeen hebben, ook als ze in verschillende categorieën vallen.
 
-![Een onderwerp in de categorie Verbeteren, met de tags ‘oversteek’ en ‘verkeerslicht’](/afbeeldingen/tags-onderwerp.png)
+![Een onderwerp in de categorie Verbeteren, met de tags ‘oversteek’ en ‘verkeerslicht’](/afbeeldingen/tags-onderwerp.webp)
 
 ## Categorie of tag?
 
@@ -37,7 +37,7 @@ Houd de lijst kort, dan werkt filteren het best:
 
 Open een onderwerp en klik op het potlood ![potlood](/iconen/potlood.svg). Klik op het veld ‘Tags’ en kies er een of meer. Met het kruisje haal je een tag weer weg. Klik daarna op ‘Opslaan’.
 
-![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.png)
+![Het veld Tags met de gekozen tag ‘oversteek’ en een lijst met andere tags](/afbeeldingen/tags-kiezen.webp)
 
 Staat je tag er niet bij? Typ dan een nieuwe en druk op Enter. Dat kan alleen als je toegang hebt tot het beheer van tags.
 
@@ -45,7 +45,7 @@ Staat je tag er niet bij? Typ dan een nieuwe en druk op Enter. Dat kan alleen al
 
 Ga naar [Beheer](./beheer.md) > Tags. Klik op ‘Nieuwe tag’, of op het potlood om een tag aan te passen.
 
-![Het venster voor een nieuwe tag ‘Bushalte’, met slug, icoon en omschrijving](/afbeeldingen/tag-bewerken.png)
+![Het venster voor een nieuwe tag ‘Bushalte’, met slug, icoon en omschrijving](/afbeeldingen/tag-bewerken.webp)
 
 | Veld | Wat vul je in? |
 | --- | --- |

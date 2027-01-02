@@ -30,7 +30,7 @@ Het bestand mag maximaal 25 MB groot zijn. Je kunt kiezen uit:
 
 Ga naar Beheer > Importeren en kies je bestand. Je ziet hoeveel objecten erin staan. Een object is een punt, lijn of vlak op je oude kaart. Objecten zonder plek op de kaart worden overgeslagen.
 
-![Stap 1: een bestand is gekozen en de melding noemt het aantal objecten](/afbeeldingen/importeren-bestand.png)
+![Stap 1: een bestand is gekozen en de melding noemt het aantal objecten](/afbeeldingen/importeren-bestand.webp)
 
 Staat er ‘0 objecten’ bij een bestand uit Google My Maps? Dan bevat het waarschijnlijk alleen een koppeling naar je Google-kaart. Exporteer de kaart opnieuw en laat het vakje voor een netwerklink uit.
 
@@ -40,7 +40,7 @@ Er wordt nog niets opgeslagen. Dat gebeurt pas in stap 4.
 
 Bij elk object horen gegevens, zoals een naam en een omschrijving. Hier kies je wat er met die gegevensvelden gebeurt. Bij een bestand uit Google My Maps is een deel al ingevuld.
 
-![Stap 2: de velden voor de titel, categorie, tags en opgemaakte tekst](/afbeeldingen/importeren-instellingen.png)
+![Stap 2: de velden voor de titel, categorie, tags en opgemaakte tekst](/afbeeldingen/importeren-instellingen.webp)
 
 | Instelling | Wat doet het? |
 | --- | --- |
@@ -54,7 +54,7 @@ Bij elk object horen gegevens, zoals een naam en een omschrijving. Hier kies je 
 
 Haal bij een bestand uit Google My Maps het vinkje bij `icoon` weg. Anders komt in elke beschrijving een code te staan, zoals ‘icon-1899-FF5252’.
 
-![Velden in de beschrijving: wegbeheerder is aangevinkt, icoon niet](/afbeeldingen/importeren-velden.png)
+![Velden in de beschrijving: wegbeheerder is aangevinkt, icoon niet](/afbeeldingen/importeren-velden.webp)
 
 ### Lagen en iconen uit Google My Maps
 
@@ -69,19 +69,19 @@ Je kunt ze combineren: gebruik bijvoorbeeld `folder` voor de categorie en `icoon
 
 Je ziet elke waarde uit het veld dat je voor de categorie hebt gekozen. Kies per waarde een bestaande categorie, of kies ‘Nieuwe categorie…’ en vul een naam en kleur in. Haal het vinkje weg bij wat je niet wilt importeren.
 
-![Stap 3: elke laag krijgt een categorie; voor Schoolroutes komt er een nieuwe](/afbeeldingen/importeren-categorieen.png)
+![Stap 3: elke laag krijgt een categorie; voor Schoolroutes komt er een nieuwe](/afbeeldingen/importeren-categorieen.webp)
 
 Kies zo veel mogelijk een categorie die jullie al gebruiken. Een nieuwe categorie krijgt een kleur die lijkt op de kleur in je bestand. Die kun je aanpassen.
 
 Heb je een veld voor tags gekozen, dan kies of typ je daaronder per waarde maximaal negen tags. Laat het leeg als je geen tags wilt.
 
-![Stap 3: elke soort krijgt een eigen tag](/afbeeldingen/importeren-tags.png)
+![Stap 3: elke soort krijgt een eigen tag](/afbeeldingen/importeren-tags.webp)
 
 ## Stap 4: controleren en importeren
 
 Je ziet hoeveel onderwerpen en nieuwe categorieën erbij komen. Eerst worden de foto’s verwerkt. Klik daarna op ‘Importeren’.
 
-![Stap 4: het aantal onderwerpen, de verwerkte foto’s en de knop Importeren](/afbeeldingen/importeren-controleren.png)
+![Stap 4: het aantal onderwerpen, de verwerkte foto’s en de knop Importeren](/afbeeldingen/importeren-controleren.webp)
 
 Lukt het niet om een foto op te halen, klik dan op ‘Opnieuw proberen’. Je kunt ook zonder die foto’s importeren.
 
@@ -91,7 +91,7 @@ Wacht niet langer dan zes uur met importeren. Daarna moeten de foto’s opnieuw 
 
 Na het importeren zie je een verslag. Klik op ‘Bekijk op de kaart’ om alleen de nieuwe onderwerpen te zien.
 
-![Het verslag na het importeren, met de tag van deze import](/afbeeldingen/importeren-verslag.png)
+![Het verslag na het importeren, met de tag van deze import](/afbeeldingen/importeren-verslag.webp)
 
 Alle onderwerpen uit één import krijgen dezelfde tag, bijvoorbeeld `import-20270115-1430`. Daarmee vind je ze later terug op de kaart en in de lijst. Ging er iets mis, dan kun je ze [in de lijst selecteren en verwijderen](./de-lijst-met-onderwerpen.md).
 
