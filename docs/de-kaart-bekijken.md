@@ -9,13 +9,13 @@ Klik op een onderwerp op de kaart om de beschrijving te lezen. Ga er met de muis
 
 Klik linksboven op ![toon alles](/iconen/toon-alles.svg) om alle onderwerpen te zien. Heb je [gefilterd](./zoeken-en-filteren.md), dan zie je alleen de onderwerpen van je selectie.
 
-![De kaart met onderwerpen, links de legenda en rechts de welkomsttekst](/afbeeldingen/kaart-overzicht.png)
+![De kaart met onderwerpen, links de legenda en rechts de welkomsttekst](/afbeeldingen/kaart-overzicht.webp)
 
 ## Op een telefoon
 
 Op een telefoon staat de tekst in een paneel onder de kaart. Tik op het grijze streepje bovenaan het paneel om het groter te maken, en nog een keer om het weer kleiner te maken. Je kunt het streepje ook omhoog of omlaag slepen.
 
-![De kaart op een telefoon, met onder de kaart het grijze streepje en de welkomsttekst](/afbeeldingen/kaart-telefoon.png)
+![De kaart op een telefoon, met onder de kaart het grijze streepje en de welkomsttekst](/afbeeldingen/kaart-telefoon.webp)
 
 ## De legenda
 
@@ -37,7 +37,7 @@ Onder de ondergronden staan lagen die je over de kaart heen legt. Klik op een la
 
 - **Fietspaden:** fietspaden en andere fietsvoorzieningen, uit OpenStreetMap. Zie je niets? Zoom dan verder in.
 
-![De kaart met de laag Fietspaden aan; die laag heeft een zwarte rand in de legenda](/afbeeldingen/kaart-lagen.png)
+![De kaart met de laag Fietspaden aan; die laag heeft een zwarte rand in de legenda](/afbeeldingen/kaart-lagen.webp)
 
 Klik op ![het i-tje](/iconen/toelichting.svg) bij een ondergrond of laag voor uitleg.
 

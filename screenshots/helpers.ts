@@ -21,7 +21,8 @@ export async function capture(
   await page.waitForTimeout(3000);
   await hideAccidents(page);
   await page.screenshot({
-    path: `docs/public/afbeeldingen/${name}.png`,
+    path: `docs/public/afbeeldingen/${name}.webp`,
+    quality: 85,
     animations: "disabled",
     clip: around && (await areaAround(around, margin)),
   });

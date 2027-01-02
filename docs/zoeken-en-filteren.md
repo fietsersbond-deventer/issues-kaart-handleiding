@@ -17,21 +17,21 @@ Onder ‘Legenda en kaartlagen’ staan de categorieën en tags, met het aantal 
 - Klik op ![het i-tje](/iconen/toelichting.svg) voor een toelichting, als die is ingevuld.
 - Klik nog een keer op een categorie of tag om die weer uit te zetten. Met de knop met het aantal plekken op de kaart toon je alles weer.
 
-![De kaart gefilterd op de categorie Gevaarlijk; de andere categorieën zijn grijs in de legenda](/afbeeldingen/kaart-gefilterd.png)
+![De kaart gefilterd op de categorie Gevaarlijk; de andere categorieën zijn grijs in de legenda](/afbeeldingen/kaart-gefilterd.webp)
 
-![De kaart gefilterd op de tag ‘oversteek’; de tag is zwart in de legenda](/afbeeldingen/tags-filteren.png)
+![De kaart gefilterd op de tag ‘oversteek’; de tag is zwart in de legenda](/afbeeldingen/tags-filteren.webp)
 
 ## Filteren met een label
 
 Bij een onderwerp staan de categorie en de tags als gekleurde en grijze labels, ook in de lijst. Klik op zo’n label om erop te filteren. Er komt een vinkje in te staan. Klik nog een keer om het filter weer uit te zetten.
 
-![Een onderwerp met de labels ‘Verbeteren’, ‘oversteek’ en ‘verkeerslicht’ onder de titel](/afbeeldingen/tags-onderwerp.png)
+![Een onderwerp met de labels ‘Verbeteren’, ‘oversteek’ en ‘verkeerslicht’ onder de titel](/afbeeldingen/tags-onderwerp.webp)
 
 ## Zoeken op de kaart
 
 Klik op het vergrootglas ![zoeken](/iconen/zoeken.svg) en typ een woord, straat of plaats. Je krijgt onderwerpen en locaties als resultaat. Ga met de muis over een resultaat om op een kaartje te zien waar het ligt. Klik op een locatie of onderwerp om de kaart naar dat punt te verplaatsen.
 
-![Zoeken op ‘park amersfoort’ geeft bovenaan onderwerpen en daaronder locaties; een kaartje toont waar het eerste resultaat ligt](/afbeeldingen/kaart-zoeken.png)
+![Zoeken op ‘park amersfoort’ geeft bovenaan onderwerpen en daaronder locaties; een kaartje toont waar het eerste resultaat ligt](/afbeeldingen/kaart-zoeken.webp)
 
 ## Zoeken en filteren in de lijst
 
@@ -41,7 +41,7 @@ Typ in het zoekveld om te zoeken in de onderwerpen en de namen van categorieën.
 
 Met de filterknop ![filter](/iconen/filter.svg) kies je categorieën en tags. ‘Toon alles’ wist het filter. Het filter blijft staan als je wisselt tussen lijst en kaart.
 
-![Het venster Filter met een vinkje bij de categorie Gevaarlijk en daaronder de tags](/afbeeldingen/lijst-filteren.png)
+![Het venster Filter met een vinkje bij de categorie Gevaarlijk en daaronder de tags](/afbeeldingen/lijst-filteren.webp)
 
 ## Een selectie delen
 

@@ -7,7 +7,7 @@ order: 7
 
 Klik bovenin op de lijstknop ![lijst](/iconen/lijst.svg). Hoe je daar onderwerpen vindt, staat bij [Zoeken en filteren](./zoeken-en-filteren.md#zoeken-en-filteren-in-de-lijst). Ben je ingelogd, dan zoek je ook in de opmerkingen en kun je onderwerpen bewerken, selecteren en afdrukken.
 
-![Een deel van de lijst, met per onderwerp de titel, categorie, tags en knoppen](/afbeeldingen/lijst.png)
+![Een deel van de lijst, met per onderwerp de titel, categorie, tags en knoppen](/afbeeldingen/lijst.webp)
 
 ## Knoppen per onderwerp
 
@@ -32,7 +32,7 @@ Je kunt meer onderwerpen tegelijk selecteren om ze af te drukken of te verwijder
 
 Je kunt tussendoor opnieuw zoeken en meer onderwerpen aanvinken; je selectie blijft staan. ‘Selectie wissen’ haalt alle vinkjes weg. Met ‘Annuleren’ stop je met selecteren.
 
-![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.png)
+![De lijst met drie aangevinkte onderwerpen en bovenaan ‘3 geselecteerd’](/afbeeldingen/lijst-selecteren.webp)
 
 > [!WARNING] Let op
 > Verwijderen kun je niet ongedaan maken. Controleer het aantal in de melding voordat je bevestigt. Onderwerpen die iemand anders bewerkt, worden overgeslagen.
@@ -60,7 +60,7 @@ Je kunt kiezen uit deze kolommen:
 | QR-code | Scan de code om het onderwerp op de kaart te openen |
 | Notities | Een lege kolom om in te schrijven |
 
-![Het afdrukvoorbeeld met bovenaan de keuze voor kolommen](/afbeeldingen/afdrukken.png)
+![Het afdrukvoorbeeld met bovenaan de keuze voor kolommen](/afbeeldingen/afdrukken.webp)
 
 In de PDF kun je op een onderwerp klikken om het op de kaart te openen. De kaart onthoudt je keuze voor kolommen en papierrichting op je eigen computer.
 

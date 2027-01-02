@@ -7,7 +7,7 @@ order: 6
 
 De beschrijving maak je in een eenvoudige teksteditor. Vind je het venster te klein, klik dan op ![volledig scherm](/iconen/volledig-scherm.svg) boven het formulier.
 
-![De teksteditor, met de knoppen voor opmaak boven de tekst en een foto](/afbeeldingen/teksteditor.png)
+![De teksteditor, met de knoppen voor opmaak boven de tekst en een foto](/afbeeldingen/teksteditor.webp)
 
 ## Een goede beschrijving
 
@@ -35,7 +35,7 @@ Selecteer de tekst en klik op een knop. Je kunt ook eerst op de knop klikken en 
 
 Zo ziet het resultaat eruit:
 
-![Een voorbeeldtekst met drie soorten tussenkoppen, vet, cursief en lijsten met ingesprongen punten](/afbeeldingen/opmaak.png)
+![Een voorbeeldtekst met drie soorten tussenkoppen, vet, cursief en lijsten met ingesprongen punten](/afbeeldingen/opmaak.webp)
 
 Begin met Heading 2 en gebruik Heading 3 alleen onder een Heading 2.
 
@@ -46,7 +46,7 @@ Zet de cursor op de plek waar de link moet komen, of selecteer de tekst die de l
 - **Naar een ander onderwerp op je kaart:** typ een woord uit de titel en klik het onderwerp aan. Had je geen tekst geselecteerd, dan komt de titel als link in je tekst. De link blijft werken, ook als iemand later de titel of het webadres van dat onderwerp aanpast.
 - **Naar een andere website of een e-mailadres:** plak of typ het adres en klik op ‘Link toevoegen’.
 
-![Het venster Link toevoegen: zoeken op ‘oversteek’ geeft twee onderwerpen](/afbeeldingen/link-toevoegen.png)
+![Het venster Link toevoegen: zoeken op ‘oversteek’ geeft twee onderwerpen](/afbeeldingen/link-toevoegen.webp)
 
 ## Afbeeldingen
 
@@ -64,7 +64,7 @@ Haal je een foto uit de tekst en sla je op, dan blijft die nog 90 dagen bewaard.
 - **Terugzetten:** de foto komt onderaan de tekst. Klik daarna op ‘Opslaan’.
 - **Definitief verwijderen:** de foto verdwijnt meteen uit de lijst. Dit kun je niet ongedaan maken.
 
-![Onder ‘Verwijderde foto’s’ staat een foto met de knoppen Terugzetten en Definitief verwijderen](/afbeeldingen/verwijderde-foto.png)
+![Onder ‘Verwijderde foto’s’ staat een foto met de knoppen Terugzetten en Definitief verwijderen](/afbeeldingen/verwijderde-foto.webp)
 
 Een Street View-beeld komt terug als gewone foto. Wil je dat bezoekers Street View weer kunnen openen, voeg de link dan opnieuw toe.
 
@@ -86,6 +86,6 @@ Je kunt een Street View-beeld toevoegen. Bezoekers zien eerst een afbeelding. Go
 3. Klik op ‘Ophalen’ en controleer het voorbeeld.
 4. Klik op ‘Invoegen’.
 
-![Het venster Street View toevoegen met een geplakte link en de knop Ophalen](/afbeeldingen/street-view.png)
+![Het venster Street View toevoegen met een geplakte link en de knop Ophalen](/afbeeldingen/street-view.webp)
 
 Wil je het beeld later wijzigen? Verwijder dan de afbeelding en voeg een nieuwe link toe.

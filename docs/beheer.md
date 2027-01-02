@@ -7,7 +7,7 @@ order: 10
 
 Klik rechtsboven op het tandwiel ![beheer](/iconen/beheer.svg) (Beheer). Je ziet alleen de onderdelen waar je toegang toe hebt.
 
-![Het menu van het beheerscherm, met daarnaast een deel van de lijst met tags](/afbeeldingen/beheer-tags.png)
+![Het menu van het beheerscherm, met daarnaast een deel van de lijst met tags](/afbeeldingen/beheer-tags.webp)
 
 ## Wie mag wat?
 
@@ -23,7 +23,7 @@ Ga naar Beheer > Categorieën. Je kunt een categorie toevoegen of aanpassen: naa
 
 Gebruik als uitgangspunt de zes [aanbevolen categorieën](./een-onderwerp-toevoegen.md#een-categorie-kiezen). Dan betekenen ze bij elke afdeling hetzelfde. Wijk je ervan af, leg dan in de omschrijving uit wat een categorie betekent.
 
-![Het venster Categorie aanpassen met naam, omschrijving, kleur en icoon](/afbeeldingen/categorie-aanpassen.png)
+![Het venster Categorie aanpassen met naam, omschrijving, kleur en icoon](/afbeeldingen/categorie-aanpassen.webp)
 
 ## Tags beheren
 
@@ -60,7 +60,7 @@ Alleen beheerders kunnen dit. Ga naar Beheer > Gebruikers.
 
 Je vult geen wachtwoord in. De gebruiker krijgt een e-mail met een link om dat zelf in te stellen.
 
-![Het venster Nieuwe gebruiker met de velden Gebruikersnaam, Naam en Rol](/afbeeldingen/gebruiker-toevoegen.png)
+![Het venster Nieuwe gebruiker met de velden Gebruikersnaam, Naam en Rol](/afbeeldingen/gebruiker-toevoegen.webp)
 
 ### De e-mail komt niet aan
 
