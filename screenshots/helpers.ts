@@ -160,6 +160,8 @@ const sessions = new Map<User, Cookies>();
 
 /** Logt één keer per gebruiker in: de site staat maar 10 pogingen per 5 minuten toe. */
 export async function login(page: Page, user: User) {
+  // Screenshots maken telt niet mee in de bezoekcijfers.
+  await page.route("**/api/profile", (route) => route.fulfill({ status: 204 }));
   const session = sessions.get(user);
   if (session) {
     await page.context().addCookies(session);

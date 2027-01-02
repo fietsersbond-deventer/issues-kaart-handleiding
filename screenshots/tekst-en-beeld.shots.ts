@@ -1,6 +1,14 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
-import { capture, login, open, withTemporaryIssue } from "./helpers.ts";
+import {
+  capture,
+  drag,
+  glideAndClick,
+  login,
+  open,
+  record,
+  withTemporaryIssue,
+} from "./helpers.ts";
 
 test("teksteditor", async ({ page }) => {
   // Hoog genoeg voor de hele foto met de tekst eronder.
@@ -127,6 +135,65 @@ test("verwijderde-foto", async ({ page }) => {
       const removed = page.getByRole("region", { name: "Verwijderde foto's" });
       await expect(removed.getByRole("img")).toBeVisible();
       await capture(page, "verwijderde-foto", [removed]);
+    },
+  );
+});
+
+test("foto-vervagen", async ({ page }) => {
+  await login(page, "ADMIN");
+  const photo = readFileSync(
+    new URL("./fotos/fietser.jpg", import.meta.url),
+    "base64",
+  );
+  await withTemporaryIssue(
+    page,
+    {
+      title: "Voorbeeld: breed fietspad",
+      description: `<p><img src="data:image/jpeg;base64,${photo}"></p>`,
+      geometry: { type: "Point", coordinates: [5.39, 52.155] },
+    },
+    async ({ id, slug }) => {
+      const savedDescription = async () =>
+        (await (await page.request.get(`/api/issues/${id}`)).json())
+          .description as string;
+      const original = await savedDescription();
+      await open(page, `/kaart/${slug}`);
+      await page.getByRole("button", { name: "Bewerken", exact: true }).click();
+      const image = page.locator(".ql-editor img");
+      await expect(image).toBeVisible();
+      const dialog = page.getByRole("dialog");
+      // De knop staat boven en onder het formulier.
+      const save = page
+        .getByRole("button", { name: "Opslaan", exact: true })
+        .first();
+
+      await record(page, "foto-vervagen", async () => {
+        await glideAndClick(page, [640, 400], image);
+        await page.waitForTimeout(800);
+        const menuItem = page.getByText("Gezicht of kenteken vervagen");
+        const { x, y } = (await image.boundingBox())!;
+        await glideAndClick(page, [x + 250, y + 166], menuItem);
+        await page.waitForTimeout(1500);
+
+        // Het gezicht van de fietser, als deel van de breedte en de hoogte.
+        const canvas = dialog.getByLabel("Foto om te vervagen");
+        const box = (await canvas.boundingBox())!;
+        const at = (left: number, top: number): [number, number] => [
+          box.x + box.width * left,
+          box.y + box.height * top,
+        ];
+        await drag(page, at(0.7, 0.6), at(0.421, 0.175), at(0.423, 0.225));
+        await page.waitForTimeout(1000);
+        const apply = dialog.getByRole("button", { name: "Toepassen" });
+        const applyBox = (await apply.boundingBox())!;
+        await glideAndClick(page, at(0.423, 0.225), apply);
+        await expect(dialog).toBeHidden();
+        await page.waitForTimeout(1200);
+        await glideAndClick(page, [applyBox.x, applyBox.y], save);
+        await expect(save).toBeHidden();
+      });
+
+      expect(await savedDescription()).not.toBe(original);
     },
   );
 });
