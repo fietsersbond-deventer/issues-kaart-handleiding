@@ -1,6 +1,6 @@
 ---
-group: Meewerken aan de kaart
 order: 5
+group: Meewerken aan de kaart
 ---
 
 # Een onderwerp toevoegen
@@ -9,7 +9,7 @@ order: 5
 
 Log in en klik rechtsboven op het plusje ![toevoegen](/iconen/toevoegen.svg).
 
-1. Zoek de plek op de kaart. Kies boven het formulier een punt ![punt](/iconen/punt.svg), lijn ![lijn](/iconen/lijn.svg) of vlak ![vlak](/iconen/vlak.svg) en teken het op de kaart.
+1. [Zoek](/zoeken-en-filteren.html#zoeken-op-de-kaart) de plek op de kaart. Kies boven het formulier een punt ![punt](/iconen/punt.svg), lijn ![lijn](/iconen/lijn.svg) of vlak ![vlak](/iconen/vlak.svg) en teken het op de kaart.
 2. Vul een titel in.
 3. Geef een beschrijving en voeg een foto toe. Zie [Tekst en beeld](./tekst-en-beeld.md).
 4. Kies een [categorie](#een-categorie-kiezen).
